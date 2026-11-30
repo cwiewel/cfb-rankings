@@ -403,10 +403,15 @@ export function BumpChart({
       strokeDasharray: seg.ranked ? undefined : '2 4',
     };
   };
-  // Draw order: inactive under active, unranked under ranked.
-  const orderedSegments = [...segments].sort(
-    (a, b) => Number(isActive(a.seriesId)) - Number(isActive(b.seriesId)) || Number(a.ranked) - Number(b.ranked),
+  // Draw order: unranked under ranked. The order never depends on what's
+  // highlighted: moving a path in the DOM replays its fade-in, so re-sorting on
+  // every hover would flash all the grey lines. Active lines are drawn a
+  // second time in a layer on top instead.
+  const orderedSegments = useMemo(
+    () => [...segments].sort((a, b) => Number(a.ranked) - Number(b.ranked)),
+    [segments],
   );
+  const activeSegments = orderedSegments.filter((seg) => isActive(seg.seriesId));
 
   const ranks = Array.from({ length: Math.round(layout.maxRank) }, (_, i) => i + 1);
   const visibleCols = columns.map((_, i) => i).filter((i) => x(i) >= left - 1 && x(i) <= plotRight + 1);
@@ -508,6 +513,11 @@ export function BumpChart({
           {/* Lines */}
           <g fill="none" strokeLinecap="round" strokeLinejoin="round">
             {orderedSegments.map((seg) => (
+              <path key={seg.key} {...lineProps(seg)} />
+            ))}
+          </g>
+          <g fill="none" strokeLinecap="round" strokeLinejoin="round">
+            {activeSegments.map((seg) => (
               <path key={seg.key} {...lineProps(seg)} />
             ))}
           </g>
