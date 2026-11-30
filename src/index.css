@@ -353,8 +353,17 @@ body {
   fill: var(--deemph);
 }
 
-.bump-chart .team-label.dim {
+.bump-chart .team-label .dim {
   fill: var(--text-muted);
+}
+
+/* Team names toggle a highlight, like picking the team in search. */
+.bump-chart .team-name {
+  cursor: pointer;
+}
+
+.bump-chart .team-name:hover {
+  text-decoration: underline;
 }
 
 .bump-chart .col-label.current {
@@ -649,7 +658,7 @@ body {
   transition: fill 200ms ease;
 }
 
-.bump-chart .team-label {
+.bump-chart .team-label tspan {
   transition: fill 200ms ease;
 }
 

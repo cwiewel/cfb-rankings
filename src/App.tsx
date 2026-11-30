@@ -193,8 +193,8 @@ function Explorer({ index, teams }: ExplorerProps) {
             {extraHighlighted > 0 ? ` (plus ${extraHighlighted} highlighted)` : ''}, {releases[0]?.label} to{' '}
             {releases.at(-1)?.label}. Faint dashed lines are teams outside the poll.{' '}
             {narrow
-              ? `Tap a point for details; tap again to highlight (up to ${MAX_HIGHLIGHTS} teams).`
-              : `Hover for details; click a line or search to highlight up to ${MAX_HIGHLIGHTS} teams.`}
+              ? `Tap a point for details; tap it again or tap a team name to highlight (up to ${MAX_HIGHLIGHTS} teams).`
+              : `Hover for details; click a line, a team name, or search to highlight up to ${MAX_HIGHLIGHTS} teams.`}
           </p>
         )}
         {dataNote && (

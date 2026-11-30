@@ -1,4 +1,5 @@
 import {
+  Fragment,
   useEffect,
   useId,
   useMemo,
@@ -106,6 +107,8 @@ interface EdgeLabel {
   rank: number;
   ids: string[];
   prefix: string;
+  /** Names in the same order as `ids`. */
+  names: string[];
   text: string;
 }
 
@@ -127,7 +130,7 @@ function edgeLabels(series: BumpSeries[], col: number): EdgeLabel[] {
     .map(([rank, group]) => {
       group.sort((a, b) => a.name.localeCompare(b.name));
       const tied = group.length > 1 || group.some((s) => s.tied?.[col]);
-      return { rank, ids: group.map((s) => s.id), prefix: tied ? `T-${rank} ` : '', text: group.map((s) => s.name).join(' / ') };
+      return { rank, ids: group.map((s) => s.id), prefix: tied ? `T-${rank} ` : '', names: group.map((s) => s.name), text: group.map((s) => s.name).join(' / ') };
     });
 }
 
@@ -188,6 +191,8 @@ export function BumpChart({
   const clipId = `clip-${useId().replace(/[^a-zA-Z0-9_-]/g, '')}`;
   const [hover, setHover] = useState<BumpHover | null>(null);
   const lastPointerType = useRef<string>('mouse');
+  /** Team whose name at the edge of the chart is under the pointer. */
+  const [labelHoverId, setLabelHoverId] = useState<string | null>(null);
   const reducedMotion = usePrefersReducedMotion();
   const n = columns.length;
   const [start, end] = visibleRange ?? [0, n - 1];
@@ -315,6 +320,14 @@ export function BumpChart({
 
   function onPointerMove(e: PointerEvent<SVGSVGElement>) {
     if (e.pointerType === 'touch') return; // touch inspects on tap instead
+    // Over a team name: spotlight that team, with no point tooltip.
+    const name = (e.target as Element).closest('[data-team-id]');
+    if (name) {
+      setHover(null);
+      setLabelHoverId(name.getAttribute('data-team-id'));
+      return;
+    }
+    setLabelHoverId(null);
     setHover(pointFromEvent(e, 'pointer'));
   }
 
@@ -386,7 +399,8 @@ export function BumpChart({
 
   // ---- Highlight state ----------------------------------------------------
 
-  const activeIds = new Set([...highlightedIds, ...(liveHover?.ids ?? [])]);
+  const liveLabelHover = labelHoverId && seriesById.has(labelHoverId) ? labelHoverId : null;
+  const activeIds = new Set([...highlightedIds, ...(liveHover?.ids ?? []), ...(liveLabelHover ? [liveLabelHover] : [])]);
   const focusMode = activeIds.size > 0;
   const isActive = (id: string) => activeIds.has(id);
   const activeSeries = series.filter((s) => isActive(s.id));
@@ -434,6 +448,29 @@ export function BumpChart({
       };
     })();
 
+  /** A label's names, each clickable to toggle that team's highlight (like picking it in search). */
+  const labelContent = (l: EdgeLabel) => (
+    <>
+      {l.prefix && <tspan className="tie">{l.prefix}</tspan>}
+      {l.ids.map((id, i) => (
+        <Fragment key={id}>
+          {i > 0 && <tspan className={focusMode && !l.ids.some(isActive) ? 'dim' : undefined}> / </tspan>}
+          <tspan
+            className={`team-name${focusMode && !isActive(id) ? ' dim' : ''}`}
+            data-team-id={id}
+            onClick={(e) => {
+              // Don't let the chart's own click handler toggle whatever point is under the cursor.
+              e.stopPropagation();
+              onToggleHighlight?.(id);
+            }}
+          >
+            {l.names[i]}
+          </tspan>
+        </Fragment>
+      ))}
+    </>
+  );
+
   return (
     <div className="bump-chart" ref={containerRef}>
       <svg
@@ -446,7 +483,11 @@ export function BumpChart({
         className={liveHover ? 'has-hover' : undefined}
         onPointerDown={(e) => (lastPointerType.current = e.pointerType)}
         onPointerMove={onPointerMove}
-        onPointerLeave={(e) => e.pointerType !== 'touch' && setHover(null)}
+        onPointerLeave={(e) => {
+          if (e.pointerType === 'touch') return;
+          setHover(null);
+          setLabelHoverId(null);
+        }}
         onClick={onClick}
         onKeyDown={onKeyDown}
         onFocus={(e) => {
@@ -522,10 +563,13 @@ export function BumpChart({
             ))}
           </g>
 
-          {/* Dots for every ranked point not drawn as a rank pill */}
+          {/* Dots for every ranked point not drawn as a rank pill. Dots and pills
+              are flat lists keyed by team and week: a nested array per team would be
+              matched by position, so a team joining or leaving the highlight would
+              remount (and re-fade) every team after it. */}
           <g>
-            {[...series, ...ghosts].map((s) => {
-              if (isActive(s.id)) return null;
+            {[...series, ...ghosts].flatMap((s) => {
+              if (isActive(s.id)) return [];
               const isGhost = !seriesById.has(s.id);
               return s.ranks.map((r, i) =>
                 r == null ? null : (
@@ -544,7 +588,7 @@ export function BumpChart({
 
           {/* Active series: a rank at every point */}
           <g>
-            {activeSeries.map((s) =>
+            {activeSeries.flatMap((s) =>
               s.ranks.map((r, i) => {
                 if (r == null) return null;
                 const text = rankText(s, i);
@@ -564,28 +608,13 @@ export function BumpChart({
 
         {/* Team names at both ends of the visible range; ties share one label */}
         {startLabels.map((l) => (
-          <text
-            key={`s${l.rank}`}
-            className={`team-label${focusMode && !l.ids.some(isActive) ? ' dim' : ''}`}
-            x={left - NAME_GAP}
-            y={yRank(l.rank)}
-            dy="0.35em"
-            textAnchor="end"
-          >
-            {l.prefix && <tspan className="tie">{l.prefix}</tspan>}
-            {l.text}
+          <text key={`s${l.rank}`} className="team-label" x={left - NAME_GAP} y={yRank(l.rank)} dy="0.35em" textAnchor="end">
+            {labelContent(l)}
           </text>
         ))}
         {endLabels.map((l) => (
-          <text
-            key={`e${l.rank}`}
-            className={`team-label${focusMode && !l.ids.some(isActive) ? ' dim' : ''}`}
-            x={plotRight + NAME_GAP}
-            y={yRank(l.rank)}
-            dy="0.35em"
-          >
-            {l.prefix && <tspan className="tie">{l.prefix}</tspan>}
-            {l.text}
+          <text key={`e${l.rank}`} className="team-label" x={plotRight + NAME_GAP} y={yRank(l.rank)} dy="0.35em">
+            {labelContent(l)}
           </text>
         ))}
       </svg>
