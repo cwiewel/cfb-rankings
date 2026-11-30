@@ -2,6 +2,7 @@ import {
   Fragment,
   useEffect,
   useId,
+  useLayoutEffect,
   useMemo,
   useRef,
   useState,
@@ -191,6 +192,9 @@ export function BumpChart({
   const clipId = `clip-${useId().replace(/[^a-zA-Z0-9_-]/g, '')}`;
   const [hover, setHover] = useState<BumpHover | null>(null);
   const lastPointerType = useRef<string>('mouse');
+  const tooltipRef = useRef<HTMLDivElement>(null);
+  /** Rendered tooltip height, so a tall one (e.g. many teams dropping out at once) stays inside the chart. */
+  const [tooltipH, setTooltipH] = useState(140);
   /** Team whose name at the edge of the chart is under the pointer. */
   const [labelHoverId, setLabelHoverId] = useState<string | null>(null);
   const reducedMotion = usePrefersReducedMotion();
@@ -442,11 +446,17 @@ export function BumpChart({
         style: {
           left: flip ? undefined : tx + TOOLTIP_OFFSET,
           right: flip ? width - tx + TOOLTIP_OFFSET : undefined,
-          top: Math.max(0, Math.min(ty - 20, height - 140)),
+          top: Math.max(0, Math.min(ty - 20, height - tooltipH)),
         },
         body: renderTooltip ? renderTooltip(liveHover) : defaultTooltip(seriesById, liveHover, columns),
       };
     })();
+
+  // Re-measure after every render; content changes with each hover.
+  useLayoutEffect(() => {
+    const h = tooltipRef.current?.offsetHeight;
+    if (h && h !== tooltipH) setTooltipH(h);
+  });
 
   /** A label's names, each clickable to toggle that team's highlight (like picking it in search). */
   const labelContent = (l: EdgeLabel) => (
@@ -619,7 +629,7 @@ export function BumpChart({
         ))}
       </svg>
 
-      <div className="chart-tooltip" role="status" aria-live="polite" hidden={!tooltip} style={tooltip?.style}>
+      <div ref={tooltipRef} className="chart-tooltip" role="status" aria-live="polite" hidden={!tooltip} style={tooltip?.style}>
         {tooltip?.body}
       </div>
     </div>
