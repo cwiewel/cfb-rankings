@@ -1,0 +1,116 @@
+/* Keep --surface and --text-* in sync with THEMES in src/theme.ts (the chart
+   needs the surface color in JS to pick readable team colors). */
+:root {
+  --surface: #fcfcfb;
+  --surface-2: #f1f0ec;
+  --hairline: #e3e2dd;
+  --text-primary: #0b0b0b;
+  --text-secondary: #52514e;
+  --text-muted: #7a7974;
+  --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --surface: #1a1a19;
+    --surface-2: #252524;
+    --hairline: #333331;
+    --text-primary: #f0efec;
+    --text-secondary: #c3c2b7;
+    --text-muted: #8f8e86;
+    color-scheme: dark;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--surface);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.app {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 24px 16px 48px;
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.app-header p {
+  margin: 4px 0 0;
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+}
+
+.status {
+  padding: 48px 0;
+  color: var(--text-secondary);
+}
+
+/* Chart: scrolls horizontally inside its container when there isn't room. */
+.bump-chart {
+  margin-top: 16px;
+  overflow-x: auto;
+}
+
+.bump-chart svg {
+  display: block;
+  font-family: var(--font-sans);
+}
+
+.bump-chart .col-label {
+  fill: var(--text-secondary);
+  font-size: 11px;
+}
+
+.bump-chart .col-label.final {
+  font-weight: 600;
+  fill: var(--text-primary);
+}
+
+.bump-chart .rank-tick {
+  fill: var(--text-muted);
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Keep in sync with LABEL_FONT in BumpChart.tsx (used to size the gutters). */
+.bump-chart .team-label {
+  fill: var(--text-primary);
+  font: 12px system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+.bump-chart .team-label .tie {
+  fill: var(--text-muted);
+}
+
+.bump-chart .grid {
+  stroke: var(--hairline);
+  stroke-width: 1;
+}
+
+.bump-chart .nr-band {
+  fill: var(--surface-2);
+}
+
+.bump-chart .nr-label {
+  fill: var(--text-muted);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.bump-chart .dot {
+  stroke: var(--surface);
+  stroke-width: 2;
+}
