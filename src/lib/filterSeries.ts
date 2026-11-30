@@ -3,10 +3,11 @@ import type { BumpSeries } from '../chart/BumpChart';
 const NONE: ReadonlySet<string> = new Set();
 
 /**
- * Narrows series to the columns [start, end] and to the teams that were
- * ranked at or above `topN` at least once in that range (topN null = any rank).
- * Teams never ranked in the range are dropped. Teams in `keep` (highlighted
- * ones) skip the Top N cut, so a highlighted team never disappears.
+ * Keeps the teams that were ranked at or above `topN` at least once in the
+ * columns [start, end] (topN null = any rank). Teams never ranked in that range
+ * are dropped. Teams in `keep` (highlighted ones) skip the Top N cut, so a
+ * highlighted team never disappears. Series keep every column; the chart
+ * zooms to the range itself.
  */
 export function filterSeries(
   series: BumpSeries[],
@@ -17,11 +18,10 @@ export function filterSeries(
 ): BumpSeries[] {
   const out: BumpSeries[] = [];
   for (const s of series) {
-    const ranks = s.ranks.slice(start, end + 1);
-    const best = bestRank(ranks);
+    const best = bestRank(s.ranks.slice(start, end + 1));
     if (best === null) continue;
     if (topN != null && best > topN && !keep.has(s.id)) continue;
-    out.push({ ...s, ranks, tied: s.tied?.slice(start, end + 1) });
+    out.push(s);
   }
   return out;
 }

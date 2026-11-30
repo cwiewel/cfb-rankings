@@ -604,3 +604,185 @@ body {
   outline: 2px solid var(--focus);
   outline-offset: 1px;
 }
+
+/* ---------- Motion ---------- */
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes fade-out {
+  to {
+    opacity: 0;
+  }
+}
+
+/* A new season or poll fades in (the chart remounts). */
+.bump-chart svg {
+  animation: fade-in 250ms ease-out;
+}
+
+/* Lines, dots, and rank pills fade in when a filter adds them... */
+.bump-chart .line,
+.bump-chart .dot,
+.bump-chart .pill {
+  animation: fade-in 300ms ease-out;
+}
+
+/* ...and fade out when a filter removes them. Keep in sync with EXIT_MS in BumpChart.tsx. */
+.bump-chart .line.exiting,
+.bump-chart .dot.exiting {
+  animation: fade-out 300ms ease-in forwards;
+  pointer-events: none;
+}
+
+/* Highlighting and graying out ease rather than snap. */
+.bump-chart .line {
+  transition:
+    stroke 200ms ease,
+    stroke-width 200ms ease,
+    stroke-opacity 200ms ease;
+}
+
+.bump-chart .dot {
+  transition: fill 200ms ease;
+}
+
+.bump-chart .team-label {
+  transition: fill 200ms ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bump-chart *,
+  .bump-chart svg,
+  .chart-frame {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* ---------- Data notes ---------- */
+.app-header .data-note {
+  margin-top: 8px;
+  padding: 6px 10px;
+  border-left: 3px solid var(--text-muted);
+  border-radius: 0 4px 4px 0;
+  background: var(--surface-2);
+  font-size: 0.8125rem;
+}
+
+/* ---------- Mobile filters drawer ---------- */
+.filter-bar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.filter-button {
+  flex: none;
+  height: 36px;
+  padding: 0 16px;
+  border: 1px solid var(--hairline);
+  border-radius: 8px;
+  background: var(--surface-2);
+  color: var(--text-primary);
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.filter-summary {
+  min-width: 0;
+  color: var(--text-secondary);
+  font-size: 0.8125rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.drawer {
+  width: 100%;
+  max-width: 100%;
+  max-height: 85vh;
+  margin: auto 0 0;
+  padding: 0;
+  border: 0;
+  border-radius: 14px 14px 0 0;
+  background: var(--surface);
+  color: var(--text-primary);
+}
+
+.drawer[open] {
+  animation: slide-up 220ms ease-out;
+}
+
+@keyframes slide-up {
+  from {
+    transform: translateY(40px);
+    opacity: 0;
+  }
+}
+
+.drawer::backdrop {
+  background: rgb(0 0 0 / 0.4);
+}
+
+.drawer-body {
+  padding: 16px 16px 24px;
+}
+
+.drawer-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.drawer-header h2 {
+  margin: 0;
+  font-size: 1.125rem;
+}
+
+.drawer-header button {
+  height: 36px;
+  padding: 0 16px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--text-primary);
+  color: var(--surface);
+  font: inherit;
+  font-weight: 600;
+}
+
+.filter-button:focus-visible,
+.drawer-header button:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.controls.stacked {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 18px;
+}
+
+.controls.stacked .control.range {
+  max-width: none;
+  flex: none;
+}
+
+.controls.stacked .segmented-options {
+  display: flex;
+}
+
+.controls.stacked .segmented-options label {
+  flex: 1;
+  text-align: center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .drawer[open] {
+    animation: none;
+  }
+}

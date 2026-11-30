@@ -2,7 +2,10 @@ import { useMemo, useState } from 'react';
 import { BumpChart } from './chart/BumpChart';
 import { RangeSlider } from './controls/RangeSlider';
 import { SegmentedControl, type SegmentOption } from './controls/SegmentedControl';
+import { useMediaQuery } from './chart/motion';
+import { FiltersDrawer } from './controls/FiltersDrawer';
 import { TeamSearch, type SelectedTeam, type TeamOption } from './controls/TeamSearch';
+import { KNOWN_ISSUES } from './data/knownIssues';
 import { PollTooltip } from './components/PollTooltip';
 import { useSeason, useStaticData } from './data/useData';
 import type { DataIndex, PollKey, Season, Teams } from './data/types';
@@ -17,6 +20,8 @@ const SHORT_POLL_NAMES: Record<PollKey, string> = { ap: 'AP', coaches: 'Coaches'
 const POLL_FIRST_SEASON: Record<PollKey, number> = { ap: 1936, coaches: 2001, cfp: 2014 };
 const TOP_N_CHOICES = [15, 10, 5];
 const MAX_HIGHLIGHTS = 3;
+/** Below this width the controls move into a drawer. */
+const NARROW_QUERY = '(max-width: 719px)';
 
 /** The user's chosen poll if the season has it, else the first poll it does have. */
 function effectivePoll(season: Season, wanted: PollKey): PollKey | null {
@@ -46,6 +51,7 @@ interface ExplorerProps {
 
 function Explorer({ index, teams }: ExplorerProps) {
   const theme = THEMES[useThemeName()];
+  const narrow = useMediaQuery(NARROW_QUERY);
   const [year, setYear] = useState(index.defaultSeason);
   const [wantedPoll, setWantedPoll] = useState<PollKey>('ap');
   /** null = every ranked team. Kept across seasons; ignored when the poll is that small or smaller. */
@@ -76,7 +82,7 @@ function Explorer({ index, teams }: ExplorerProps) {
   const seriesById = useMemo(() => new Map(series.map((s) => [s.id, s])), [series]);
   /** Highlighted teams shown only because they're highlighted (they'd fail the Top N cut). */
   const extraHighlighted =
-    activeTopN == null ? 0 : series.filter((s) => (bestRank(s.ranks) ?? Infinity) > activeTopN).length;
+    activeTopN == null ? 0 : series.filter((s) => (bestRank(s.ranks.slice(start, end + 1)) ?? Infinity) > activeTopN).length;
   const releases = poll ? poll.releases.slice(start, end + 1) : [];
 
   const toggleHighlight = (id: string) =>
@@ -84,8 +90,8 @@ function Explorer({ index, teams }: ExplorerProps) {
 
   // Search covers every team ranked in the selected weeks, ignoring Top N.
   const searchOptions: TeamOption[] = useMemo(
-    () => inRange.map((s) => ({ id: s.id, name: s.name, color: s.color, bestRank: bestRank(s.ranks) ?? Infinity })),
-    [inRange],
+    () => inRange.map((s) => ({ id: s.id, name: s.name, color: s.color, bestRank: bestRank(s.ranks.slice(start, end + 1)) ?? Infinity })),
+    [inRange, start, end],
   );
   const selectedTeams: SelectedTeam[] = highlighted.map((id) => {
     const team = teams[id];
@@ -116,6 +122,64 @@ function Explorer({ index, teams }: ExplorerProps) {
   // The AP poll was a Top 20 or Top 10 in older seasons; name it by its real size.
   const pollName = pollKey === 'ap' ? `AP Top ${pollSize}` : pollKey ? index.polls[pollKey] : '';
   const shownYear = season?.year ?? year;
+  const dataNote = season && pollKey ? KNOWN_ISSUES[`${season.year}-${pollKey}`] : undefined;
+  const filterSummary = [
+    year,
+    pollKey ? SHORT_POLL_NAMES[pollKey] : null,
+    `Top ${activeTopN ?? pollSize}`,
+    releases.length ? `${releases[0]!.label}–${releases.at(-1)!.label}` : null,
+    highlighted.length ? `${highlighted.length} highlighted` : null,
+  ]
+    .filter(Boolean)
+    .join(' · ');
+
+  const controlFields = (
+    <>
+      <label className="control">
+        <span className="control-label">Season</span>
+        <select value={year} onChange={(e) => setYear(Number(e.target.value))}>
+          {[...index.seasons].reverse().map((s) => (
+            <option key={s.year} value={s.year}>
+              {s.year}
+              {s.inProgress ? ' (in progress)' : ''}
+            </option>
+          ))}
+        </select>
+      </label>
+
+      <SegmentedControl
+        label="Poll"
+        options={pollOptions}
+        value={pollKey ?? wantedPoll}
+        onChange={(v) => setWantedPoll(v as PollKey)}
+      />
+
+      {poll && (
+        <RangeSlider
+          label="Weeks"
+          steps={poll.releases.map((r) => r.label)}
+          value={[start, end]}
+          onChange={([s, e]) => setRange({ key: rangeKey, start: s, end: e })}
+        />
+      )}
+
+      <SegmentedControl
+        label="Show"
+        options={topNOptions}
+        value={activeTopN == null ? 'all' : String(activeTopN)}
+        onChange={(v) => setTopN(v === 'all' ? null : Number(v))}
+      />
+
+      <TeamSearch
+        options={searchOptions}
+        selected={selectedTeams}
+        max={MAX_HIGHLIGHTS}
+        onAdd={toggleHighlight}
+        onRemove={toggleHighlight}
+        onClear={() => setHighlighted([])}
+      />
+    </>
+  );
 
   return (
     <main className="app">
@@ -127,57 +191,24 @@ function Explorer({ index, teams }: ExplorerProps) {
           <p>
             {series.length - extraHighlighted} teams{activeTopN ? ` that reached the top ${activeTopN}` : ''}
             {extraHighlighted > 0 ? ` (plus ${extraHighlighted} highlighted)` : ''}, {releases[0]?.label} to{' '}
-            {releases.at(-1)?.label}. Faint dashed lines are teams outside the poll. Hover for details; click a line or
-            search to highlight up to {MAX_HIGHLIGHTS} teams.
+            {releases.at(-1)?.label}. Faint dashed lines are teams outside the poll.{' '}
+            {narrow
+              ? `Tap a point for details; tap again to highlight (up to ${MAX_HIGHLIGHTS} teams).`
+              : `Hover for details; click a line or search to highlight up to ${MAX_HIGHLIGHTS} teams.`}
+          </p>
+        )}
+        {dataNote && (
+          <p className="data-note">
+            <strong>Data note:</strong> {dataNote}
           </p>
         )}
       </header>
 
-      <div className="controls">
-        <label className="control">
-          <span className="control-label">Season</span>
-          <select value={year} onChange={(e) => setYear(Number(e.target.value))}>
-            {[...index.seasons].reverse().map((s) => (
-              <option key={s.year} value={s.year}>
-                {s.year}
-                {s.inProgress ? ' (in progress)' : ''}
-              </option>
-            ))}
-          </select>
-        </label>
-
-        <SegmentedControl
-          label="Poll"
-          options={pollOptions}
-          value={pollKey ?? wantedPoll}
-          onChange={(v) => setWantedPoll(v as PollKey)}
-        />
-
-        {poll && (
-          <RangeSlider
-            label="Weeks"
-            steps={poll.releases.map((r) => r.label)}
-            value={[start, end]}
-            onChange={([s, e]) => setRange({ key: rangeKey, start: s, end: e })}
-          />
-        )}
-
-        <SegmentedControl
-          label="Show"
-          options={topNOptions}
-          value={activeTopN == null ? 'all' : String(activeTopN)}
-          onChange={(v) => setTopN(v === 'all' ? null : Number(v))}
-        />
-
-        <TeamSearch
-          options={searchOptions}
-          selected={selectedTeams}
-          max={MAX_HIGHLIGHTS}
-          onAdd={toggleHighlight}
-          onRemove={toggleHighlight}
-          onClear={() => setHighlighted([])}
-        />
-      </div>
+      {narrow ? (
+        <FiltersDrawer summary={filterSummary}>{controlFields}</FiltersDrawer>
+      ) : (
+        <div className="controls">{controlFields}</div>
+      )}
 
       {error && <p className="status">{error}</p>}
       {!season && !error && <p className="status">Loading…</p>}
@@ -185,8 +216,10 @@ function Explorer({ index, teams }: ExplorerProps) {
       {poll && (
         <div className={loading ? 'chart-frame stale' : 'chart-frame'} aria-busy={loading}>
           <BumpChart
-            columns={releases.map((r) => r.label)}
-            emphasizedColumns={releases.flatMap((r, i) => (r.isFinal ? [i] : []))}
+            key={rangeKey}
+            columns={poll.releases.map((r) => r.label)}
+            visibleRange={[start, end]}
+            emphasizedColumns={poll.releases.flatMap((r, i) => (r.isFinal ? [i] : []))}
             maxRank={Math.max(...releases.map((r) => r.pollSize))}
             series={series}
             highlightedIds={highlighted}
@@ -195,7 +228,6 @@ function Explorer({ index, teams }: ExplorerProps) {
               <PollTooltip
                 hover={hover}
                 poll={poll}
-                offset={start}
                 pollName={pollName}
                 seriesById={seriesById}
                 highlightedIds={highlighted}

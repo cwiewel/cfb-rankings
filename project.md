@@ -208,6 +208,9 @@ Notes:
 3. ~~**Controls:** season picker, poll picker, Top N, range slider.~~ Done. The mobile drawer for controls is still part of Milestone 5.
 4. ~~**Highlight + search + tooltips + tie handling.**~~ Done. Records aren't in the tooltip yet: they'd need CFBD's `/records` or `/games` data, which the fetch script doesn't pull.
 5. **Polish and deploy:** transitions, mobile layout, GitHub Pages deploy. Decide whether to hand-patch the known data gaps (2007 Dec 2 poll, 2001 final).
+   - Done: animated range zoom, fades for filtered teams and season changes (all off with reduced motion), a mobile filters drawer, tap-to-inspect on touch, and the deploy workflow (`.github/workflows/deploy.yml`).
+   - Data gaps: not patched. Affected seasons show a "Data note" instead (`src/data/knownIssues.ts`).
+   - Still open: team names scroll off-screen with the chart on phones (sticky labels would fix it).
 6. **Automation:** weekly GitHub Action for in-season refresh.
 7. **v1.1 items**, then stretch goals.
 

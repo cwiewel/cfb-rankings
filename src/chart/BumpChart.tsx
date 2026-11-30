@@ -1,6 +1,17 @@
-import { useMemo, useRef, useState, type KeyboardEvent, type PointerEvent, type ReactNode } from 'react';
+import {
+  useEffect,
+  useId,
+  useMemo,
+  useRef,
+  useState,
+  type KeyboardEvent,
+  type MouseEvent,
+  type PointerEvent,
+  type ReactNode,
+} from 'react';
 import { line, curveBumpX } from 'd3-shape';
 import { inkOn } from '../lib/color';
+import { usePrefersReducedMotion, useTweened } from './motion';
 import { useElementWidth } from './useElementWidth';
 
 /**
@@ -8,9 +19,14 @@ import { useElementWidth } from './useElementWidth';
  * give it column labels and series of ranks (null = unranked) and it draws
  * rank 1 at the top, `maxRank` at the bottom, and an "unranked" band below.
  *
+ * `visibleRange` zooms to a window of columns. Every series always spans
+ * every column, so changing the window (or the series) animates smoothly:
+ * positions tween, and series fade in and out as they're added or removed.
+ *
  * Interaction: the pointer (or arrow keys, once the chart has focus) picks the
  * nearest ranked point; that series is temporarily highlighted and a tooltip
  * shows. Click / Enter toggles a persistent highlight via onToggleHighlight.
+ * On touch, a tap inspects a point and a second tap on it toggles the highlight.
  * Highlighted series get full color, a thicker line, and a rank at each point;
  * everything else goes gray.
  */
@@ -26,16 +42,22 @@ export interface BumpSeries {
   tied?: boolean[];
 }
 
+export type HoverSource = 'pointer' | 'touch' | 'keyboard';
+
 export interface BumpHover {
+  /** Column index (into `columns`, not the visible window). */
   column: number;
   /** Series at the hovered point: several when tied, or every series that dropped out here. */
   ids: string[];
   /** True when hovering the unranked band (ids are the series that just dropped out). */
   unranked: boolean;
+  source: HoverSource;
 }
 
 export interface BumpChartProps {
   columns: string[];
+  /** First and last column to show (inclusive). Defaults to all columns. */
+  visibleRange?: [number, number];
   /** Indexes of columns to emphasize in the header (e.g. the final poll). */
   emphasizedColumns?: number[];
   maxRank: number;
@@ -53,15 +75,20 @@ const ROW = 24;
 const TOP = 44;
 const BOTTOM = 16;
 /** Distance from the plot edge to the rank ticks, and to the team names. */
-const TICK_GAP = 12;
-const NAME_GAP = 34;
+const TICK_GAP = 18;
+const NAME_GAP = 40;
 const EDGE_PAD = 8;
+/** How far past the plot edge lines and dots stay visible (so end dots aren't cut in half). */
+const CLIP_PAD = 14;
 const MIN_COL = 64;
 const DOT_R = 4;
 const PILL_H = 18;
 const GRID_EVERY = 5;
 const TOOLTIP_OFFSET = 16;
 const TOOLTIP_FLIP_ROOM = 300;
+const TWEEN_MS = 450;
+/** Keep in sync with the fade-out animation in index.css. */
+const EXIT_MS = 300;
 /** Must match .team-label / .rank-pill in index.css. */
 const LABEL_FONT = '12px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif';
 const PILL_FONT = '600 11px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif';
@@ -72,6 +99,7 @@ interface Segment {
   d: string;
   color: string;
   ranked: boolean;
+  exiting: boolean;
 }
 
 interface EdgeLabel {
@@ -140,8 +168,12 @@ function defaultTooltip(series: Map<string, BumpSeries>, hover: BumpHover, colum
   );
 }
 
+const sameHover = (a: BumpHover | null, b: BumpHover | null) =>
+  !!a && !!b && a.column === b.column && a.unranked === b.unranked && a.ids.join() === b.ids.join();
+
 export function BumpChart({
   columns,
+  visibleRange,
   emphasizedColumns = [],
   maxRank,
   series,
@@ -153,42 +185,78 @@ export function BumpChart({
 }: BumpChartProps) {
   const [containerRef, containerWidth] = useElementWidth<HTMLDivElement>();
   const svgRef = useRef<SVGSVGElement>(null);
+  const clipId = `clip-${useId().replace(/[^a-zA-Z0-9_-]/g, '')}`;
   const [hover, setHover] = useState<BumpHover | null>(null);
+  const lastPointerType = useRef<string>('mouse');
+  const reducedMotion = usePrefersReducedMotion();
   const n = columns.length;
+  const [start, end] = visibleRange ?? [0, n - 1];
 
   const seriesById = useMemo(() => new Map(series.map((s) => [s.id, s])), [series]);
-  const startLabels = useMemo(() => edgeLabels(series, 0), [series]);
-  const endLabels = useMemo(() => edgeLabels(series, n - 1), [series, n]);
-  const left = useMemo(() => gutterFor(startLabels), [startLabels]);
+  const startLabels = useMemo(() => edgeLabels(series, start), [series, start]);
+  const endLabels = useMemo(() => edgeLabels(series, end), [series, end]);
   const right = useMemo(() => gutterFor(endLabels), [endLabels]);
+  const targetLeft = useMemo(() => gutterFor(startLabels), [startLabels]);
+  const span = Math.max(1, end - start);
+  const targetPlotW = Math.max(span * MIN_COL, containerWidth - targetLeft - right);
 
-  const plotW = Math.max((n - 1) * MIN_COL, containerWidth - left - right);
+  // Everything positional tweens together, so lines slide rather than jump.
+  const layout = useTweened(
+    { start, end: start + span, left: targetLeft, plotW: targetPlotW, maxRank },
+    { duration: TWEEN_MS, snapKey: containerWidth, disabled: reducedMotion },
+  );
+  const { left, plotW } = layout;
   const plotRight = left + plotW;
   const width = left + plotW + right;
 
-  const x = (col: number) => (n <= 1 ? left + plotW / 2 : left + (col / (n - 1)) * plotW);
+  const x = (col: number) => left + ((col - layout.start) / (layout.end - layout.start)) * plotW;
   const yRank = (rank: number) => TOP + (rank - 1) * ROW;
-  const nrY = yRank(maxRank) + ROW * 1.75;
+  const nrY = yRank(layout.maxRank) + ROW * 1.75;
   const nrTop = nrY - ROW * 0.6;
   const height = nrY + ROW + BOTTOM;
   const y = (rank: number | null) => (rank == null ? nrY : yRank(rank));
+
+  // Series removed by a filter linger briefly so they can fade out.
+  const [exiting, setExiting] = useState<BumpSeries[]>([]);
+  const previousSeries = useRef(series);
+  useEffect(() => {
+    const now = new Set(series.map((s) => s.id));
+    const gone = previousSeries.current.filter((s) => !now.has(s.id));
+    previousSeries.current = series;
+    if (reducedMotion || gone.length === 0) {
+      setExiting((prev) => (prev.length ? [] : prev));
+      return;
+    }
+    setExiting(gone);
+    const timer = window.setTimeout(() => setExiting([]), EXIT_MS);
+    return () => window.clearTimeout(timer);
+  }, [series, reducedMotion]);
+  const ghosts = useMemo(() => exiting.filter((s) => !seriesById.has(s.id)), [exiting, seriesById]);
 
   const segments = useMemo(() => {
     const path = line<[number, number]>().curve(curveBumpX);
     const out: Segment[] = [];
 
-    for (const s of series) {
+    const add = (s: BumpSeries, isExiting: boolean) => {
       const firstRanked = s.ranks.findIndex((r) => r != null);
       const lastRanked = s.ranks.findLastIndex((r) => r != null);
-      if (firstRanked === -1) continue;
+      if (firstRanked === -1) return;
 
       // Walk adjacent column pairs, merging consecutive pairs of the same kind
       // (ranked→ranked vs. anything touching the NR band) into one path.
       let run: [number, number][] = [];
+      let runStart = 0;
       let runRanked: boolean | null = null;
       const flush = () => {
         if (run.length > 1 && runRanked !== null) {
-          out.push({ key: `${s.id}-${run[0]![0]}`, seriesId: s.id, d: path(run)!, color: s.color, ranked: runRanked });
+          out.push({
+            key: `${s.id}-${runStart}`,
+            seriesId: s.id,
+            d: path(run)!,
+            color: s.color,
+            ranked: runRanked,
+            exiting: isExiting,
+          });
         }
         run = [];
         runRanked = null;
@@ -205,23 +273,27 @@ export function BumpChart({
         if (runRanked !== isRanked) {
           flush();
           runRanked = isRanked;
+          runStart = i;
           run.push([x(i), y(a)]);
         }
         run.push([x(i + 1), y(b)]);
       }
       flush();
-    }
+    };
+
+    for (const s of series) add(s, false);
+    for (const s of ghosts) add(s, true);
     return out;
-    // x and y are pure functions of n, left, plotW, and maxRank.
-  }, [series, n, left, plotW, maxRank]);
+    // x and y are pure functions of `layout` and n.
+  }, [series, ghosts, layout, n]);
 
   // ---- Hover / focus ------------------------------------------------------
 
   /** The nearest ranked point (or the dropped-out teams, in the NR band) at column `col`, height `py`. */
-  function pointAt(col: number, py: number): BumpHover | null {
+  function pointAt(col: number, py: number, source: HoverSource): BumpHover | null {
     if (py >= nrTop) {
       const ids = col > 0 ? series.filter((s) => s.ranks[col] == null && s.ranks[col - 1] != null).map((s) => s.id) : [];
-      return ids.length ? { column: col, ids, unranked: true } : null;
+      return ids.length ? { column: col, ids, unranked: true, source } : null;
     }
     const target = (py - TOP) / ROW + 1;
     let best: { rank: number; ids: string[] } | null = null;
@@ -229,22 +301,38 @@ export function BumpChart({
       if (!best || Math.abs(g.rank - target) < Math.abs(best.rank - target)) best = g;
     }
     if (!best || Math.abs(best.rank - target) > 1.5) return null;
-    return { column: col, ids: best.ids, unranked: false };
+    return { column: col, ids: best.ids, unranked: false, source };
   }
 
-  function onPointerMove(e: PointerEvent<SVGSVGElement>) {
+  function pointFromEvent(e: { clientX: number; clientY: number }, source: HoverSource): BumpHover | null {
     const rect = svgRef.current!.getBoundingClientRect();
     const px = e.clientX - rect.left;
     const py = e.clientY - rect.top;
-    const col = n <= 1 ? 0 : Math.round(((px - left) / plotW) * (n - 1));
-    if (col < 0 || col > n - 1 || py < TOP - ROW / 2) return setHover(null);
-    setHover(pointAt(col, py));
+    const col = Math.round(layout.start + ((px - left) / plotW) * (layout.end - layout.start));
+    if (col < start || col > end || py < TOP - ROW / 2) return null;
+    return pointAt(col, py, source);
+  }
+
+  function onPointerMove(e: PointerEvent<SVGSVGElement>) {
+    if (e.pointerType === 'touch') return; // touch inspects on tap instead
+    setHover(pointFromEvent(e, 'pointer'));
+  }
+
+  function onClick(e: MouseEvent<SVGSVGElement>) {
+    if (lastPointerType.current === 'touch') {
+      // First tap shows the tooltip; a second tap on the same point toggles the highlight.
+      const tapped = pointFromEvent(e, 'touch');
+      if (tapped && sameHover(hover, tapped)) onToggleHighlight?.(tapped.ids[0]!);
+      else setHover(tapped);
+      return;
+    }
+    if (hover) onToggleHighlight?.(hover.ids[0]!);
   }
 
   function firstPoint(): BumpHover | null {
-    for (let col = 0; col < n; col++) {
+    for (let col = start; col <= end; col++) {
       const g = rankGroups(series, col)[0];
-      if (g) return { column: col, ids: g.ids, unranked: false };
+      if (g) return { column: col, ids: g.ids, unranked: false, source: 'keyboard' };
     }
     return null;
   }
@@ -261,16 +349,16 @@ export function BumpChart({
       case 'ArrowRight': {
         if (!cur) return move(firstPoint());
         const col = cur.column + (e.key === 'ArrowRight' ? 1 : -1);
-        if (col < 0 || col >= n) return move(null);
+        if (col < start || col > end) return move(null);
         const groups = rankGroups(series, col);
         const same = groups.find((g) => g.ids.includes(cur.ids[0]!));
-        if (same) return move({ column: col, ids: same.ids, unranked: false });
+        if (same) return move({ column: col, ids: same.ids, unranked: false, source: 'keyboard' });
         const rank = seriesById.get(cur.ids[0]!)?.ranks[cur.column] ?? 1;
         const nearest = groups.reduce<(typeof groups)[number] | null>(
           (b, g) => (!b || Math.abs(g.rank - rank) < Math.abs(b.rank - rank) ? g : b),
           null,
         );
-        return move(nearest && { column: col, ids: nearest.ids, unranked: false });
+        return move(nearest && { column: col, ids: nearest.ids, unranked: false, source: 'keyboard' });
       }
       case 'ArrowUp':
       case 'ArrowDown': {
@@ -278,7 +366,7 @@ export function BumpChart({
         const groups = rankGroups(series, cur.column);
         const i = groups.findIndex((g) => g.ids.includes(cur.ids[0]!));
         const g = groups[i + (e.key === 'ArrowDown' ? 1 : -1)];
-        return move(g ? { column: cur.column, ids: g.ids, unranked: false } : null);
+        return move(g ? { column: cur.column, ids: g.ids, unranked: false, source: 'keyboard' } : null);
       }
       case 'Enter':
       case ' ':
@@ -292,21 +380,26 @@ export function BumpChart({
     }
   }
 
+  // A hover from before a filter or range change may point at something no longer shown.
+  const liveHover =
+    hover && hover.column >= start && hover.column <= end && hover.ids.every((id) => seriesById.has(id)) ? hover : null;
+
   // ---- Highlight state ----------------------------------------------------
 
-  const activeIds = new Set([...highlightedIds, ...(hover?.ids ?? [])]);
+  const activeIds = new Set([...highlightedIds, ...(liveHover?.ids ?? [])]);
   const focusMode = activeIds.size > 0;
   const isActive = (id: string) => activeIds.has(id);
   const activeSeries = series.filter((s) => isActive(s.id));
 
   const lineProps = (seg: Segment) => {
     const active = isActive(seg.seriesId);
+    const muted = focusMode && !active;
     return {
       d: seg.d,
-      className: focusMode && !active ? 'line muted' : 'line',
-      stroke: focusMode && !active ? undefined : seg.color,
+      className: `line${muted ? ' muted' : ''}${seg.exiting ? ' exiting' : ''}`,
+      stroke: muted ? undefined : seg.color,
       strokeWidth: active ? 3 : 2,
-      strokeOpacity: seg.ranked ? (focusMode && !active ? 1 : 0.9) : focusMode && !active ? 0.6 : 0.45,
+      strokeOpacity: seg.ranked ? (muted ? 1 : 0.9) : muted ? 0.6 : 0.45,
       strokeDasharray: seg.ranked ? undefined : '2 4',
     };
   };
@@ -315,23 +408,26 @@ export function BumpChart({
     (a, b) => Number(isActive(a.seriesId)) - Number(isActive(b.seriesId)) || Number(a.ranked) - Number(b.ranked),
   );
 
-  const ranks = Array.from({ length: maxRank }, (_, i) => i + 1);
+  const ranks = Array.from({ length: Math.round(layout.maxRank) }, (_, i) => i + 1);
+  const visibleCols = columns.map((_, i) => i).filter((i) => x(i) >= left - 1 && x(i) <= plotRight + 1);
 
   // Tooltip anchor: the hovered point, flipped left near the right edge.
-  const tooltip = hover && (() => {
-    const first = seriesById.get(hover.ids[0]!);
-    const ty = hover.unranked ? nrY : y(first?.ranks[hover.column] ?? null);
-    const tx = x(hover.column);
-    const flip = tx + TOOLTIP_FLIP_ROOM > width;
-    return {
-      style: {
-        left: flip ? undefined : tx + TOOLTIP_OFFSET,
-        right: flip ? width - tx + TOOLTIP_OFFSET : undefined,
-        top: Math.max(0, Math.min(ty - 20, height - 140)),
-      },
-      body: renderTooltip ? renderTooltip(hover) : defaultTooltip(seriesById, hover, columns),
-    };
-  })();
+  const tooltip =
+    liveHover &&
+    (() => {
+      const first = seriesById.get(liveHover.ids[0]!);
+      const ty = liveHover.unranked ? nrY : y(first?.ranks[liveHover.column] ?? null);
+      const tx = x(liveHover.column);
+      const flip = tx + TOOLTIP_FLIP_ROOM > width;
+      return {
+        style: {
+          left: flip ? undefined : tx + TOOLTIP_OFFSET,
+          right: flip ? width - tx + TOOLTIP_OFFSET : undefined,
+          top: Math.max(0, Math.min(ty - 20, height - 140)),
+        },
+        body: renderTooltip ? renderTooltip(liveHover) : defaultTooltip(seriesById, liveHover, columns),
+      };
+    })();
 
   return (
     <div className="bump-chart" ref={containerRef}>
@@ -342,25 +438,35 @@ export function BumpChart({
         role="img"
         aria-label={`${ariaLabel}. Use arrow keys to move between points and Enter to highlight a team.`}
         tabIndex={0}
-        className={hover ? 'has-hover' : undefined}
+        className={liveHover ? 'has-hover' : undefined}
+        onPointerDown={(e) => (lastPointerType.current = e.pointerType)}
         onPointerMove={onPointerMove}
-        onPointerLeave={() => setHover(null)}
-        onClick={() => hover && onToggleHighlight?.(hover.ids[0]!)}
+        onPointerLeave={(e) => e.pointerType !== 'touch' && setHover(null)}
+        onClick={onClick}
         onKeyDown={onKeyDown}
-        onFocus={(e) => e.target === e.currentTarget && !hover && setHover(firstPoint())}
+        onFocus={(e) => {
+          // Only start at the first point for keyboard focus, not a click or tap.
+          if (e.target === e.currentTarget && !hover && e.currentTarget.matches(':focus-visible')) setHover(firstPoint());
+        }}
         onBlur={() => setHover(null)}
       >
+        <defs>
+          <clipPath id={clipId}>
+            <rect x={left - CLIP_PAD} y={0} width={plotW + 2 * CLIP_PAD} height={height} />
+          </clipPath>
+        </defs>
+
         {/* Column guides and headers */}
-        {columns.map((label, i) => (
+        {visibleCols.map((i) => (
           <g key={i}>
             <line className="grid" x1={x(i)} x2={x(i)} y1={TOP - ROW / 2} y2={nrY + ROW / 2} />
             <text
-              className={`col-label${emphasizedColumns.includes(i) ? ' final' : ''}${hover?.column === i ? ' current' : ''}`}
+              className={`col-label${emphasizedColumns.includes(i) ? ' final' : ''}${liveHover?.column === i ? ' current' : ''}`}
               x={x(i)}
               y={TOP - ROW}
               textAnchor="middle"
             >
-              {label}
+              {columns[i]}
             </text>
           </g>
         ))}
@@ -382,7 +488,9 @@ export function BumpChart({
         </text>
 
         {/* Crosshair at the hovered column */}
-        {hover && <line className="crosshair" x1={x(hover.column)} x2={x(hover.column)} y1={TOP - ROW / 2} y2={nrY + ROW / 2} />}
+        {liveHover && (
+          <line className="crosshair" x1={x(liveHover.column)} x2={x(liveHover.column)} y1={TOP - ROW / 2} y2={nrY + ROW / 2} />
+        )}
 
         {/* Rank ticks on both sides */}
         {ranks.map((r) => (
@@ -396,53 +504,55 @@ export function BumpChart({
           </g>
         ))}
 
-        {/* Lines */}
-        <g fill="none" strokeLinecap="round" strokeLinejoin="round">
-          {orderedSegments.map((seg) => (
-            <path key={seg.key} {...lineProps(seg)} />
-          ))}
-        </g>
+        <g clipPath={`url(#${clipId})`}>
+          {/* Lines */}
+          <g fill="none" strokeLinecap="round" strokeLinejoin="round">
+            {orderedSegments.map((seg) => (
+              <path key={seg.key} {...lineProps(seg)} />
+            ))}
+          </g>
 
-        {/* Dots for every ranked point not drawn as a rank pill */}
-        <g>
-          {series.map((s) =>
-            isActive(s.id)
-              ? null
-              : s.ranks.map((r, i) =>
-                  r == null ? null : (
-                    <circle
-                      key={`${s.id}-${i}`}
-                      className={focusMode ? 'dot muted' : 'dot'}
-                      cx={x(i)}
-                      cy={yRank(r)}
-                      r={DOT_R}
-                      fill={focusMode ? undefined : s.color}
-                    />
-                  ),
+          {/* Dots for every ranked point not drawn as a rank pill */}
+          <g>
+            {[...series, ...ghosts].map((s) => {
+              if (isActive(s.id)) return null;
+              const isGhost = !seriesById.has(s.id);
+              return s.ranks.map((r, i) =>
+                r == null ? null : (
+                  <circle
+                    key={`${s.id}-${i}`}
+                    className={`dot${focusMode ? ' muted' : ''}${isGhost ? ' exiting' : ''}`}
+                    cx={x(i)}
+                    cy={yRank(r)}
+                    r={DOT_R}
+                    fill={focusMode ? undefined : s.color}
+                  />
                 ),
-          )}
-        </g>
-
-        {/* Active series: a rank at every point */}
-        <g>
-          {activeSeries.map((s) =>
-            s.ranks.map((r, i) => {
-              if (r == null) return null;
-              const text = rankText(s, i);
-              const w = Math.max(PILL_H + 2, textWidth(text, PILL_FONT) + 10);
-              return (
-                <g key={`${s.id}-${i}`} transform={`translate(${x(i)},${yRank(r)})`}>
-                  <rect className="rank-pill-bg" x={-w / 2} y={-PILL_H / 2} width={w} height={PILL_H} rx={PILL_H / 2} fill={s.color} />
-                  <text className="rank-pill" textAnchor="middle" dy="0.35em" fill={inkOn(s.color)}>
-                    {text}
-                  </text>
-                </g>
               );
-            }),
-          )}
+            })}
+          </g>
+
+          {/* Active series: a rank at every point */}
+          <g>
+            {activeSeries.map((s) =>
+              s.ranks.map((r, i) => {
+                if (r == null) return null;
+                const text = rankText(s, i);
+                const w = Math.max(PILL_H + 2, textWidth(text, PILL_FONT) + 10);
+                return (
+                  <g key={`${s.id}-${i}`} className="pill" transform={`translate(${x(i)},${yRank(r)})`}>
+                    <rect className="rank-pill-bg" x={-w / 2} y={-PILL_H / 2} width={w} height={PILL_H} rx={PILL_H / 2} fill={s.color} />
+                    <text className="rank-pill" textAnchor="middle" dy="0.35em" fill={inkOn(s.color)}>
+                      {text}
+                    </text>
+                  </g>
+                );
+              }),
+            )}
+          </g>
         </g>
 
-        {/* Team names at both ends; ties share one label */}
+        {/* Team names at both ends of the visible range; ties share one label */}
         {startLabels.map((l) => (
           <text
             key={`s${l.rank}`}

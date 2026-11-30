@@ -4,8 +4,6 @@ import type { Poll, RankEntry } from '../data/types';
 interface Props {
   hover: BumpHover;
   poll: Poll;
-  /** Index of the chart's first column within poll.releases (the range start). */
-  offset: number;
   pollName: string;
   seriesById: Map<string, BumpSeries>;
   highlightedIds: string[];
@@ -37,19 +35,20 @@ function Change({ poll, index, teamId }: { poll: Poll; index: number; teamId: nu
   );
 }
 
-export function PollTooltip({ hover, poll, offset, pollName, seriesById, highlightedIds, maxHighlights }: Props) {
-  const index = offset + hover.column;
+export function PollTooltip({ hover, poll, pollName, seriesById, highlightedIds, maxHighlights }: Props) {
+  const index = hover.column;
   const release = poll.releases[index];
   const prev = poll.releases[index - 1];
   if (!release) return null;
 
   const firstId = hover.ids[0]!;
   const isHighlighted = highlightedIds.includes(firstId);
+  const action = { pointer: 'Click', touch: 'Tap again', keyboard: 'Press Enter' }[hover.source];
   const hint = isHighlighted
-    ? 'Click to remove highlight'
+    ? `${action} to remove highlight`
     : highlightedIds.length >= maxHighlights
       ? `Up to ${maxHighlights} highlights; remove one to add another`
-      : 'Click to highlight';
+      : `${action} to highlight`;
 
   return (
     <>
