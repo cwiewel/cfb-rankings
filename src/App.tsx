@@ -2,9 +2,12 @@ import { useMemo, useState } from 'react';
 import { BumpChart } from './chart/BumpChart';
 import { RangeSlider } from './controls/RangeSlider';
 import { SegmentedControl, type SegmentOption } from './controls/SegmentedControl';
+import { TeamSearch, type SelectedTeam, type TeamOption } from './controls/TeamSearch';
+import { PollTooltip } from './components/PollTooltip';
 import { useSeason, useStaticData } from './data/useData';
 import type { DataIndex, PollKey, Season, Teams } from './data/types';
-import { filterSeries } from './lib/filterSeries';
+import { readableTeamColor } from './lib/color';
+import { bestRank, filterSeries } from './lib/filterSeries';
 import { maxPollSize, pollToSeries } from './lib/pollToSeries';
 import { THEMES, useThemeName } from './theme';
 
@@ -13,6 +16,7 @@ const SHORT_POLL_NAMES: Record<PollKey, string> = { ap: 'AP', coaches: 'Coaches'
 /** First season CFBD has each poll; used to explain disabled options. */
 const POLL_FIRST_SEASON: Record<PollKey, number> = { ap: 1936, coaches: 2001, cfp: 2014 };
 const TOP_N_CHOICES = [15, 10, 5];
+const MAX_HIGHLIGHTS = 3;
 
 /** The user's chosen poll if the season has it, else the first poll it does have. */
 function effectivePoll(season: Season, wanted: PollKey): PollKey | null {
@@ -48,6 +52,8 @@ function Explorer({ index, teams }: ExplorerProps) {
   const [topN, setTopN] = useState<number | null>(null);
   /** Range is tied to one season + poll; any other key means "full range". */
   const [range, setRange] = useState<{ key: string; start: number; end: number } | null>(null);
+  /** Highlighted team ids, kept across seasons and polls. */
+  const [highlighted, setHighlighted] = useState<string[]>([]);
 
   const { season, loading, error } = useSeason(year);
   const summary = index.seasons.find((s) => s.year === year);
@@ -62,8 +68,35 @@ function Explorer({ index, teams }: ExplorerProps) {
   const activeTopN = topN != null && topN < pollSize ? topN : null;
 
   const allSeries = useMemo(() => (poll ? pollToSeries(poll, teams, theme) : []), [poll, teams, theme]);
-  const series = useMemo(() => filterSeries(allSeries, start, end, activeTopN), [allSeries, start, end, activeTopN]);
+  const inRange = useMemo(() => filterSeries(allSeries, start, end, null), [allSeries, start, end]);
+  const series = useMemo(
+    () => filterSeries(allSeries, start, end, activeTopN, new Set(highlighted)),
+    [allSeries, start, end, activeTopN, highlighted],
+  );
+  const seriesById = useMemo(() => new Map(series.map((s) => [s.id, s])), [series]);
+  /** Highlighted teams shown only because they're highlighted (they'd fail the Top N cut). */
+  const extraHighlighted =
+    activeTopN == null ? 0 : series.filter((s) => (bestRank(s.ranks) ?? Infinity) > activeTopN).length;
   const releases = poll ? poll.releases.slice(start, end + 1) : [];
+
+  const toggleHighlight = (id: string) =>
+    setHighlighted((h) => (h.includes(id) ? h.filter((x) => x !== id) : h.length < MAX_HIGHLIGHTS ? [...h, id] : h));
+
+  // Search covers every team ranked in the selected weeks, ignoring Top N.
+  const searchOptions: TeamOption[] = useMemo(
+    () => inRange.map((s) => ({ id: s.id, name: s.name, color: s.color, bestRank: bestRank(s.ranks) ?? Infinity })),
+    [inRange],
+  );
+  const selectedTeams: SelectedTeam[] = highlighted.map((id) => {
+    const team = teams[id];
+    const inView = seriesById.get(id);
+    return {
+      id,
+      name: team?.school ?? `Team ${id}`,
+      color: inView?.color ?? readableTeamColor(team?.color ?? null, team?.altColor ?? null, theme.surface, theme.textMuted),
+      inView: Boolean(inView),
+    };
+  });
 
   const pollOptions: SegmentOption[] = POLL_ORDER.map((p) => {
     const available = Boolean(summary?.polls[p]);
@@ -92,8 +125,10 @@ function Explorer({ index, teams }: ExplorerProps) {
         </h1>
         {poll && (
           <p>
-            {series.length} teams{activeTopN ? ` that reached the top ${activeTopN}` : ''}, {releases[0]?.label} to{' '}
-            {releases.at(-1)?.label}. Faint dashed lines are teams outside the poll.
+            {series.length - extraHighlighted} teams{activeTopN ? ` that reached the top ${activeTopN}` : ''}
+            {extraHighlighted > 0 ? ` (plus ${extraHighlighted} highlighted)` : ''}, {releases[0]?.label} to{' '}
+            {releases.at(-1)?.label}. Faint dashed lines are teams outside the poll. Hover for details; click a line or
+            search to highlight up to {MAX_HIGHLIGHTS} teams.
           </p>
         )}
       </header>
@@ -133,6 +168,15 @@ function Explorer({ index, teams }: ExplorerProps) {
           value={activeTopN == null ? 'all' : String(activeTopN)}
           onChange={(v) => setTopN(v === 'all' ? null : Number(v))}
         />
+
+        <TeamSearch
+          options={searchOptions}
+          selected={selectedTeams}
+          max={MAX_HIGHLIGHTS}
+          onAdd={toggleHighlight}
+          onRemove={toggleHighlight}
+          onClear={() => setHighlighted([])}
+        />
       </div>
 
       {error && <p className="status">{error}</p>}
@@ -145,6 +189,19 @@ function Explorer({ index, teams }: ExplorerProps) {
             emphasizedColumns={releases.flatMap((r, i) => (r.isFinal ? [i] : []))}
             maxRank={Math.max(...releases.map((r) => r.pollSize))}
             series={series}
+            highlightedIds={highlighted}
+            onToggleHighlight={toggleHighlight}
+            renderTooltip={(hover) => (
+              <PollTooltip
+                hover={hover}
+                poll={poll}
+                offset={start}
+                pollName={pollName}
+                seriesById={seriesById}
+                highlightedIds={highlighted}
+                maxHighlights={MAX_HIGHLIGHTS}
+              />
+            )}
             ariaLabel={`${shownYear} ${pollName} rankings, ${releases[0]?.label} to ${releases.at(-1)?.label}, ${series.length} teams`}
           />
         </div>

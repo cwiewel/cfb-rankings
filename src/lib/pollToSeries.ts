@@ -5,7 +5,7 @@ import { readableTeamColor } from './color';
 
 /** Converts one poll's releases into bump-chart series, one per team ever ranked. */
 export function pollToSeries(poll: Poll, teams: Teams, theme: Theme): BumpSeries[] {
-  const rankByRelease = poll.releases.map((rel) => new Map(rel.ranks.map((e) => [e.teamId, e.rank])));
+  const entryByRelease = poll.releases.map((rel) => new Map(rel.ranks.map((e) => [e.teamId, e])));
   const teamIds = new Set(poll.releases.flatMap((rel) => rel.ranks.map((e) => e.teamId)));
 
   return [...teamIds].map((id) => {
@@ -14,7 +14,9 @@ export function pollToSeries(poll: Poll, teams: Teams, theme: Theme): BumpSeries
       id: String(id),
       name: team?.school ?? `Team ${id}`,
       color: readableTeamColor(team?.color ?? null, team?.altColor ?? null, theme.surface, theme.textMuted),
-      ranks: rankByRelease.map((m) => m.get(id) ?? null),
+      ranks: entryByRelease.map((m) => m.get(id)?.rank ?? null),
+      // From the poll itself, so a tie still shows when the partner is filtered out.
+      tied: entryByRelease.map((m) => m.get(id)?.tied ?? false),
     };
   });
 }

@@ -8,6 +8,10 @@
   --text-secondary: #52514e;
   --text-muted: #7a7974;
   --focus: #2a78d6;
+  --deemph: #d3d2cc;
+  --up: #0a7d32;
+  --down: #c5281c;
+  --shadow: 0 4px 16px rgb(0 0 0 / 0.12);
   --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
   color-scheme: light;
 }
@@ -21,6 +25,10 @@
     --text-secondary: #c3c2b7;
     --text-muted: #8f8e86;
     --focus: #3987e5;
+    --deemph: #3d3d3a;
+    --up: #3fb950;
+    --down: #f85149;
+    --shadow: 0 4px 16px rgb(0 0 0 / 0.5);
     color-scheme: dark;
   }
 }
@@ -62,6 +70,7 @@ body {
 
 /* Chart: scrolls horizontally inside its container when there isn't room. */
 .bump-chart {
+  position: relative;
   margin-top: 16px;
   overflow-x: auto;
 }
@@ -69,6 +78,20 @@ body {
 .bump-chart svg {
   display: block;
   font-family: var(--font-sans);
+}
+
+.bump-chart svg:focus {
+  outline: none;
+}
+
+.bump-chart svg:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: -2px;
+  border-radius: 6px;
+}
+
+.bump-chart svg.has-hover {
+  cursor: pointer;
 }
 
 .bump-chart .col-label {
@@ -121,7 +144,7 @@ body {
 .controls {
   display: flex;
   flex-wrap: wrap;
-  align-items: flex-end;
+  align-items: flex-start;
   gap: 16px 28px;
   margin-top: 20px;
 }
@@ -319,4 +342,265 @@ body {
 
 .chart-frame.stale {
   opacity: 0.5;
+}
+
+/* ---------- Highlight mode ---------- */
+.bump-chart .line.muted {
+  stroke: var(--deemph);
+}
+
+.bump-chart .dot.muted {
+  fill: var(--deemph);
+}
+
+.bump-chart .team-label.dim {
+  fill: var(--text-muted);
+}
+
+.bump-chart .col-label.current {
+  fill: var(--text-primary);
+  font-weight: 600;
+}
+
+.bump-chart .crosshair {
+  stroke: var(--text-muted);
+  stroke-width: 1;
+}
+
+.bump-chart .rank-pill-bg {
+  stroke: var(--surface);
+  stroke-width: 2;
+}
+
+/* Keep in sync with PILL_FONT in BumpChart.tsx. */
+.bump-chart .rank-pill {
+  font: 600 11px system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font-variant-numeric: tabular-nums;
+  pointer-events: none;
+}
+
+/* ---------- Tooltip ---------- */
+.chart-tooltip {
+  position: absolute;
+  z-index: 2;
+  min-width: 200px;
+  max-width: 300px;
+  padding: 10px 12px;
+  border: 1px solid var(--hairline);
+  border-radius: 8px;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  font-size: 0.8125rem;
+  pointer-events: none;
+}
+
+.tooltip-title {
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.tooltip-sub {
+  font-weight: 400;
+  color: var(--text-secondary);
+}
+
+.tooltip-team + .tooltip-team {
+  margin-top: 6px;
+}
+
+.tooltip-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.tooltip-value {
+  font-size: 1rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.tooltip-name {
+  color: var(--text-primary);
+}
+
+.tooltip-detail {
+  margin-left: 22px;
+  color: var(--text-secondary);
+  font-size: 0.75rem;
+}
+
+.tooltip-hint {
+  margin-top: 8px;
+  padding-top: 6px;
+  border-top: 1px solid var(--hairline);
+  color: var(--text-muted);
+  font-size: 0.75rem;
+}
+
+.line-key {
+  flex: none;
+  display: inline-block;
+  width: 14px;
+  height: 3px;
+  border-radius: 2px;
+}
+
+.change {
+  margin-left: auto;
+  padding-left: 8px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.change.up {
+  color: var(--up);
+}
+
+.change.down {
+  color: var(--down);
+}
+
+.change.new,
+.change.same {
+  color: var(--text-secondary);
+  font-weight: 400;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* ---------- Team search ---------- */
+.team-search {
+  position: relative;
+  min-width: 220px;
+}
+
+.combobox {
+  position: relative;
+}
+
+.combobox input {
+  width: 100%;
+  height: 32px;
+  padding: 0 10px;
+  border: 1px solid var(--hairline);
+  border-radius: 6px;
+  background: var(--surface);
+  color: var(--text-primary);
+  font: inherit;
+  font-size: 0.875rem;
+}
+
+.combobox input:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: -1px;
+}
+
+.combobox input:disabled {
+  background: var(--surface-2);
+  color: var(--text-muted);
+}
+
+.combobox-list {
+  position: absolute;
+  z-index: 3;
+  top: calc(100% + 4px);
+  left: 0;
+  right: 0;
+  margin: 0;
+  padding: 4px;
+  list-style: none;
+  border: 1px solid var(--hairline);
+  border-radius: 8px;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+.combobox-list li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 8px;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  cursor: pointer;
+}
+
+.combobox-list li.active {
+  background: var(--surface-2);
+}
+
+.option-meta {
+  margin-left: auto;
+  color: var(--text-muted);
+  font-size: 0.75rem;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  max-width: 420px;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 2px 4px 2px 8px;
+  border: 1px solid var(--hairline);
+  border-radius: 999px;
+  background: var(--surface-2);
+  font-size: 0.8125rem;
+}
+
+.chip.out {
+  color: var(--text-muted);
+}
+
+.chip-note {
+  font-size: 0.75rem;
+}
+
+.chip button,
+.clear-all {
+  border: 0;
+  background: none;
+  color: var(--text-secondary);
+  font: inherit;
+  cursor: pointer;
+}
+
+.chip button {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  font-size: 1rem;
+  line-height: 1;
+}
+
+.chip button:hover {
+  background: var(--hairline);
+  color: var(--text-primary);
+}
+
+.clear-all {
+  font-size: 0.8125rem;
+  text-decoration: underline;
+}
+
+.chip button:focus-visible,
+.clear-all:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 1px;
 }

@@ -1,5 +1,5 @@
-/** Minimum contrast against the surface for a team's line to stay visible. */
-const MIN_LINE_CONTRAST = 2;
+/** Minimum contrast against the surface for a team's line to stay visible (WCAG non-text contrast). */
+const MIN_LINE_CONTRAST = 3;
 /** Below this (max−min channel spread, 0–1) a color counts as black/white/gray. */
 const MIN_CHROMA = 0.15;
 
@@ -35,8 +35,41 @@ function chroma([r, g, b]: Rgb): number {
   return (Math.max(r, g, b) - Math.min(r, g, b)) / 255;
 }
 
-function mix(a: Rgb, b: Rgb, t: number): Rgb {
-  return [0, 1, 2].map((i) => a[i]! + (b[i]! - a[i]!) * t) as Rgb;
+type Hsl = [number, number, number];
+
+function toHsl([r, g, b]: Rgb): Hsl {
+  const [rn, gn, bn] = [r / 255, g / 255, b / 255];
+  const max = Math.max(rn, gn, bn);
+  const min = Math.min(rn, gn, bn);
+  const l = (max + min) / 2;
+  if (max === min) return [0, 0, l];
+  const d = max - min;
+  const s = l > 0.5 ? d / (2 - max - min) : d / (max + min);
+  const h = max === rn ? (gn - bn) / d + (gn < bn ? 6 : 0) : max === gn ? (bn - rn) / d + 2 : (rn - gn) / d + 4;
+  return [h / 6, s, l];
+}
+
+function fromHsl([h, s, l]: Hsl): Rgb {
+  if (s === 0) return [l * 255, l * 255, l * 255];
+  const q = l < 0.5 ? l * (1 + s) : l + s - l * s;
+  const p = 2 * l - q;
+  const channel = (t: number) => {
+    const tt = t < 0 ? t + 1 : t > 1 ? t - 1 : t;
+    if (tt < 1 / 6) return p + (q - p) * 6 * tt;
+    if (tt < 1 / 2) return q;
+    if (tt < 2 / 3) return p + (q - p) * (2 / 3 - tt) * 6;
+    return p;
+  };
+  return [channel(h + 1 / 3) * 255, channel(h) * 255, channel(h - 1 / 3) * 255];
+}
+
+/** White or near-black, whichever reads better as text on top of `fill`. */
+export function inkOn(fill: string): string {
+  const rgb = parseHex(fill);
+  if (!rgb) return '#ffffff';
+  const white: Rgb = [255, 255, 255];
+  const dark: Rgb = [11, 11, 11];
+  return contrast(rgb, white) >= contrast(rgb, dark) ? '#ffffff' : '#0b0b0b';
 }
 
 /**
@@ -46,7 +79,8 @@ function mix(a: Rgb, b: Rgb, t: number): Rgb {
  * 2. the alternate color, if the primary is black/white/gray and the
  *    alternate is a readable real color (e.g. Cincinnati black -> red);
  * 3. otherwise the primary, lightened (dark theme) or darkened (light theme)
- *    just enough to pass (e.g. USC cardinal stays red, LSU purple stays purple).
+ *    in HSL just enough to pass (e.g. USC cardinal stays red, LSU purple
+ *    stays purple, Michigan navy becomes a mid blue).
  */
 export function readableTeamColor(
   color: string | null,
@@ -64,9 +98,12 @@ export function readableTeamColor(
     return toHex(alt);
   }
 
-  const target: Rgb = relativeLuminance(bg) < 0.5 ? [255, 255, 255] : [0, 0, 0];
-  for (let t = 0.05; t < 1; t += 0.05) {
-    const adjusted = mix(primary, target, t);
+  // Step lightness (not saturation) away from the surface, so navy becomes a
+  // clear blue rather than a washed-out gray-blue.
+  const [h, sat, l] = toHsl(primary);
+  const step = relativeLuminance(bg) < 0.5 ? 0.02 : -0.02;
+  for (let ll = l + step; ll > 0 && ll < 1; ll += step) {
+    const adjusted = fromHsl([h, sat, ll]);
     if (contrast(adjusted, bg) >= MIN_LINE_CONTRAST) return toHex(adjusted);
   }
   return fallback;
