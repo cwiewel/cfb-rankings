@@ -7,6 +7,7 @@
   --text-primary: #0b0b0b;
   --text-secondary: #52514e;
   --text-muted: #7a7974;
+  --focus: #2a78d6;
   --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
   color-scheme: light;
 }
@@ -19,6 +20,7 @@
     --text-primary: #f0efec;
     --text-secondary: #c3c2b7;
     --text-muted: #8f8e86;
+    --focus: #3987e5;
     color-scheme: dark;
   }
 }
@@ -113,4 +115,208 @@ body {
 .bump-chart .dot {
   stroke: var(--surface);
   stroke-width: 2;
+}
+
+/* ---------- Controls: one row above the chart ---------- */
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 16px 28px;
+  margin-top: 20px;
+}
+
+.control {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+}
+
+.control-label {
+  padding: 0;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.control select {
+  height: 32px;
+  padding: 0 28px 0 10px;
+  border: 1px solid var(--hairline);
+  border-radius: 6px;
+  background: var(--surface);
+  color: var(--text-primary);
+  font: inherit;
+  font-size: 0.875rem;
+}
+
+/* Segmented control: radio inputs styled as a button group */
+.segmented-options {
+  display: inline-flex;
+  padding: 2px;
+  border: 1px solid var(--hairline);
+  border-radius: 8px;
+  background: var(--surface-2);
+}
+
+.segmented-options label {
+  position: relative;
+  display: block;
+}
+
+.segmented-options input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  margin: 0;
+  cursor: pointer;
+}
+
+.segmented-options span {
+  display: block;
+  padding: 5px 12px;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  white-space: nowrap;
+}
+
+.segmented-options input:hover:not(:disabled) + span {
+  color: var(--text-primary);
+}
+
+.segmented-options input:checked + span {
+  background: var(--surface);
+  color: var(--text-primary);
+  font-weight: 600;
+  box-shadow: 0 0 0 1px var(--hairline);
+}
+
+.segmented-options input:disabled {
+  cursor: not-allowed;
+}
+
+.segmented-options input:disabled + span {
+  color: var(--text-muted);
+  opacity: 0.5;
+}
+
+.segmented-options input:focus-visible + span {
+  outline: 2px solid var(--focus);
+  outline-offset: 1px;
+}
+
+/* Range slider: two overlapping native range inputs on one track */
+.control.range {
+  flex: 1 1 280px;
+  max-width: 520px;
+}
+
+.range-value {
+  margin-left: 8px;
+  font-weight: 400;
+  color: var(--text-primary);
+}
+
+.range-slider {
+  position: relative;
+  height: 32px;
+}
+
+/* Inset by the thumb radius so the fill lines up with the thumb centers. */
+.range-track {
+  position: absolute;
+  left: 8px;
+  right: 8px;
+  top: 50%;
+  height: 4px;
+  transform: translateY(-50%);
+  border-radius: 2px;
+  background: var(--hairline);
+}
+
+.range-fill {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  border-radius: 2px;
+  background: var(--text-secondary);
+}
+
+.range-slider input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  background: none;
+  pointer-events: none;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+/* The input covers the whole track; the focus ring goes on the thumb instead. */
+.range-slider input:focus {
+  outline: none;
+}
+
+.range-slider input::-webkit-slider-runnable-track {
+  background: none;
+  height: 100%;
+}
+
+.range-slider input::-moz-range-track {
+  background: none;
+}
+
+.range-slider input::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  pointer-events: auto;
+  width: 16px;
+  height: 16px;
+  margin-top: 8px;
+  border-radius: 50%;
+  border: 2px solid var(--surface);
+  background: var(--text-primary);
+  box-shadow: 0 0 0 1px var(--hairline);
+  cursor: grab;
+}
+
+.range-slider input::-moz-range-thumb {
+  pointer-events: auto;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 2px solid var(--surface);
+  background: var(--text-primary);
+  box-shadow: 0 0 0 1px var(--hairline);
+  cursor: grab;
+}
+
+.range-slider input:focus-visible::-webkit-slider-thumb {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.range-slider input:focus-visible::-moz-range-thumb {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.range-slider input:disabled::-webkit-slider-thumb {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* Refetch keeps the frame: the previous chart stays, dimmed, while the next season loads. */
+.chart-frame {
+  transition: opacity 150ms ease;
+}
+
+.chart-frame.stale {
+  opacity: 0.5;
 }

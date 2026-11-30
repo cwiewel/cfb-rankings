@@ -192,8 +192,8 @@ Notes:
 ## Milestones
 
 1. ~~**Data:** answer the Verify questions, write `DATA_NOTES.md`, build the fetch script, backfill all seasons, commit JSON.~~ Done.
-2. **Static chart:** render one hardcoded season of AP as a bump chart with the NR band.
-3. **Controls:** season picker, poll picker, Top N, range slider.
+2. ~~**Static chart:** render one hardcoded season of AP as a bump chart with the NR band.~~ Done.
+3. ~~**Controls:** season picker, poll picker, Top N, range slider.~~ Done. The mobile drawer for controls is still part of Milestone 5.
 4. **Highlight + search + tooltips + tie handling.**
 5. **Polish and deploy:** transitions, mobile layout, GitHub Pages deploy. Decide whether to hand-patch the known data gaps (2007 Dec 2 poll, 2001 final).
 6. **Automation:** weekly GitHub Action for in-season refresh.
