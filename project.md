@@ -164,12 +164,24 @@ Notes:
 - **Poll overlay for highlighted teams:** for a highlighted team, overlay its AP line (solid) with its CFP line (dashed) to show media vs. committee gaps.
 - **Shareable URLs:** encode season, poll, top N, range, and highlighted teams in the URL hash so a view can be linked.
 - **Story annotations:** small markers for notable moves (largest single-week drop/rise in the selected range).
+- **Season notes:** a short panel of superlatives for the selected season and poll. Clicking a note highlights that team, and the same calculations can drive the story-annotation markers. Everything comes from data already in `public/data`; no new API calls.
+  - Biggest one-week rise and biggest one-week fall, counting only teams ranked in both polls.
+  - Highest-ranked team to fall out of the poll, and best debut or re-entry. Moves into or out of the NR band have no rank change to measure, so they get their own notes.
+  - Biggest gain and biggest drop from the first poll to the last, counting only teams ranked in both.
+  - Best finish by a team unranked in the first poll, and best first-poll team unranked at the end. These are often the biggest stories, e.g. 2007 Missouri (unranked → #4) and 2025 Penn State (#2 → unranked).
+  - Respect the range slider: "first poll" and "last poll" mean the ends of the selected range (Preseason and Final by default). Before 1950 there's no preseason poll, so label it "first poll", not "preseason".
+  - Compare tied teams by their rank number. When several teams share a superlative, list them all.
+  - Sample output for 2007 AP: biggest rise South Florida #18 → #6 (Week 6); biggest fall Wisconsin #5 → #19 (Week 7); highest to fall out Michigan #5 (Week 2); Preseason → Final best Georgia #13 → #2, worst Wisconsin #7 → #24.
 
 ### Stretch goals
 
 - **Multi-season tab:** a second tab at the top of the page. Pick a school (or several), x-axis is seasons, y-axis is final rank (or preseason vs. final as paired points). Example: one program's final AP rank 2000–2025.
 - ~~**Points mode:**~~ Dropped. There's no receiving-votes data, so unranked teams can't be placed, and AP only has points from 2014. A ranked-teams-only version would be possible for recent seasons if it ever seems worth it.
 - **Preseason vs. final scatter:** one dot per team, preseason rank vs. final rank, to surface the biggest overachievers and collapses.
+- **Explain big moves with the game behind them:** when hovering a large rise or drop, say why, e.g. "No. 5 Michigan lost 34–32 at home to unranked App State → dropped out" or "No. 22 [team] beat No. 3 [team] → up 11". It should also cover teams that move without playing, e.g. "Idle; moved up 2 after No. 1 and No. 2 lost". Pairs naturally with the v1.1 story annotations, and it would also supply the win–loss records missing from the tooltip.
+  - **Data (checked 2026-11-29):** CFBD `GET /games?year=YYYY&seasonType=both` returns every game with `homeId`/`awayId` (the same IDs as the polls), scores, `week`, `seasonType`, `startDate`, and `neutralSite`. That's one call per season: about 91 to backfill, plus 1 per week for the current season. Raw responses are 0.5–1 MB per season, mostly FCS games, so the fetch script should keep only games involving a team ranked that season. All 33 ranked teams in 1936 have scored games, so coverage goes all the way back.
+  - **Matching games to poll releases:** in modern seasons, poll "Week N" reflects game week N−1, and the postseason "Final" reflects the bowls. Example: Michigan lost to App State in game week 1 and dropped out in poll "Week 2" of 2007. Older seasons are offset differently because the AP poll started mid-season. In 1936, Northwestern beat Minnesota in game week 7 and took #1 in poll "Week 3". The offset needs to be worked out per season, either by matching ranked teams' losses to their drops or from game dates. Game dates could also catch missing polls like 2007's Dec 2 release.
+  - An opponent's rank should be its rank in the previous release of the same poll, i.e. its rank when the game was played.
 
 ---
 
