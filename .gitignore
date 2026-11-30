@@ -1,0 +1,13 @@
+# Secrets
+.env
+.env.*
+
+# Raw CFBD API responses (local cache; public/data is the committed output)
+data/raw/
+
+# Dependencies / build output
+node_modules/
+dist/
+
+# OS
+.DS_Store
