@@ -143,7 +143,7 @@ So: draw tied teams at the same y position, label them `T-N`, and never assume r
 
 - `conference` on each rank entry reflects that season, so storing it per entry is the right call. The 1936 data shows `Big 6`, `Southwest`, `Pacific`, and `FBS Independents`.
 - `school` comes in each rank entry, but it's only for display and debugging. Always key on `teamId`.
-- The current season (2026) is partly published. On Sunday Nov 29, AP and Coaches already had the week 14 release, but CFP only went to week 13 because CFP rankings come out on Tuesdays. The weekly cron (spec suggests Tuesdays) will pick up all three.
+- The current season (2026) is partly published. On Sunday Nov 29, AP and Coaches already had the week 14 release, but CFP only went to week 13 because CFP rankings come out on Tuesdays. The refresh workflow runs Monday (after AP and Coaches) and Wednesday (after CFP), so it picks up all three.
 - Raw response sizes are about 16 KB (1936), 94 KB (2007), and 220 KB (2025). Most of the size in newer seasons comes from FCS and Division II/III polls that we drop.
 
 ---
@@ -200,6 +200,6 @@ node scripts/fetch-rankings.mjs --offline    # no API calls; rebuild public/data
 - an AP/Coaches season with no poll for the CFP selection-day week
 - teams in a poll that aren't in `/teams` (the script refetches `/teams` once before warning)
 
-**Cost:** a full backfill is 92 calls. The weekly `--current` run is 1 call.
+**Cost:** a full backfill is 92 calls. A `--current` run is 1 call locally, and 2 in CI (it also fetches `/teams`, since CI has no raw cache). Twice a week that's about 16 calls a month.
 
 **Output size:** 5.3 MB across 91 season files (the largest is 133 KB), plus a 39 KB `teams.json`. The app loads one season at a time.

@@ -1,11 +1,18 @@
 # Builds the site and publishes it to GitHub Pages on every push to main.
 # Requires Settings → Pages → Source: "GitHub Actions".
+# Also called by refresh-data.yml after it commits new poll data.
 name: Deploy to GitHub Pages
 
 on:
   push:
     branches: [main]
   workflow_dispatch:
+  workflow_call:
+    inputs:
+      ref:
+        description: Branch or commit to build. Defaults to the commit that triggered the run.
+        type: string
+        required: false
 
 permissions:
   contents: read
@@ -22,6 +29,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
+        with:
+          ref: ${{ inputs.ref || github.sha }}
       - uses: actions/setup-node@v7
         with:
           node-version: 22

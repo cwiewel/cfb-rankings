@@ -62,7 +62,7 @@ scripts/fetch-rankings.mjs   (plain Node, no dependencies)
 - Backfill is done: all 91 seasons (AP 1936–2026, Coaches 2001–2026, CFP 2014–2026) are committed in `public/data/`.
 - Flags: `--year`, `--from`/`--to`, `--current` (current season only), `--force`, `--teams`, `--offline` (rebuild from the cache with no API calls).
 - Skips seasons already fetched unless `--force`, and always refetches the current season. Output is deterministic, so a file only changes when its data does.
-- Ongoing: a GitHub Action on a weekly cron during the season (e.g. Tuesdays, after polls release) runs `--current` and commits if anything changed.
+- Ongoing: `.github/workflows/refresh-data.yml` runs `--current` on Monday and Wednesday mornings, August through January (after the Sunday AP/Coaches and Tuesday CFP releases). It commits only if something changed, then redeploys.
 
 ### Data model
 
@@ -211,7 +211,7 @@ Notes:
    - Done: animated range zoom, fades for filtered teams and season changes (all off with reduced motion), a mobile filters drawer, tap-to-inspect on touch, and the deploy workflow (`.github/workflows/deploy.yml`).
    - Data gaps: not patched. Affected seasons show a "Data note" instead (`src/data/knownIssues.ts`).
    - Still open: team names scroll off-screen with the chart on phones (sticky labels would fix it).
-6. **Automation:** weekly GitHub Action for in-season refresh.
+6. ~~**Automation:** weekly GitHub Action for in-season refresh.~~ Done: `.github/workflows/refresh-data.yml` (twice a week Aug–Jan, plus a manual run button). It calls `deploy.yml` after a data commit, because pushes made by the workflow's own token don't trigger other workflows.
 7. **v1.1 items**, then stretch goals.
 
 ## Before sharing publicly
