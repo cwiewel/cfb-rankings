@@ -1,4 +1,4 @@
-import { moveKind } from '../chart/BumpChart';
+import { moveKind, rankChange } from '../chart/BumpChart';
 import type { Poll, RankEntry } from '../data/types';
 
 interface Props {
@@ -39,10 +39,12 @@ export function WeekMovers({ poll, column, bounds, teamName, onStep, onPickTeam,
     now: after.get(id),
   }));
   const of = (kind: string) => moves.filter((m) => moveKind(m.prev?.rank, m.now?.rank) === kind);
-  const delta = (m: Move) => Math.abs(m.prev!.rank - m.now!.rank);
+  const change = (m: Move) => rankChange(m.prev?.rank, m.now?.rank, release.pollSize);
+  const delta = (m: Move) => Math.abs(change(m));
 
   const rises = of('up').sort((a, b) => delta(b) - delta(a) || a.now!.rank - b.now!.rank);
-  const falls = of('down').sort((a, b) => delta(b) - delta(a) || a.now!.rank - b.now!.rank);
+  // Falling out of the poll counts as a fall, measured to just below the last spot.
+  const falls = [...of('down'), ...of('dropped')].sort((a, b) => change(b) - change(a) || a.prev!.rank - b.prev!.rank);
   const entered = of('new').sort((a, b) => a.now!.rank - b.now!.rank);
   const dropped = of('dropped').sort((a, b) => a.prev!.rank - b.prev!.rank);
 
@@ -67,7 +69,16 @@ export function WeekMovers({ poll, column, bounds, teamName, onStep, onPickTeam,
       kind: 'down',
       items: falls.slice(0, SHOWN).map((m) => (
         <li key={m.id}>
-          {team(m)} <span className="change down">▼{delta(m)}</span> <span className="mover-detail">to {rankLabel(m.now!)}</span>
+          {team(m)}{' '}
+          {m.now ? (
+            <>
+              <span className="change down">▼{delta(m)}</span> <span className="mover-detail">to {rankLabel(m.now)}</span>
+            </>
+          ) : (
+            <>
+              <span className="change down">▼ out</span> <span className="mover-detail">from {rankLabel(m.prev!)}</span>
+            </>
+          )}
         </li>
       )),
     },

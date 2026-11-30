@@ -61,8 +61,11 @@ function Explorer({ index, teams }: ExplorerProps) {
   const [range, setRange] = useState<{ key: string; start: number; end: number } | null>(null);
   /** Highlighted team ids, kept across seasons and polls. */
   const [highlighted, setHighlighted] = useState<string[]>([]);
-  /** Week whose movers are shown; tied to one season + poll, like the range. */
-  const [weekFocus, setWeekFocus] = useState<{ key: string; column: number } | null>(null);
+  /**
+   * Week whose movers are shown. Stored by season + alignKey rather than column,
+   * so it carries across polls that have the same week (AP and Coaches).
+   */
+  const [weekFocus, setWeekFocus] = useState<{ year: number; alignKey: string } | null>(null);
 
   const { season, loading, error } = useSeason(year);
   const summary = index.seasons.find((s) => s.year === year);
@@ -90,11 +93,15 @@ function Explorer({ index, teams }: ExplorerProps) {
 
   // The first visible week can still be explained (its previous week is just off-screen), but Preseason can't.
   const weekBounds: [number, number] = [Math.max(1, start), end];
-  const focusedWeek =
-    weekFocus && weekFocus.key === rangeKey && weekFocus.column >= weekBounds[0] && weekFocus.column <= weekBounds[1]
-      ? weekFocus.column
-      : null;
-  const focusWeek = (column: number | null) => setWeekFocus(column == null ? null : { key: rangeKey, column });
+  const weekColumn =
+    weekFocus && poll && season?.year === weekFocus.year
+      ? poll.releases.findIndex((r) => r.alignKey === weekFocus.alignKey)
+      : -1;
+  const focusedWeek = weekColumn >= weekBounds[0] && weekColumn <= weekBounds[1] ? weekColumn : null;
+  const focusWeek = (column: number | null) => {
+    const release = column == null ? undefined : poll?.releases[column];
+    setWeekFocus(release && season ? { year: season.year, alignKey: release.alignKey } : null);
+  };
 
   // Highlighting a team leaves week mode, so the two color systems never mix.
   const toggleHighlight = (id: string) => {

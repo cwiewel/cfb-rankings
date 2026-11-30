@@ -214,6 +214,15 @@ Notes:
 6. **Automation:** weekly GitHub Action for in-season refresh.
 7. **v1.1 items**, then stretch goals.
 
+## Before sharing publicly
+
+- [ ] **Rework how the week movers panel scores and words big moves.** Right now a team that drops out of the poll is counted as falling to one spot below the last rank (#5 to out in a Top 25 = 21 spots) and shown as "▼ out from #5". The number is hidden because the team didn't really land at #26, but "▼ out" with no number is confusing too. Decide:
+  - what value a drop-out (and a new entry) gets;
+  - the wording for both;
+  - whether new entries count as rises, to match.
+
+  The rule lives in `rankChange` in `src/chart/BumpChart.tsx` and the wording in `src/components/WeekMovers.tsx`. The future season stats should use the same definition.
+
 ## Open questions
 
 - Should the default view open with a featured "story" (e.g. a highlighted team) or a neutral full chart?
