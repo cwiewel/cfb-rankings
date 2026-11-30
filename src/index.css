@@ -371,6 +371,212 @@ body {
   font-weight: 600;
 }
 
+/* ---------- Week mode ---------- */
+.bump-chart .col-label.clickable {
+  cursor: pointer;
+}
+
+.bump-chart .col-label.clickable:hover {
+  text-decoration: underline;
+}
+
+.bump-chart .col-label.focused {
+  fill: var(--text-primary);
+  font-weight: 600;
+}
+
+.bump-chart .week-band {
+  fill: var(--hairline);
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+.bump-chart .move {
+  stroke-opacity: 0.95;
+  pointer-events: none;
+  animation: fade-in 250ms ease-out;
+}
+
+.bump-chart .move.up {
+  stroke: var(--up);
+}
+
+.bump-chart .move.down,
+.bump-chart .move.dropped {
+  stroke: var(--down);
+}
+
+.bump-chart .move.new {
+  stroke: var(--focus);
+}
+
+.bump-chart .move.same {
+  stroke: var(--text-muted);
+  stroke-opacity: 0.6;
+}
+
+.bump-chart .move-dot {
+  stroke: var(--surface);
+  stroke-width: 1.5;
+  pointer-events: none;
+  animation: fade-in 250ms ease-out;
+}
+
+.bump-chart .move-dot.up {
+  fill: var(--up);
+}
+
+.bump-chart .move-dot.down,
+.bump-chart .move-dot.dropped {
+  fill: var(--down);
+}
+
+.bump-chart .move-dot.same {
+  fill: var(--text-muted);
+}
+
+/* New teams get an open ring, so "new" isn't told apart by color alone. */
+.bump-chart .move-dot.new {
+  fill: var(--surface);
+  stroke: var(--focus);
+  stroke-width: 2;
+}
+
+.week-movers {
+  margin-top: 12px;
+  padding: 12px 16px 14px;
+  border: 1px solid var(--hairline);
+  border-radius: 8px;
+  font-size: 0.8125rem;
+}
+
+.week-movers-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.week-movers h2 {
+  margin: 0;
+  font-size: 0.9375rem;
+  font-weight: 600;
+}
+
+.week-movers-nav {
+  display: flex;
+  gap: 6px;
+}
+
+.week-movers-nav button {
+  min-width: 32px;
+  height: 28px;
+  padding: 0 10px;
+  border: 1px solid var(--hairline);
+  border-radius: 6px;
+  background: var(--surface-2);
+  color: var(--text-primary);
+  font: inherit;
+  cursor: pointer;
+}
+
+.week-movers-nav button:disabled {
+  color: var(--text-muted);
+  cursor: not-allowed;
+}
+
+.week-movers-nav button:focus-visible,
+.mover-team:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.mover-group .change {
+  margin-left: 0;
+  padding-left: 0;
+}
+
+.week-movers-groups {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 12px 20px;
+}
+
+.mover-group h3 {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0 0 4px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.mover-group ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.mover-group li {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  padding: 2px 0;
+}
+
+.mover-group p {
+  margin: 0;
+}
+
+.mover-team {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--text-primary);
+  font: inherit;
+  cursor: pointer;
+}
+
+.mover-team:hover {
+  text-decoration: underline;
+}
+
+.mover-detail {
+  font-weight: 400;
+  color: var(--text-muted);
+}
+
+.mover-swatch {
+  width: 14px;
+  height: 0;
+  border-top: 3px solid var(--text-muted);
+  border-radius: 2px;
+}
+
+.mover-swatch.up {
+  border-color: var(--up);
+}
+
+.mover-swatch.down,
+.mover-swatch.dropped {
+  border-color: var(--down);
+}
+
+.mover-swatch.dropped,
+.mover-swatch.new {
+  border-top-style: dashed;
+}
+
+.mover-swatch.new {
+  border-color: var(--focus);
+}
+
 .bump-chart .crosshair {
   stroke: var(--text-muted);
   stroke-width: 1;

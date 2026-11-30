@@ -70,7 +70,24 @@ export interface BumpChartProps {
   renderTooltip?: (hover: BumpHover) => ReactNode;
   /** Label for the unranked band. */
   unrankedLabel?: string;
+  /**
+   * Week mode: color each team's move into this column (up, down, new, dropped)
+   * and grey out everything else. Team highlights are not drawn while it's set.
+   */
+  focusedColumn?: number | null;
+  /** Column labels become clickable when this is set (the first column has nothing to compare to). */
+  onFocusColumn?: (column: number | null) => void;
   ariaLabel: string;
+}
+
+export type MoveKind = 'up' | 'down' | 'same' | 'new' | 'dropped';
+
+/** How a team moved from `prev` to `now` (either may be unranked). */
+export function moveKind(prev: number | null | undefined, now: number | null | undefined): MoveKind | null {
+  if (prev == null && now == null) return null;
+  if (prev == null) return 'new';
+  if (now == null) return 'dropped';
+  return now < prev ? 'up' : now > prev ? 'down' : 'same';
 }
 
 const ROW = 24;
@@ -185,6 +202,8 @@ export function BumpChart({
   onToggleHighlight,
   renderTooltip,
   unrankedLabel = 'NR',
+  focusedColumn = null,
+  onFocusColumn,
   ariaLabel,
 }: BumpChartProps) {
   const [containerRef, containerWidth] = useElementWidth<HTMLDivElement>();
@@ -325,10 +344,16 @@ export function BumpChart({
   function onPointerMove(e: PointerEvent<SVGSVGElement>) {
     if (e.pointerType === 'touch') return; // touch inspects on tap instead
     // Over a team name: spotlight that team, with no point tooltip.
-    const name = (e.target as Element).closest('[data-team-id]');
+    const target = e.target as Element;
+    const name = target.closest('[data-team-id]');
     if (name) {
       setHover(null);
       setLabelHoverId(name.getAttribute('data-team-id'));
+      return;
+    }
+    if (target.closest('.col-label.clickable')) {
+      setHover(null);
+      setLabelHoverId(null);
       return;
     }
     setLabelHoverId(null);
@@ -404,8 +429,22 @@ export function BumpChart({
   // ---- Highlight state ----------------------------------------------------
 
   const liveLabelHover = labelHoverId && seriesById.has(labelHoverId) ? labelHoverId : null;
-  const activeIds = new Set([...highlightedIds, ...(liveHover?.ids ?? []), ...(liveLabelHover ? [liveLabelHover] : [])]);
-  const focusMode = activeIds.size > 0;
+  // Week mode replaces team highlighting rather than mixing two color systems.
+  const week = focusedColumn != null && focusedColumn > 0 && focusedColumn >= start && focusedColumn <= end ? focusedColumn : null;
+  const activeIds = new Set(
+    week != null ? [] : [...highlightedIds, ...(liveHover?.ids ?? []), ...(liveLabelHover ? [liveLabelHover] : [])],
+  );
+  const focusMode = week != null || activeIds.size > 0;
+  /** Each drawn team's move into the focused week. */
+  const weekMoves =
+    week == null
+      ? []
+      : series.flatMap((s) => {
+          const prev = s.ranks[week - 1] ?? null;
+          const now = s.ranks[week] ?? null;
+          const kind = moveKind(prev, now);
+          return kind ? [{ id: s.id, prev, now, kind }] : [];
+        });
   const isActive = (id: string) => activeIds.has(id);
   const activeSeries = series.filter((s) => isActive(s.id));
 
@@ -464,9 +503,9 @@ export function BumpChart({
       {l.prefix && <tspan className="tie">{l.prefix}</tspan>}
       {l.ids.map((id, i) => (
         <Fragment key={id}>
-          {i > 0 && <tspan className={focusMode && !l.ids.some(isActive) ? 'dim' : undefined}> / </tspan>}
+          {i > 0 && <tspan className={activeIds.size > 0 && !l.ids.some(isActive) ? 'dim' : undefined}> / </tspan>}
           <tspan
-            className={`team-name${focusMode && !isActive(id) ? ' dim' : ''}`}
+            className={`team-name${activeIds.size > 0 && !isActive(id) ? ' dim' : ''}`}
             data-team-id={id}
             onClick={(e) => {
               // Don't let the chart's own click handler toggle whatever point is under the cursor.
@@ -513,19 +552,43 @@ export function BumpChart({
         </defs>
 
         {/* Column guides and headers */}
-        {visibleCols.map((i) => (
-          <g key={i}>
-            <line className="grid" x1={x(i)} x2={x(i)} y1={TOP - ROW / 2} y2={nrY + ROW / 2} />
-            <text
-              className={`col-label${emphasizedColumns.includes(i) ? ' final' : ''}${liveHover?.column === i ? ' current' : ''}`}
-              x={x(i)}
-              y={TOP - ROW}
-              textAnchor="middle"
-            >
-              {columns[i]}
-            </text>
-          </g>
-        ))}
+        {/* Band behind the focused week */}
+        {week != null && (
+          <rect
+            key={`band-${week}`}
+            className="week-band"
+            x={x(week) - (x(1) - x(0)) / 2}
+            y={TOP - ROW * 1.75}
+            width={x(1) - x(0)}
+            height={nrY + ROW / 2 - (TOP - ROW * 1.75)}
+            rx={6}
+          />
+        )}
+
+        {visibleCols.map((i) => {
+          const clickable = Boolean(onFocusColumn) && i > 0;
+          return (
+            <g key={i}>
+              <line className="grid" x1={x(i)} x2={x(i)} y1={TOP - ROW / 2} y2={nrY + ROW / 2} />
+              <text
+                className={`col-label${emphasizedColumns.includes(i) ? ' final' : ''}${liveHover?.column === i ? ' current' : ''}${clickable ? ' clickable' : ''}${week === i ? ' focused' : ''}`}
+                x={x(i)}
+                y={TOP - ROW}
+                textAnchor="middle"
+                onClick={
+                  clickable
+                    ? (e) => {
+                        e.stopPropagation();
+                        onFocusColumn!(week === i ? null : i);
+                      }
+                    : undefined
+                }
+              >
+                {columns[i]}
+              </text>
+            </g>
+          );
+        })}
 
         {/* Light horizontal guides every few ranks */}
         {ranks
@@ -572,6 +635,38 @@ export function BumpChart({
               <path key={seg.key} {...lineProps(seg)} />
             ))}
           </g>
+
+          {/* Week mode: each team's move into the focused week, colored by direction */}
+          {week != null && (
+            <g fill="none" strokeLinecap="round">
+              {[...weekMoves]
+                .sort((a, b) => Number(a.kind !== 'same') - Number(b.kind !== 'same'))
+                .map((m) => {
+                  const x1 = x(week - 1);
+                  const x2 = x(week);
+                  const xm = (x1 + x2) / 2;
+                  const y1 = y(m.prev);
+                  const y2 = y(m.now);
+                  const size = m.prev != null && m.now != null ? Math.abs(m.prev - m.now) : 4;
+                  return (
+                    <path
+                      key={`${m.id}-move-${week}`}
+                      className={`move ${m.kind}`}
+                      d={`M${x1},${y1}C${xm},${y1} ${xm},${y2} ${x2},${y2}`}
+                      strokeWidth={m.kind === 'same' ? 2 : Math.min(6, 2 + size * 0.35)}
+                      strokeDasharray={m.kind === 'new' || m.kind === 'dropped' ? '4 4' : undefined}
+                    />
+                  );
+                })}
+              {weekMoves.map((m) =>
+                m.kind === 'dropped' ? (
+                  <circle key={`${m.id}-mdot-${week}`} className="move-dot dropped" cx={x(week - 1)} cy={y(m.prev)} r={DOT_R + 0.5} />
+                ) : (
+                  <circle key={`${m.id}-mdot-${week}`} className={`move-dot ${m.kind}`} cx={x(week)} cy={y(m.now)} r={DOT_R + 0.5} />
+                ),
+              )}
+            </g>
+          )}
 
           {/* Dots for every ranked point not drawn as a rank pill. Dots and pills
               are flat lists keyed by team and week: a nested array per team would be

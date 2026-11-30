@@ -7,6 +7,7 @@ import { FiltersDrawer } from './controls/FiltersDrawer';
 import { TeamSearch, type SelectedTeam, type TeamOption } from './controls/TeamSearch';
 import { KNOWN_ISSUES } from './data/knownIssues';
 import { PollTooltip } from './components/PollTooltip';
+import { WeekMovers } from './components/WeekMovers';
 import { useSeason, useStaticData } from './data/useData';
 import type { DataIndex, PollKey, Season, Teams } from './data/types';
 import { readableTeamColor } from './lib/color';
@@ -60,6 +61,8 @@ function Explorer({ index, teams }: ExplorerProps) {
   const [range, setRange] = useState<{ key: string; start: number; end: number } | null>(null);
   /** Highlighted team ids, kept across seasons and polls. */
   const [highlighted, setHighlighted] = useState<string[]>([]);
+  /** Week whose movers are shown; tied to one season + poll, like the range. */
+  const [weekFocus, setWeekFocus] = useState<{ key: string; column: number } | null>(null);
 
   const { season, loading, error } = useSeason(year);
   const summary = index.seasons.find((s) => s.year === year);
@@ -85,8 +88,19 @@ function Explorer({ index, teams }: ExplorerProps) {
     activeTopN == null ? 0 : series.filter((s) => (bestRank(s.ranks.slice(start, end + 1)) ?? Infinity) > activeTopN).length;
   const releases = poll ? poll.releases.slice(start, end + 1) : [];
 
-  const toggleHighlight = (id: string) =>
+  // The first visible week can still be explained (its previous week is just off-screen), but Preseason can't.
+  const weekBounds: [number, number] = [Math.max(1, start), end];
+  const focusedWeek =
+    weekFocus && weekFocus.key === rangeKey && weekFocus.column >= weekBounds[0] && weekFocus.column <= weekBounds[1]
+      ? weekFocus.column
+      : null;
+  const focusWeek = (column: number | null) => setWeekFocus(column == null ? null : { key: rangeKey, column });
+
+  // Highlighting a team leaves week mode, so the two color systems never mix.
+  const toggleHighlight = (id: string) => {
+    setWeekFocus(null);
     setHighlighted((h) => (h.includes(id) ? h.filter((x) => x !== id) : h.length < MAX_HIGHLIGHTS ? [...h, id] : h));
+  };
 
   // Search covers every team ranked in the selected weeks, ignoring Top N.
   const searchOptions: TeamOption[] = useMemo(
@@ -193,8 +207,8 @@ function Explorer({ index, teams }: ExplorerProps) {
             {extraHighlighted > 0 ? ` (plus ${extraHighlighted} highlighted)` : ''}, {releases[0]?.label} to{' '}
             {releases.at(-1)?.label}. Faint dashed lines are teams outside the poll.{' '}
             {narrow
-              ? `Tap a point for details; tap it again or tap a team name to highlight (up to ${MAX_HIGHLIGHTS} teams).`
-              : `Hover for details; click a line, a team name, or search to highlight up to ${MAX_HIGHLIGHTS} teams.`}
+              ? `Tap a point for details; tap it again or tap a team name to highlight (up to ${MAX_HIGHLIGHTS} teams). Tap a week to see who moved.`
+              : `Hover for details; click a line, a team name, or search to highlight up to ${MAX_HIGHLIGHTS} teams. Click a week to see who moved.`}
           </p>
         )}
         {dataNote && (
@@ -224,6 +238,8 @@ function Explorer({ index, teams }: ExplorerProps) {
             series={series}
             highlightedIds={highlighted}
             onToggleHighlight={toggleHighlight}
+            focusedColumn={focusedWeek}
+            onFocusColumn={focusWeek}
             renderTooltip={(hover) => (
               <PollTooltip
                 hover={hover}
@@ -236,6 +252,21 @@ function Explorer({ index, teams }: ExplorerProps) {
             )}
             ariaLabel={`${shownYear} ${pollName} rankings, ${releases[0]?.label} to ${releases.at(-1)?.label}, ${series.length} teams`}
           />
+          {focusedWeek != null && (
+            <WeekMovers
+              poll={poll}
+              column={focusedWeek}
+              bounds={weekBounds}
+              teamName={(id) => teams[id]?.school ?? `Team ${id}`}
+              onStep={focusWeek}
+              onPickTeam={(id) => {
+                // Picking from the list only ever adds a highlight.
+                setWeekFocus(null);
+                setHighlighted((h) => (h.includes(id) || h.length >= MAX_HIGHLIGHTS ? h : [...h, id]));
+              }}
+              onClose={() => focusWeek(null)}
+            />
+          )}
         </div>
       )}
     </main>
