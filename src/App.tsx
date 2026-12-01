@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { BumpChart } from './chart/BumpChart';
 import { RangeSlider } from './controls/RangeSlider';
 import { SegmentedControl, type SegmentOption } from './controls/SegmentedControl';
@@ -14,6 +14,7 @@ import { readableTeamColor } from './lib/color';
 import { bestRank, filterSeries } from './lib/filterSeries';
 import { maxPollSize, pollToSeries } from './lib/pollToSeries';
 import { THEMES, useThemeName } from './theme';
+import { formatHash, parseHash, releaseIndex, slugify, teamSlugMaps, type HashContext, type View } from './lib/viewHash';
 
 const POLL_ORDER: PollKey[] = ['ap', 'coaches', 'cfp'];
 const SHORT_POLL_NAMES: Record<PollKey, string> = { ap: 'AP', coaches: 'Coaches', cfp: 'CFP' };
@@ -23,6 +24,8 @@ const TOP_N_CHOICES = [15, 10, 5];
 const MAX_HIGHLIGHTS = 3;
 /** Below this width the controls move into a drawer. */
 const NARROW_QUERY = '(max-width: 719px)';
+
+const needsSeason = (view: View) => Boolean(view.from || view.to || view.week);
 
 /** The user's chosen poll if the season has it, else the first poll it does have. */
 function effectivePoll(season: Season, wanted: PollKey): PollKey | null {
@@ -53,19 +56,30 @@ interface ExplorerProps {
 function Explorer({ index, teams }: ExplorerProps) {
   const theme = THEMES[useThemeName()];
   const narrow = useMediaQuery(NARROW_QUERY);
-  const [year, setYear] = useState(index.defaultSeason);
-  const [wantedPoll, setWantedPoll] = useState<PollKey>('ap');
+  const hashContext: HashContext = useMemo(
+    () => ({ index, ...teamSlugMaps(teams), topChoices: TOP_N_CHOICES, maxTeams: MAX_HIGHLIGHTS }),
+    [index, teams],
+  );
+  /** The view the page opened with, read from the URL hash. */
+  const [initialView] = useState(() => parseHash(window.location.hash, hashContext));
+  const [year, setYear] = useState(initialView.year);
+  const [wantedPoll, setWantedPoll] = useState<PollKey>(initialView.poll);
   /** null = every ranked team. Kept across seasons; ignored when the poll is that small or smaller. */
-  const [topN, setTopN] = useState<number | null>(null);
+  const [topN, setTopN] = useState<number | null>(initialView.topN);
   /** Range is tied to one season + poll; any other key means "full range". */
   const [range, setRange] = useState<{ key: string; start: number; end: number } | null>(null);
   /** Highlighted team ids, kept across seasons and polls. */
-  const [highlighted, setHighlighted] = useState<string[]>([]);
+  const [highlighted, setHighlighted] = useState<string[]>(initialView.teams);
   /**
    * Week whose movers are shown. Stored by season + alignKey rather than column,
    * so it carries across polls that have the same week (AP and Coaches).
    */
   const [weekFocus, setWeekFocus] = useState<{ year: number; alignKey: string } | null>(null);
+  /**
+   * Range and week from a URL, waiting for their season to load (they name
+   * releases, which only the season file knows). URL writes pause meanwhile.
+   */
+  const [pending, setPending] = useState<View | null>(() => (needsSeason(initialView) ? initialView : null));
 
   const { season, loading, error } = useSeason(year);
   const summary = index.seasons.find((s) => s.year === year);
@@ -74,6 +88,23 @@ function Explorer({ index, teams }: ExplorerProps) {
   const poll = season && pollKey ? season.polls[pollKey] : undefined;
   const rangeKey = season && pollKey ? `${season.year}-${pollKey}` : '';
   const lastIndex = poll ? poll.releases.length - 1 : 0;
+
+  // Resolve a URL's range and week as soon as their season is here. Done during
+  // render (not in an effect) so the chart never draws the full range first.
+  if (pending && (error || (season && season.year === pending.year))) {
+    setPending(null);
+    if (poll && season) {
+      const from = releaseIndex(poll, pending.from);
+      const to = releaseIndex(poll, pending.to);
+      if (pending.from || pending.to) {
+        const s = from >= 0 ? from : 0;
+        const e = to >= 0 ? to : lastIndex;
+        if (s < e) setRange({ key: rangeKey, start: s, end: e });
+      }
+      const week = releaseIndex(poll, pending.week);
+      if (week > 0) setWeekFocus({ year: season.year, alignKey: poll.releases[week]!.alignKey });
+    }
+  }
   const [start, end] = range && range.key === rangeKey ? [range.start, range.end] : [0, lastIndex];
 
   const pollSize = poll ? maxPollSize(poll) : 25;
@@ -108,6 +139,51 @@ function Explorer({ index, teams }: ExplorerProps) {
     setWeekFocus(null);
     setHighlighted((h) => (h.includes(id) ? h.filter((x) => x !== id) : h.length < MAX_HIGHLIGHTS ? [...h, id] : h));
   };
+
+  // Keep the URL hash in step with the view. Season and poll changes add a
+  // history entry (so Back returns to the previous season); smaller changes
+  // update the current entry in place.
+  const seasonReady = season != null && season.year === year;
+  const hash = formatHash(
+    {
+      year,
+      poll: seasonReady && pollKey ? pollKey : wantedPoll,
+      topN,
+      teams: highlighted,
+      from: seasonReady && poll && start > 0 ? slugify(poll.releases[start]!.label) : undefined,
+      to: seasonReady && poll && end < lastIndex ? slugify(poll.releases[end]!.label) : undefined,
+      week: seasonReady && poll && focusedWeek != null ? slugify(poll.releases[focusedWeek]!.label) : undefined,
+    },
+    hashContext,
+  );
+  const lastWritten = useRef({ year, poll: wantedPoll });
+  useEffect(() => {
+    if (pending) return;
+    const next = hash ? `#${hash}` : '';
+    if (next === window.location.hash) return;
+    const big = lastWritten.current.year !== year || lastWritten.current.poll !== wantedPoll;
+    lastWritten.current = { year, poll: wantedPoll };
+    const url = next || window.location.pathname + window.location.search;
+    if (big) window.history.pushState(null, '', url);
+    else window.history.replaceState(null, '', url);
+  }, [hash, pending, year, wantedPoll]);
+
+  // Back/Forward, or a hash typed into the address bar: show that view.
+  useEffect(() => {
+    const onHashChange = () => {
+      const view = parseHash(window.location.hash, hashContext);
+      lastWritten.current = { year: view.year, poll: view.poll };
+      setYear(view.year);
+      setWantedPoll(view.poll);
+      setTopN(view.topN);
+      setHighlighted(view.teams);
+      setRange(null);
+      setWeekFocus(null);
+      setPending(needsSeason(view) ? view : null);
+    };
+    window.addEventListener('hashchange', onHashChange);
+    return () => window.removeEventListener('hashchange', onHashChange);
+  }, [hashContext]);
 
   // Search covers every team ranked in the selected weeks, ignoring Top N.
   const searchOptions: TeamOption[] = useMemo(

@@ -162,7 +162,8 @@ Notes:
 
 - **Conference filter:** show only teams from selected conference(s), using the per-entry conference field. (Analogous to the NHL chart's division panels.)
 - **Poll overlay for highlighted teams:** for a highlighted team, overlay its AP line (solid) with its CFP line (dashed) to show media vs. committee gaps.
-- **Shareable URLs:** encode season, poll, top N, range, and highlighted teams in the URL hash so a view can be linked.
+- ~~**Shareable URLs:** encode season, poll, top N, range, and highlighted teams in the URL hash so a view can be linked.~~ Done (`src/lib/viewHash.ts`), and the selected week is included too. Example: `#2007/ap?top=10&from=week-2&teams=michigan,lsu&week=week-2`.
+  - Later (small): a **Copy link** button. Right now you copy the URL from the address bar, which is fiddly on phones. It could use the Web Share sheet on mobile and copy to the clipboard on desktop.
 - **Story annotations:** small markers for notable moves (largest single-week drop/rise in the selected range).
 - **Season notes:** a short panel of superlatives for the selected season and poll. Clicking a note highlights that team, and the same calculations can drive the story-annotation markers. Everything comes from data already in `public/data`; no new API calls.
   - Biggest one-week rise and biggest one-week fall, counting only teams ranked in both polls.
