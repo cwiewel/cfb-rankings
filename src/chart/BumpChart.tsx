@@ -110,8 +110,8 @@ const EDGE_PAD = 8;
 /** How far past the plot edge lines and dots stay visible (so end dots aren't cut in half). */
 const CLIP_PAD = 14;
 const MIN_COL = 64;
-/** Widest team name the pinned (sticky) name column allows before truncating. */
-const STICKY_NAME_MAX = 104;
+/** Widest team name the pinned (sticky) name column allows before cutting it with an ellipsis. */
+const STICKY_NAME_MAX = 84;
 /** The pinned column stops this far short of the plot edge, so edge dots stay whole. */
 const STICKY_INSET = 10;
 /** How much of the right-hand names must be on screen before the pinned names hide. */
@@ -183,17 +183,32 @@ function textWidth(text: string, font = LABEL_FONT): number {
   return measureCtx.measureText(text).width;
 }
 
-/** Shortens a label to `max` px: one name (cut with an ellipsis if needed) plus "+N" for the rest of a tie. */
+/**
+ * Shortens a label for the narrow pinned column. In order, until it fits in `max` px:
+ * a tie becomes one name plus "+N" (dropping the "T-12" prefix, since the rank
+ * tick sits right beside it), a trailing "State" becomes "St.", then the name is
+ * cut with an ellipsis.
+ */
 function fitLabel(l: EdgeLabel, max: number): EdgeLabel {
   if (textWidth(l.prefix + l.text) <= max) return l;
   const more = l.ids.length - 1;
-  const room = max - textWidth(l.prefix + (more ? ` +${more}` : ''));
+  const prefix = more ? '' : l.prefix;
+  const room = max - textWidth(prefix + (more ? ` +${more}` : ''));
   let name = l.names[0]!;
+  if (textWidth(name) > room) name = name.replace(/ State$/, ' St.');
   if (textWidth(name) > room) {
     while (name.length > 1 && textWidth(`${name}…`) > room) name = name.slice(0, -1);
     name = `${name.trimEnd()}…`;
   }
-  return { ...l, ids: [l.ids[0]!], names: [name], text: name, more };
+  return { ...l, prefix, ids: [l.ids[0]!], names: [name], text: name, more };
+}
+
+/** Width of a label in its shortest form short of an ellipsis (see fitLabel). */
+function compactWidth(l: EdgeLabel): number {
+  const more = l.ids.length - 1;
+  const full = textWidth(l.prefix + l.text);
+  const short = textWidth((more ? '' : l.prefix) + l.names[0]!.replace(/ State$/, ' St.') + (more ? ` +${more}` : ''));
+  return Math.min(full, short);
 }
 
 /** Room needed outside the plot for the rank ticks plus the widest label. */
@@ -265,10 +280,13 @@ export function BumpChart({
     for (let c = start; c <= end; c++) out.set(c, edgeLabels(series, c));
     return out;
   }, [series, start, end]);
-  const stickyGutter = useMemo(
-    () => Math.min(NAME_GAP + STICKY_NAME_MAX + EDGE_PAD, Math.max(0, ...[...labelsByColumn.values()].map(gutterFor))),
+  // Sized to the longest name in its short form (ties as "Name +1", "St." for
+  // "State"), so a few long labels don't widen the column for every week.
+  const stickyNameMax = useMemo(
+    () => Math.min(STICKY_NAME_MAX, Math.ceil(Math.max(0, ...[...labelsByColumn.values()].flat().map(compactWidth)))),
     [labelsByColumn],
   );
+  const stickyGutter = NAME_GAP + stickyNameMax + EDGE_PAD;
   const startGutter = useMemo(() => gutterFor(startLabels), [startLabels]);
   // Decided with the normal layout, so the (wider) pinned column never causes the overflow itself.
   const sticky = span * MIN_COL + startGutter + right > containerWidth;
@@ -610,7 +628,8 @@ export function BumpChart({
           }}
           onPointerLeave={() => setLabelHoverId(null)}
         >
-          <rect className="sticky-bg" width={stickyW} height={height} />
+          {/* Before scrolling, the header row stays uncovered so the first week's label isn't cut off. */}
+          <rect className="sticky-bg" y={scrolled ? 0 : TOP - ROW / 2} width={stickyW} height={height} />
           {ranks.map((r) => (
             <text key={r} className="rank-tick" x={left - TICK_GAP} y={yRank(r)} dy="0.35em" textAnchor="end">
               {r}
@@ -621,7 +640,7 @@ export function BumpChart({
           </text>
           {(labelsByColumn.get(stickyCol) ?? []).map((l) => (
             <text key={`p${l.rank}`} className="team-label" x={left - NAME_GAP} y={yRank(l.rank)} dy="0.35em" textAnchor="end">
-              {labelContent(fitLabel(l, STICKY_NAME_MAX))}
+              {labelContent(fitLabel(l, stickyNameMax))}
             </text>
           ))}
         </svg>
