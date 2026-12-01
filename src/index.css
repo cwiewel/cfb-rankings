@@ -80,6 +80,38 @@ body {
   font-family: var(--font-sans);
 }
 
+/* Pinned team names for a chart wider than the screen (see BumpChart.tsx).
+   A flex row lets the pinned column overlap the chart (negative margin) and
+   stick to the left edge while the chart scrolls under it. */
+.bump-chart.has-sticky {
+  display: flex;
+}
+
+.bump-chart.has-sticky > svg {
+  flex: none;
+}
+
+.bump-chart .sticky-names {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  transition: box-shadow 150ms ease, opacity 150ms ease;
+}
+
+/* Scrolled to the end: the right-hand names take over. */
+.bump-chart .sticky-names.away {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.bump-chart .sticky-names.scrolled {
+  box-shadow: 6px 0 8px -6px rgb(0 0 0 / 0.25);
+}
+
+.bump-chart .sticky-bg {
+  fill: var(--surface);
+}
+
 .bump-chart svg:focus {
   outline: none;
 }

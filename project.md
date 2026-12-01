@@ -211,7 +211,7 @@ Notes:
 5. **Polish and deploy:** transitions, mobile layout, GitHub Pages deploy. Decide whether to hand-patch the known data gaps (2007 Dec 2 poll, 2001 final).
    - Done: animated range zoom, fades for filtered teams and season changes (all off with reduced motion), a mobile filters drawer, tap-to-inspect on touch, and the deploy workflow (`.github/workflows/deploy.yml`).
    - Data gaps: not patched. Affected seasons show a "Data note" instead (`src/data/knownIssues.ts`).
-   - Still open: team names scroll off-screen with the chart on phones (sticky labels would fix it).
+   - ~~Still open: team names scroll off-screen with the chart on phones.~~ Done: when the chart is wider than the screen, the left names stay pinned and relabel to the leftmost week on screen. They fade out once the right-hand names scroll into view.
 6. ~~**Automation:** weekly GitHub Action for in-season refresh.~~ Done: `.github/workflows/refresh-data.yml` (twice a week Aug–Jan, plus a manual run button). It calls `deploy.yml` after a data commit, because pushes made by the workflow's own token don't trigger other workflows.
 7. **v1.1 items**, then stretch goals.
 

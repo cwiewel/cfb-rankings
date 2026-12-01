@@ -110,6 +110,12 @@ const EDGE_PAD = 8;
 /** How far past the plot edge lines and dots stay visible (so end dots aren't cut in half). */
 const CLIP_PAD = 14;
 const MIN_COL = 64;
+/** Widest team name the pinned (sticky) name column allows before truncating. */
+const STICKY_NAME_MAX = 104;
+/** The pinned column stops this far short of the plot edge, so edge dots stay whole. */
+const STICKY_INSET = 10;
+/** How much of the right-hand names must be on screen before the pinned names hide. */
+const END_NAMES_SHOWN = 48;
 const DOT_R = 4;
 const PILL_H = 18;
 const GRID_EVERY = 5;
@@ -138,6 +144,8 @@ interface EdgeLabel {
   /** Names in the same order as `ids`. */
   names: string[];
   text: string;
+  /** Tied teams left out to fit (shown as "+N"). */
+  more?: number;
 }
 
 const rankText = (s: BumpSeries, col: number) => {
@@ -173,6 +181,19 @@ function textWidth(text: string, font = LABEL_FONT): number {
   if (!measureCtx) return text.length * 7;
   measureCtx.font = font;
   return measureCtx.measureText(text).width;
+}
+
+/** Shortens a label to `max` px: one name (cut with an ellipsis if needed) plus "+N" for the rest of a tie. */
+function fitLabel(l: EdgeLabel, max: number): EdgeLabel {
+  if (textWidth(l.prefix + l.text) <= max) return l;
+  const more = l.ids.length - 1;
+  const room = max - textWidth(l.prefix + (more ? ` +${more}` : ''));
+  let name = l.names[0]!;
+  if (textWidth(name) > room) {
+    while (name.length > 1 && textWidth(`${name}…`) > room) name = name.slice(0, -1);
+    name = `${name.trimEnd()}…`;
+  }
+  return { ...l, ids: [l.ids[0]!], names: [name], text: name, more };
 }
 
 /** Room needed outside the plot for the rank ticks plus the widest label. */
@@ -234,8 +255,24 @@ export function BumpChart({
   const startLabels = useMemo(() => edgeLabels(series, start), [series, start]);
   const endLabels = useMemo(() => edgeLabels(series, end), [series, end]);
   const right = useMemo(() => gutterFor(endLabels), [endLabels]);
-  const targetLeft = useMemo(() => gutterFor(startLabels), [startLabels]);
   const span = Math.max(1, end - start);
+
+  // When the chart is wider than its container (phones, long ranges), the left
+  // names are pinned and relabel to the leftmost week on screen as it scrolls.
+  // The pinned column has one width for every week, so it doesn't jump.
+  const labelsByColumn = useMemo(() => {
+    const out = new Map<number, EdgeLabel[]>();
+    for (let c = start; c <= end; c++) out.set(c, edgeLabels(series, c));
+    return out;
+  }, [series, start, end]);
+  const stickyGutter = useMemo(
+    () => Math.min(NAME_GAP + STICKY_NAME_MAX + EDGE_PAD, Math.max(0, ...[...labelsByColumn.values()].map(gutterFor))),
+    [labelsByColumn],
+  );
+  const startGutter = useMemo(() => gutterFor(startLabels), [startLabels]);
+  // Decided with the normal layout, so the (wider) pinned column never causes the overflow itself.
+  const sticky = span * MIN_COL + startGutter + right > containerWidth;
+  const targetLeft = sticky ? stickyGutter : startGutter;
   const targetPlotW = Math.max(span * MIN_COL, containerWidth - targetLeft - right);
 
   // Everything positional tweens together, so lines slide rather than jump.
@@ -253,6 +290,29 @@ export function BumpChart({
   const nrTop = nrY - ROW * 0.6;
   const height = nrY + ROW + BOTTOM;
   const y = (rank: number | null) => (rank == null ? nrY : yRank(rank));
+
+  /** Leftmost week fully clear of the pinned column at a given scroll offset. */
+  const columnAtScroll = (scrollLeft: number) => {
+    const colW = plotW / (layout.end - layout.start);
+    const c = layout.start + Math.ceil((scrollLeft - STICKY_INSET + DOT_R) / colW - 1e-6);
+    return Math.min(end, Math.max(start, c));
+  };
+  // Stored as a week index (not the raw offset), so scrolling re-renders only when the week changes.
+  const [scrollCol, setScrollCol] = useState(start);
+  const [scrolled, setScrolled] = useState(false);
+  /** True once the right-hand names are on screen; the pinned names step aside so the plot keeps its room. */
+  const [atEnd, setAtEnd] = useState(false);
+  const syncScroll = () => {
+    const el = containerRef.current;
+    if (!el) return;
+    setScrollCol(columnAtScroll(el.scrollLeft));
+    setScrolled(el.scrollLeft > 0);
+    setAtEnd(el.scrollLeft > 0 && el.scrollLeft + el.clientWidth > plotRight + NAME_GAP + END_NAMES_SHOWN);
+  };
+  // The mapping from offset to week changes when the layout does (range, width, Top N).
+  useEffect(syncScroll, [left, plotW, layout.start, layout.end, start, end]);
+  const stickyCol = Math.min(end, Math.max(start, scrollCol));
+  const stickyW = Math.max(0, left - STICKY_INSET);
 
   // Series removed by a filter linger briefly so they can fade out.
   const [exiting, setExiting] = useState<BumpSeries[]>([]);
@@ -355,12 +415,7 @@ export function BumpChart({
     if (e.pointerType === 'touch') return; // touch inspects on tap instead
     // Over a team name: spotlight that team, with no point tooltip.
     const target = e.target as Element;
-    const name = target.closest('[data-team-id]');
-    if (name) {
-      setHover(null);
-      setLabelHoverId(name.getAttribute('data-team-id'));
-      return;
-    }
+    if (hoverName(target)) return;
     if (target.closest('.col-label.clickable')) {
       setHover(null);
       setLabelHoverId(null);
@@ -527,11 +582,50 @@ export function BumpChart({
           </tspan>
         </Fragment>
       ))}
+      {l.more ? <tspan className="tie"> +{l.more}</tspan> : null}
     </>
   );
 
+  /** Over a team name: spotlight that team, with no point tooltip. Returns whether it was one. */
+  const hoverName = (target: Element) => {
+    const name = target.closest('[data-team-id]');
+    if (!name) return false;
+    setHover(null);
+    setLabelHoverId(name.getAttribute('data-team-id'));
+    return true;
+  };
+
   return (
-    <div className="bump-chart" ref={containerRef}>
+    <div className={`bump-chart${sticky ? ' has-sticky' : ''}`} ref={containerRef} onScroll={sticky ? syncScroll : undefined}>
+      {sticky && (
+        <svg
+          className={`sticky-names${scrolled ? ' scrolled' : ''}${atEnd ? ' away' : ''}`}
+          width={stickyW}
+          height={height}
+          style={{ marginRight: -stickyW }}
+          aria-hidden="true"
+          onPointerMove={(e) => {
+            if (e.pointerType === 'touch') return;
+            if (!hoverName(e.target as Element)) setLabelHoverId(null);
+          }}
+          onPointerLeave={() => setLabelHoverId(null)}
+        >
+          <rect className="sticky-bg" width={stickyW} height={height} />
+          {ranks.map((r) => (
+            <text key={r} className="rank-tick" x={left - TICK_GAP} y={yRank(r)} dy="0.35em" textAnchor="end">
+              {r}
+            </text>
+          ))}
+          <text className="nr-label" x={left - TICK_GAP} y={nrY} dy="0.35em" textAnchor="end">
+            {unrankedLabel}
+          </text>
+          {(labelsByColumn.get(stickyCol) ?? []).map((l) => (
+            <text key={`p${l.rank}`} className="team-label" x={left - NAME_GAP} y={yRank(l.rank)} dy="0.35em" textAnchor="end">
+              {labelContent(fitLabel(l, STICKY_NAME_MAX))}
+            </text>
+          ))}
+        </svg>
+      )}
       <svg
         ref={svgRef}
         width={width}
@@ -609,9 +703,11 @@ export function BumpChart({
 
         {/* Unranked band */}
         <rect className="nr-band" x={left - ROW / 2} y={nrTop} width={plotW + ROW} height={ROW * 1.2} rx={4} />
-        <text className="nr-label" x={left - TICK_GAP} y={nrY} dy="0.35em" textAnchor="end">
-          {unrankedLabel}
-        </text>
+        {!sticky && (
+          <text className="nr-label" x={left - TICK_GAP} y={nrY} dy="0.35em" textAnchor="end">
+            {unrankedLabel}
+          </text>
+        )}
         <text className="nr-label" x={plotRight + TICK_GAP} y={nrY} dy="0.35em">
           {unrankedLabel}
         </text>
@@ -624,9 +720,11 @@ export function BumpChart({
         {/* Rank ticks on both sides */}
         {ranks.map((r) => (
           <g key={r}>
-            <text className="rank-tick" x={left - TICK_GAP} y={yRank(r)} dy="0.35em" textAnchor="end">
-              {r}
-            </text>
+            {!sticky && (
+              <text className="rank-tick" x={left - TICK_GAP} y={yRank(r)} dy="0.35em" textAnchor="end">
+                {r}
+              </text>
+            )}
             <text className="rank-tick" x={plotRight + TICK_GAP} y={yRank(r)} dy="0.35em">
               {r}
             </text>
@@ -722,7 +820,7 @@ export function BumpChart({
         </g>
 
         {/* Team names at both ends of the visible range; ties share one label */}
-        {startLabels.map((l) => (
+        {!sticky && startLabels.map((l) => (
           <text key={`s${l.rank}`} className="team-label" x={left - NAME_GAP} y={yRank(l.rank)} dy="0.35em" textAnchor="end">
             {labelContent(l)}
           </text>
