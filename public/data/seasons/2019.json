@@ -39,7 +39,8 @@
             { "teamId": 265, "rank": 23, "tied": false, "points": 200, "firstPlaceVotes": 0, "conference": "Pac-12" },
             { "teamId": 158, "rank": 24, "tied": false, "points": 154, "firstPlaceVotes": 0, "conference": "Big Ten" },
             { "teamId": 24, "rank": 25, "tied": false, "points": 141, "firstPlaceVotes": 0, "conference": "Pac-12" }
-          ]
+          ],
+          "gamesThrough": 0
         },
         {
           "index": 1,
@@ -76,7 +77,8 @@
             { "teamId": 68, "rank": 24, "tied": false, "points": 179, "firstPlaceVotes": 0, "conference": "Mountain West" },
             { "teamId": 66, "rank": 25, "tied": true, "points": 86, "firstPlaceVotes": 0, "conference": "Big 12" },
             { "teamId": 158, "rank": 25, "tied": true, "points": 86, "firstPlaceVotes": 0, "conference": "Big Ten" }
-          ]
+          ],
+          "gamesThrough": 1
         },
         {
           "index": 2,
@@ -112,7 +114,8 @@
             { "teamId": 264, "rank": 23, "tied": false, "points": 161, "firstPlaceVotes": 0, "conference": "Pac-12" },
             { "teamId": 30, "rank": 24, "tied": false, "points": 137, "firstPlaceVotes": 0, "conference": "Pac-12" },
             { "teamId": 258, "rank": 25, "tied": false, "points": 122, "firstPlaceVotes": 0, "conference": "ACC" }
-          ]
+          ],
+          "gamesThrough": 2
         },
         {
           "index": 3,
@@ -148,7 +151,8 @@
             { "teamId": 25, "rank": 23, "tied": false, "points": 164, "firstPlaceVotes": 0, "conference": "Pac-12" },
             { "teamId": 9, "rank": 24, "tied": false, "points": 156, "firstPlaceVotes": 0, "conference": "Pac-12" },
             { "teamId": 2628, "rank": 25, "tied": false, "points": 104, "firstPlaceVotes": 0, "conference": "Big 12" }
-          ]
+          ],
+          "gamesThrough": 3
         },
         {
           "index": 4,
@@ -184,7 +188,8 @@
             { "teamId": 245, "rank": 23, "tied": false, "points": 233, "firstPlaceVotes": 0, "conference": "SEC" },
             { "teamId": 2306, "rank": 24, "tied": false, "points": 230, "firstPlaceVotes": 0, "conference": "Big 12" },
             { "teamId": 127, "rank": 25, "tied": false, "points": 104, "firstPlaceVotes": 0, "conference": "Big Ten" }
-          ]
+          ],
+          "gamesThrough": 4
         },
         {
           "index": 5,
@@ -221,7 +226,8 @@
             { "teamId": 2567, "rank": 24, "tied": false, "points": 151, "firstPlaceVotes": 0, "conference": "American Athletic" },
             { "teamId": 127, "rank": 25, "tied": true, "points": 147, "firstPlaceVotes": 0, "conference": "Big Ten" },
             { "teamId": 245, "rank": 25, "tied": true, "points": 147, "firstPlaceVotes": 0, "conference": "SEC" }
-          ]
+          ],
+          "gamesThrough": 5
         },
         {
           "index": 6,
@@ -257,7 +263,8 @@
             { "teamId": 235, "rank": 23, "tied": false, "points": 189, "firstPlaceVotes": 0, "conference": "American Athletic" },
             { "teamId": 245, "rank": 24, "tied": false, "points": 165, "firstPlaceVotes": 0, "conference": "SEC" },
             { "teamId": 2132, "rank": 25, "tied": false, "points": 118, "firstPlaceVotes": 0, "conference": "American Athletic" }
-          ]
+          ],
+          "gamesThrough": 6
         },
         {
           "index": 7,
@@ -293,7 +300,8 @@
             { "teamId": 2294, "rank": 23, "tied": false, "points": 210, "firstPlaceVotes": 0, "conference": "Big Ten" },
             { "teamId": 2026, "rank": 24, "tied": false, "points": 148, "firstPlaceVotes": 0, "conference": "Sun Belt" },
             { "teamId": 264, "rank": 25, "tied": false, "points": 107, "firstPlaceVotes": 0, "conference": "Pac-12" }
-          ]
+          ],
+          "gamesThrough": 7
         },
         {
           "index": 8,
@@ -329,7 +337,8 @@
             { "teamId": 66, "rank": 23, "tied": false, "points": 185, "firstPlaceVotes": 0, "conference": "Big 12" },
             { "teamId": 9, "rank": 24, "tied": false, "points": 134, "firstPlaceVotes": 0, "conference": "Pac-12" },
             { "teamId": 154, "rank": 25, "tied": false, "points": 118, "firstPlaceVotes": 0, "conference": "ACC" }
-          ]
+          ],
+          "gamesThrough": 8
         },
         {
           "index": 9,
@@ -365,7 +374,8 @@
             { "teamId": 154, "rank": 23, "tied": false, "points": 200, "firstPlaceVotes": 0, "conference": "ACC" },
             { "teamId": 235, "rank": 24, "tied": false, "points": 188, "firstPlaceVotes": 0, "conference": "American Athletic" },
             { "teamId": 21, "rank": 25, "tied": false, "points": 50, "firstPlaceVotes": 0, "conference": "Mountain West" }
-          ]
+          ],
+          "gamesThrough": 9
         },
         {
           "index": 10,
@@ -401,7 +411,8 @@
             { "teamId": 2567, "rank": 23, "tied": false, "points": 250, "firstPlaceVotes": 0, "conference": "American Athletic" },
             { "teamId": 21, "rank": 24, "tied": false, "points": 87, "firstPlaceVotes": 0, "conference": "Mountain West" },
             { "teamId": 2426, "rank": 25, "tied": false, "points": 83, "firstPlaceVotes": 0, "conference": "American Athletic" }
-          ]
+          ],
+          "gamesThrough": 10
         },
         {
           "index": 11,
@@ -437,7 +448,8 @@
             { "teamId": 2294, "rank": 23, "tied": false, "points": 197, "firstPlaceVotes": 0, "conference": "Big Ten" },
             { "teamId": 84, "rank": 24, "tied": false, "points": 108, "firstPlaceVotes": 0, "conference": "Big Ten" },
             { "teamId": 197, "rank": 25, "tied": false, "points": 77, "firstPlaceVotes": 0, "conference": "Big 12" }
-          ]
+          ],
+          "gamesThrough": 11
         },
         {
           "index": 12,
@@ -473,7 +485,8 @@
             { "teamId": 2026, "rank": 23, "tied": false, "points": 154, "firstPlaceVotes": 0, "conference": "Sun Belt" },
             { "teamId": 245, "rank": 24, "tied": false, "points": 132, "firstPlaceVotes": 0, "conference": "SEC" },
             { "teamId": 259, "rank": 25, "tied": false, "points": 61, "firstPlaceVotes": 0, "conference": "ACC" }
-          ]
+          ],
+          "gamesThrough": 12
         },
         {
           "index": 13,
@@ -509,7 +522,8 @@
             { "teamId": 259, "rank": 23, "tied": false, "points": 147, "firstPlaceVotes": 0, "conference": "ACC" },
             { "teamId": 2426, "rank": 24, "tied": false, "points": 99, "firstPlaceVotes": 0, "conference": "American Athletic" },
             { "teamId": 30, "rank": 25, "tied": false, "points": 79, "firstPlaceVotes": 0, "conference": "Pac-12" }
-          ]
+          ],
+          "gamesThrough": 13
         },
         {
           "index": 14,
@@ -545,7 +559,8 @@
             { "teamId": 2426, "rank": 23, "tied": false, "points": 216, "firstPlaceVotes": 0, "conference": "American Athletic" },
             { "teamId": 30, "rank": 24, "tied": false, "points": 157, "firstPlaceVotes": 0, "conference": "Pac-12" },
             { "teamId": 2005, "rank": 25, "tied": false, "points": 65, "firstPlaceVotes": 0, "conference": "Mountain West" }
-          ]
+          ],
+          "gamesThrough": 14
         },
         {
           "index": 15,
@@ -581,7 +596,8 @@
             { "teamId": 2132, "rank": 23, "tied": false, "points": 183, "firstPlaceVotes": 0, "conference": "American Athletic" },
             { "teamId": 2005, "rank": 24, "tied": false, "points": 97, "firstPlaceVotes": 0, "conference": "Mountain West" },
             { "teamId": 197, "rank": 25, "tied": false, "points": 70, "firstPlaceVotes": 0, "conference": "Big 12" }
-          ]
+          ],
+          "gamesThrough": 15
         },
         {
           "index": 16,
@@ -617,9 +633,11 @@
             { "teamId": 68, "rank": 23, "tied": false, "points": 188, "firstPlaceVotes": 0, "conference": "Mountain West" },
             { "teamId": 2116, "rank": 24, "tied": false, "points": 78, "firstPlaceVotes": 0, "conference": "American Athletic" },
             { "teamId": 251, "rank": 25, "tied": false, "points": 69, "firstPlaceVotes": 0, "conference": "Big 12" }
-          ]
+          ],
+          "gamesThrough": 999
         }
-      ]
+      ],
+      "gameWeekOffset": 1
     },
     "coaches": {
       "hasPoints": true,
@@ -659,7 +677,8 @@
             { "teamId": 24, "rank": 23, "tied": false, "points": 200, "firstPlaceVotes": 0, "conference": "Pac-12" },
             { "teamId": 66, "rank": 24, "tied": false, "points": 169, "firstPlaceVotes": 0, "conference": "Big 12" },
             { "teamId": 77, "rank": 25, "tied": false, "points": 161, "firstPlaceVotes": 0, "conference": "Big Ten" }
-          ]
+          ],
+          "gamesThrough": 0
         },
         {
           "index": 1,
@@ -695,7 +714,8 @@
             { "teamId": 24, "rank": 23, "tied": false, "points": 249, "firstPlaceVotes": 0, "conference": "Pac-12" },
             { "teamId": 68, "rank": 24, "tied": false, "points": 164, "firstPlaceVotes": 0, "conference": "Mountain West" },
             { "teamId": 158, "rank": 25, "tied": false, "points": 94, "firstPlaceVotes": 0, "conference": "Big Ten" }
-          ]
+          ],
+          "gamesThrough": 1
         },
         {
           "index": 2,
@@ -731,7 +751,8 @@
             { "teamId": 344, "rank": 23, "tied": false, "points": 134, "firstPlaceVotes": 0, "conference": "SEC" },
             { "teamId": 30, "rank": 24, "tied": false, "points": 120, "firstPlaceVotes": 0, "conference": "Pac-12" },
             { "teamId": 120, "rank": 25, "tied": false, "points": 109, "firstPlaceVotes": 0, "conference": "Big Ten" }
-          ]
+          ],
+          "gamesThrough": 2
         },
         {
           "index": 3,
@@ -767,7 +788,8 @@
             { "teamId": 25, "rank": 23, "tied": false, "points": 124, "firstPlaceVotes": 0, "conference": "Pac-12" },
             { "teamId": 9, "rank": 24, "tied": false, "points": 110, "firstPlaceVotes": 0, "conference": "Pac-12" },
             { "teamId": 2306, "rank": 25, "tied": false, "points": 106, "firstPlaceVotes": 0, "conference": "Big 12" }
-          ]
+          ],
+          "gamesThrough": 3
         },
         {
           "index": 4,
@@ -803,7 +825,8 @@
             { "teamId": 2116, "rank": 23, "tied": false, "points": 233, "firstPlaceVotes": 0, "conference": "American Athletic" },
             { "teamId": 154, "rank": 24, "tied": false, "points": 143, "firstPlaceVotes": 0, "conference": "ACC" },
             { "teamId": 30, "rank": 25, "tied": false, "points": 130, "firstPlaceVotes": 0, "conference": "Pac-12" }
-          ]
+          ],
+          "gamesThrough": 4
         },
         {
           "index": 5,
@@ -839,7 +862,8 @@
             { "teamId": 235, "rank": 23, "tied": true, "points": 167, "firstPlaceVotes": 0, "conference": "American Athletic" },
             { "teamId": 127, "rank": 23, "tied": true, "points": 167, "firstPlaceVotes": 0, "conference": "Big Ten" },
             { "teamId": 197, "rank": 25, "tied": false, "points": 158, "firstPlaceVotes": 0, "conference": "Big 12" }
-          ]
+          ],
+          "gamesThrough": 5
         },
         {
           "index": 6,
@@ -875,7 +899,8 @@
             { "teamId": 239, "rank": 23, "tied": false, "points": 234, "firstPlaceVotes": 0, "conference": "Big 12" },
             { "teamId": 9, "rank": 24, "tied": false, "points": 228, "firstPlaceVotes": 0, "conference": "Pac-12" },
             { "teamId": 135, "rank": 25, "tied": false, "points": 131, "firstPlaceVotes": 0, "conference": "Big Ten" }
-          ]
+          ],
+          "gamesThrough": 6
         },
         {
           "index": 7,
@@ -911,7 +936,8 @@
             { "teamId": 264, "rank": 23, "tied": false, "points": 149, "firstPlaceVotes": 0, "conference": "Pac-12" },
             { "teamId": 2026, "rank": 24, "tied": false, "points": 140, "firstPlaceVotes": 0, "conference": "Sun Belt" },
             { "teamId": 218, "rank": 25, "tied": false, "points": 88, "firstPlaceVotes": 0, "conference": "American Athletic" }
-          ]
+          ],
+          "gamesThrough": 7
         },
         {
           "index": 8,
@@ -947,7 +973,8 @@
             { "teamId": 154, "rank": 23, "tied": false, "points": 181, "firstPlaceVotes": 0, "conference": "ACC" },
             { "teamId": 9, "rank": 24, "tied": false, "points": 131, "firstPlaceVotes": 0, "conference": "Pac-12" },
             { "teamId": 235, "rank": 25, "tied": false, "points": 101, "firstPlaceVotes": 0, "conference": "American Athletic" }
-          ]
+          ],
+          "gamesThrough": 8
         },
         {
           "index": 9,
@@ -983,7 +1010,8 @@
             { "teamId": 235, "rank": 23, "tied": false, "points": 187, "firstPlaceVotes": 0, "conference": "American Athletic" },
             { "teamId": 251, "rank": 24, "tied": false, "points": 104, "firstPlaceVotes": 0, "conference": "Big 12" },
             { "teamId": 2306, "rank": 25, "tied": false, "points": 102, "firstPlaceVotes": 0, "conference": "Big 12" }
-          ]
+          ],
+          "gamesThrough": 9
         },
         {
           "index": 10,
@@ -1019,7 +1047,8 @@
             { "teamId": 2567, "rank": 23, "tied": false, "points": 235, "firstPlaceVotes": 0, "conference": "American Athletic" },
             { "teamId": 21, "rank": 24, "tied": false, "points": 105, "firstPlaceVotes": 0, "conference": "Mountain West" },
             { "teamId": 2426, "rank": 25, "tied": false, "points": 92, "firstPlaceVotes": 0, "conference": "American Athletic" }
-          ]
+          ],
+          "gamesThrough": 10
         },
         {
           "index": 11,
@@ -1055,7 +1084,8 @@
             { "teamId": 251, "rank": 23, "tied": false, "points": 163, "firstPlaceVotes": 0, "conference": "Big 12" },
             { "teamId": 2026, "rank": 24, "tied": false, "points": 133, "firstPlaceVotes": 0, "conference": "Sun Belt" },
             { "teamId": 84, "rank": 25, "tied": false, "points": 123, "firstPlaceVotes": 0, "conference": "Big Ten" }
-          ]
+          ],
+          "gamesThrough": 11
         },
         {
           "index": 12,
@@ -1091,7 +1121,8 @@
             { "teamId": 197, "rank": 23, "tied": false, "points": 212, "firstPlaceVotes": 0, "conference": "Big 12" },
             { "teamId": 245, "rank": 24, "tied": false, "points": 101, "firstPlaceVotes": 0, "conference": "SEC" },
             { "teamId": 21, "rank": 25, "tied": false, "points": 47, "firstPlaceVotes": 0, "conference": "Mountain West" }
-          ]
+          ],
+          "gamesThrough": 12
         },
         {
           "index": 13,
@@ -1127,7 +1158,8 @@
             { "teamId": 259, "rank": 23, "tied": false, "points": 123, "firstPlaceVotes": 0, "conference": "ACC" },
             { "teamId": 2426, "rank": 24, "tied": false, "points": 110, "firstPlaceVotes": 0, "conference": "American Athletic" },
             { "teamId": 30, "rank": 25, "tied": false, "points": 75, "firstPlaceVotes": 0, "conference": "Pac-12" }
-          ]
+          ],
+          "gamesThrough": 13
         },
         {
           "index": 14,
@@ -1163,7 +1195,8 @@
             { "teamId": 2426, "rank": 23, "tied": false, "points": 188, "firstPlaceVotes": 0, "conference": "American Athletic" },
             { "teamId": 30, "rank": 24, "tied": false, "points": 171, "firstPlaceVotes": 0, "conference": "Pac-12" },
             { "teamId": 2005, "rank": 25, "tied": false, "points": 129, "firstPlaceVotes": 0, "conference": "Mountain West" }
-          ]
+          ],
+          "gamesThrough": 14
         },
         {
           "index": 15,
@@ -1199,7 +1232,8 @@
             { "teamId": 30, "rank": 23, "tied": false, "points": 189, "firstPlaceVotes": 0, "conference": "Pac-12" },
             { "teamId": 2005, "rank": 24, "tied": false, "points": 151, "firstPlaceVotes": 0, "conference": "Mountain West" },
             { "teamId": 258, "rank": 25, "tied": false, "points": 73, "firstPlaceVotes": 0, "conference": "ACC" }
-          ]
+          ],
+          "gamesThrough": 15
         },
         {
           "index": 16,
@@ -1235,9 +1269,11 @@
             { "teamId": 2005, "rank": 23, "tied": false, "points": 265, "firstPlaceVotes": 0, "conference": "Mountain West" },
             { "teamId": 2116, "rank": 24, "tied": false, "points": 72, "firstPlaceVotes": 0, "conference": "American Athletic" },
             { "teamId": 258, "rank": 25, "tied": false, "points": 47, "firstPlaceVotes": 0, "conference": "ACC" }
-          ]
+          ],
+          "gamesThrough": 999
         }
-      ]
+      ],
+      "gameWeekOffset": 1
     },
     "cfp": {
       "hasPoints": false,
@@ -1277,7 +1313,8 @@
             { "teamId": 197, "rank": 23, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big 12" },
             { "teamId": 2426, "rank": 24, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "American Athletic" },
             { "teamId": 2567, "rank": 25, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "American Athletic" }
-          ]
+          ],
+          "gamesThrough": 10
         },
         {
           "index": 1,
@@ -1313,7 +1350,8 @@
             { "teamId": 2426, "rank": 23, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "American Athletic" },
             { "teamId": 2306, "rank": 24, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big 12" },
             { "teamId": 2026, "rank": 25, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Sun Belt" }
-          ]
+          ],
+          "gamesThrough": 11
         },
         {
           "index": 2,
@@ -1349,7 +1387,8 @@
             { "teamId": 30, "rank": 23, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Pac-12" },
             { "teamId": 2026, "rank": 24, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Sun Belt" },
             { "teamId": 2567, "rank": 25, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "American Athletic" }
-          ]
+          ],
+          "gamesThrough": 12
         },
         {
           "index": 3,
@@ -1385,7 +1424,8 @@
             { "teamId": 258, "rank": 23, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "ACC" },
             { "teamId": 2426, "rank": 24, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "American Athletic" },
             { "teamId": 197, "rank": 25, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big 12" }
-          ]
+          ],
+          "gamesThrough": 14
         },
         {
           "index": 4,
@@ -1421,9 +1461,515 @@
             { "teamId": 2426, "rank": 23, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "American Athletic" },
             { "teamId": 258, "rank": 24, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "ACC" },
             { "teamId": 197, "rank": 25, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big 12" }
-          ]
+          ],
+          "gamesThrough": 15
         }
-      ]
+      ],
+      "gameWeekOffset": 1
     }
-  }
+  },
+  "games": [
+    { "week": 1, "seasonType": "regular", "date": "2019-08-24", "homeId": 57, "homeTeam": "Florida", "homePoints": 24, "awayId": 2390, "awayTeam": "Miami", "awayPoints": 20, "neutral": true },
+    { "week": 1, "seasonType": "regular", "date": "2019-08-29", "homeId": 2116, "homeTeam": "UCF", "homePoints": 62, "awayId": 50, "awayTeam": "Florida A&M", "awayPoints": 0, "neutral": false, "awayDivision": "fcs" },
+    { "week": 1, "seasonType": "regular", "date": "2019-08-29", "homeId": 2132, "homeTeam": "Cincinnati", "homePoints": 24, "awayId": 26, "awayTeam": "UCLA", "awayPoints": 14, "neutral": false },
+    { "week": 1, "seasonType": "regular", "date": "2019-08-30", "homeId": 9, "homeTeam": "Arizona State", "homePoints": 30, "awayId": 2309, "awayTeam": "Kent State", "awayPoints": 7, "neutral": false },
+    { "week": 1, "seasonType": "regular", "date": "2019-08-30", "homeId": 58, "homeTeam": "South Florida", "homePoints": 0, "awayId": 275, "awayTeam": "Wisconsin", "awayPoints": 49, "neutral": false },
+    { "week": 1, "seasonType": "regular", "date": "2019-08-30", "homeId": 127, "homeTeam": "Michigan State", "homePoints": 28, "awayId": 202, "awayTeam": "Tulsa", "awayPoints": 7, "neutral": false },
+    { "week": 1, "seasonType": "regular", "date": "2019-08-30", "homeId": 135, "homeTeam": "Minnesota", "homePoints": 28, "awayId": 2571, "awayTeam": "South Dakota State", "awayPoints": 21, "neutral": false, "awayDivision": "fcs" },
+    { "week": 1, "seasonType": "regular", "date": "2019-08-30", "homeId": 228, "homeTeam": "Clemson", "homePoints": 52, "awayId": 59, "awayTeam": "Georgia Tech", "awayPoints": 14, "neutral": false },
+    { "week": 1, "seasonType": "regular", "date": "2019-08-30", "homeId": 245, "homeTeam": "Texas A&M", "homePoints": 41, "awayId": 326, "awayTeam": "Texas State", "awayPoints": 7, "neutral": false },
+    { "week": 1, "seasonType": "regular", "date": "2019-08-30", "homeId": 252, "homeTeam": "BYU", "homePoints": 12, "awayId": 254, "awayTeam": "Utah", "awayPoints": 30, "neutral": false },
+    { "week": 1, "seasonType": "regular", "date": "2019-08-31", "homeId": 2, "homeTeam": "Auburn", "homePoints": 27, "awayId": 2483, "awayTeam": "Oregon", "awayPoints": 21, "neutral": true },
+    { "week": 1, "seasonType": "regular", "date": "2019-08-31", "homeId": 24, "homeTeam": "Stanford", "homePoints": 17, "awayId": 77, "awayTeam": "Northwestern", "awayPoints": 7, "neutral": false },
+    { "week": 1, "seasonType": "regular", "date": "2019-08-31", "homeId": 25, "homeTeam": "California", "homePoints": 27, "awayId": 302, "awayTeam": "UC Davis", "awayPoints": 13, "neutral": false, "awayDivision": "fcs" },
+    { "week": 1, "seasonType": "regular", "date": "2019-08-31", "homeId": 52, "homeTeam": "Florida State", "homePoints": 31, "awayId": 68, "awayTeam": "Boise State", "awayPoints": 36, "neutral": false },
+    { "week": 1, "seasonType": "regular", "date": "2019-08-31", "homeId": 66, "homeTeam": "Iowa State", "homePoints": 29, "awayId": 2460, "awayTeam": "Northern Iowa", "awayPoints": 26, "neutral": false, "awayDivision": "fcs" },
+    { "week": 1, "seasonType": "regular", "date": "2019-08-31", "homeId": 99, "homeTeam": "LSU", "homePoints": 55, "awayId": 290, "awayTeam": "Georgia Southern", "awayPoints": 3, "neutral": false },
+    { "week": 1, "seasonType": "regular", "date": "2019-08-31", "homeId": 103, "homeTeam": "Boston College", "homePoints": 35, "awayId": 259, "awayTeam": "Virginia Tech", "awayPoints": 28, "neutral": false },
+    { "week": 1, "seasonType": "regular", "date": "2019-08-31", "homeId": 120, "homeTeam": "Maryland", "homePoints": 79, "awayId": 47, "awayTeam": "Howard", "awayPoints": 0, "neutral": false, "awayDivision": "fcs" },
+    { "week": 1, "seasonType": "regular", "date": "2019-08-31", "homeId": 130, "homeTeam": "Michigan", "homePoints": 40, "awayId": 2393, "awayTeam": "Middle Tennessee", "awayPoints": 21, "neutral": false },
+    { "week": 1, "seasonType": "regular", "date": "2019-08-31", "homeId": 154, "homeTeam": "Wake Forest", "homePoints": 38, "awayId": 328, "awayTeam": "Utah State", "awayPoints": 35, "neutral": false },
+    { "week": 1, "seasonType": "regular", "date": "2019-08-31", "homeId": 158, "homeTeam": "Nebraska", "homePoints": 35, "awayId": 6, "awayTeam": "South Alabama", "awayPoints": 21, "neutral": false },
+    { "week": 1, "seasonType": "regular", "date": "2019-08-31", "homeId": 194, "homeTeam": "Ohio State", "homePoints": 45, "awayId": 2226, "awayTeam": "Florida Atlantic", "awayPoints": 21, "neutral": false },
+    { "week": 1, "seasonType": "regular", "date": "2019-08-31", "homeId": 204, "homeTeam": "Oregon State", "homePoints": 36, "awayId": 197, "awayTeam": "Oklahoma State", "awayPoints": 52, "neutral": false },
+    { "week": 1, "seasonType": "regular", "date": "2019-08-31", "homeId": 213, "homeTeam": "Penn State", "homePoints": 79, "awayId": 70, "awayTeam": "Idaho", "awayPoints": 7, "neutral": false, "awayDivision": "fcs" },
+    { "week": 1, "seasonType": "regular", "date": "2019-08-31", "homeId": 218, "homeTeam": "Temple", "homePoints": 56, "awayId": 2083, "awayTeam": "Bucknell", "awayPoints": 12, "neutral": false, "awayDivision": "fcs" },
+    { "week": 1, "seasonType": "regular", "date": "2019-08-31", "homeId": 221, "homeTeam": "Pittsburgh", "homePoints": 14, "awayId": 258, "awayTeam": "Virginia", "awayPoints": 30, "neutral": false },
+    { "week": 1, "seasonType": "regular", "date": "2019-08-31", "homeId": 235, "homeTeam": "Memphis", "homePoints": 15, "awayId": 145, "awayTeam": "Ole Miss", "awayPoints": 10, "neutral": false },
+    { "week": 1, "seasonType": "regular", "date": "2019-08-31", "homeId": 238, "homeTeam": "Vanderbilt", "homePoints": 6, "awayId": 61, "awayTeam": "Georgia", "awayPoints": 30, "neutral": false },
+    { "week": 1, "seasonType": "regular", "date": "2019-08-31", "homeId": 239, "homeTeam": "Baylor", "homePoints": 56, "awayId": 2617, "awayTeam": "Stephen F. Austin", "awayPoints": 17, "neutral": false, "awayDivision": "fcs" },
+    { "week": 1, "seasonType": "regular", "date": "2019-08-31", "homeId": 264, "homeTeam": "Washington", "homePoints": 47, "awayId": 331, "awayTeam": "Eastern Washington", "awayPoints": 14, "neutral": false, "awayDivision": "fcs" },
+    { "week": 1, "seasonType": "regular", "date": "2019-08-31", "homeId": 309, "homeTeam": "Louisiana", "homePoints": 28, "awayId": 344, "awayTeam": "Mississippi State", "awayPoints": 38, "neutral": true },
+    { "week": 1, "seasonType": "regular", "date": "2019-08-31", "homeId": 333, "homeTeam": "Alabama", "homePoints": 42, "awayId": 150, "awayTeam": "Duke", "awayPoints": 3, "neutral": true },
+    { "week": 1, "seasonType": "regular", "date": "2019-08-31", "homeId": 2005, "homeTeam": "Air Force", "homePoints": 48, "awayId": 2142, "awayTeam": "Colgate", "awayPoints": 7, "neutral": false, "awayDivision": "fcs" },
+    { "week": 1, "seasonType": "regular", "date": "2019-08-31", "homeId": 2026, "homeTeam": "App State", "homePoints": 42, "awayId": 2193, "awayTeam": "East Tennessee State", "awayPoints": 7, "neutral": false, "awayDivision": "fcs" },
+    { "week": 1, "seasonType": "regular", "date": "2019-08-31", "homeId": 2032, "homeTeam": "Arkansas State", "homePoints": 30, "awayId": 2567, "awayTeam": "SMU", "awayPoints": 37, "neutral": false },
+    { "week": 1, "seasonType": "regular", "date": "2019-08-31", "homeId": 2050, "homeTeam": "Ball State", "homePoints": 24, "awayId": 84, "awayTeam": "Indiana", "awayPoints": 34, "neutral": true },
+    { "week": 1, "seasonType": "regular", "date": "2019-08-31", "homeId": 2294, "homeTeam": "Iowa", "homePoints": 38, "awayId": 193, "awayTeam": "Miami (OH)", "awayPoints": 14, "neutral": false },
+    { "week": 1, "seasonType": "regular", "date": "2019-08-31", "homeId": 2306, "homeTeam": "Kansas State", "homePoints": 49, "awayId": 2447, "awayTeam": "Nicholls", "awayPoints": 14, "neutral": false, "awayDivision": "fcs" },
+    { "week": 1, "seasonType": "regular", "date": "2019-08-31", "homeId": 2335, "homeTeam": "Liberty", "homePoints": 0, "awayId": 183, "awayTeam": "Syracuse", "awayPoints": 24, "neutral": false },
+    { "week": 1, "seasonType": "regular", "date": "2019-08-31", "homeId": 2426, "homeTeam": "Navy", "homePoints": 45, "awayId": 107, "awayTeam": "Holy Cross", "awayPoints": 7, "neutral": false, "awayDivision": "fcs" },
+    { "week": 1, "seasonType": "regular", "date": "2019-08-31", "homeId": 2751, "homeTeam": "Wyoming", "homePoints": 37, "awayId": 142, "awayTeam": "Missouri", "awayPoints": 31, "neutral": false },
+    { "week": 1, "seasonType": "regular", "date": "2019-09-01", "homeId": 21, "homeTeam": "San Diego State", "homePoints": 6, "awayId": 2692, "awayTeam": "Weber State", "awayPoints": 0, "neutral": false, "awayDivision": "fcs" },
+    { "week": 1, "seasonType": "regular", "date": "2019-09-01", "homeId": 30, "homeTeam": "USC", "homePoints": 31, "awayId": 278, "awayTeam": "Fresno State", "awayPoints": 23, "neutral": false },
+    { "week": 1, "seasonType": "regular", "date": "2019-09-01", "homeId": 201, "homeTeam": "Oklahoma", "homePoints": 49, "awayId": 248, "awayTeam": "Houston", "awayPoints": 31, "neutral": false },
+    { "week": 1, "seasonType": "regular", "date": "2019-09-01", "homeId": 251, "homeTeam": "Texas", "homePoints": 45, "awayId": 2348, "awayTeam": "Louisiana Tech", "awayPoints": 14, "neutral": false },
+    { "week": 1, "seasonType": "regular", "date": "2019-09-01", "homeId": 265, "homeTeam": "Washington State", "homePoints": 58, "awayId": 166, "awayTeam": "New Mexico State", "awayPoints": 7, "neutral": false },
+    { "week": 1, "seasonType": "regular", "date": "2019-09-01", "homeId": 2628, "homeTeam": "TCU", "homePoints": 39, "awayId": 2029, "awayTeam": "Arkansas-Pine Bluff", "awayPoints": 7, "neutral": false, "awayDivision": "fcs" },
+    { "week": 1, "seasonType": "regular", "date": "2019-09-03", "homeId": 97, "homeTeam": "Louisville", "homePoints": 17, "awayId": 87, "awayTeam": "Notre Dame", "awayPoints": 35, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "2019-09-07", "homeId": 2, "homeTeam": "Auburn", "homePoints": 24, "awayId": 2655, "awayTeam": "Tulane", "awayPoints": 6, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "2019-09-07", "homeId": 9, "homeTeam": "Arizona State", "homePoints": 19, "awayId": 16, "awayTeam": "Sacramento State", "awayPoints": 7, "neutral": false, "awayDivision": "fcs" },
+    { "week": 2, "seasonType": "regular", "date": "2019-09-07", "homeId": 26, "homeTeam": "UCLA", "homePoints": 14, "awayId": 21, "awayTeam": "San Diego State", "awayPoints": 23, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "2019-09-07", "homeId": 38, "homeTeam": "Colorado", "homePoints": 34, "awayId": 158, "awayTeam": "Nebraska", "awayPoints": 31, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "2019-09-07", "homeId": 57, "homeTeam": "Florida", "homePoints": 45, "awayId": 2630, "awayTeam": "UT Martin", "awayPoints": 0, "neutral": false, "awayDivision": "fcs" },
+    { "week": 2, "seasonType": "regular", "date": "2019-09-07", "homeId": 61, "homeTeam": "Georgia", "homePoints": 63, "awayId": 93, "awayTeam": "Murray State", "awayPoints": 17, "neutral": false, "awayDivision": "fcs" },
+    { "week": 2, "seasonType": "regular", "date": "2019-09-07", "homeId": 68, "homeTeam": "Boise State", "homePoints": 14, "awayId": 276, "awayTeam": "Marshall", "awayPoints": 7, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "2019-09-07", "homeId": 84, "homeTeam": "Indiana", "homePoints": 52, "awayId": 2197, "awayTeam": "Eastern Illinois", "awayPoints": 0, "neutral": false, "awayDivision": "fcs" },
+    { "week": 2, "seasonType": "regular", "date": "2019-09-07", "homeId": 120, "homeTeam": "Maryland", "homePoints": 63, "awayId": 183, "awayTeam": "Syracuse", "awayPoints": 20, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "2019-09-07", "homeId": 127, "homeTeam": "Michigan State", "homePoints": 51, "awayId": 2711, "awayTeam": "Western Michigan", "awayPoints": 17, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "2019-09-07", "homeId": 130, "homeTeam": "Michigan", "homePoints": 24, "awayId": 349, "awayTeam": "Army", "awayPoints": 21, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "2019-09-07", "homeId": 142, "homeTeam": "Missouri", "homePoints": 38, "awayId": 277, "awayTeam": "West Virginia", "awayPoints": 7, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "2019-09-07", "homeId": 194, "homeTeam": "Ohio State", "homePoints": 42, "awayId": 2132, "awayTeam": "Cincinnati", "awayPoints": 0, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "2019-09-07", "homeId": 197, "homeTeam": "Oklahoma State", "homePoints": 56, "awayId": 2377, "awayTeam": "McNeese", "awayPoints": 14, "neutral": false, "awayDivision": "fcs" },
+    { "week": 2, "seasonType": "regular", "date": "2019-09-07", "homeId": 201, "homeTeam": "Oklahoma", "homePoints": 70, "awayId": 233, "awayTeam": "South Dakota", "awayPoints": 14, "neutral": false, "awayDivision": "fcs" },
+    { "week": 2, "seasonType": "regular", "date": "2019-09-07", "homeId": 213, "homeTeam": "Penn State", "homePoints": 45, "awayId": 2084, "awayTeam": "Buffalo", "awayPoints": 13, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "2019-09-07", "homeId": 228, "homeTeam": "Clemson", "homePoints": 24, "awayId": 245, "awayTeam": "Texas A&M", "awayPoints": 10, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "2019-09-07", "homeId": 235, "homeTeam": "Memphis", "homePoints": 55, "awayId": 2582, "awayTeam": "Southern", "awayPoints": 24, "neutral": false, "awayDivision": "fcs" },
+    { "week": 2, "seasonType": "regular", "date": "2019-09-07", "homeId": 239, "homeTeam": "Baylor", "homePoints": 63, "awayId": 2636, "awayTeam": "UTSA", "awayPoints": 14, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "2019-09-07", "homeId": 242, "homeTeam": "Rice", "homePoints": 21, "awayId": 154, "awayTeam": "Wake Forest", "awayPoints": 41, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "2019-09-07", "homeId": 251, "homeTeam": "Texas", "homePoints": 38, "awayId": 99, "awayTeam": "LSU", "awayPoints": 45, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "2019-09-07", "homeId": 254, "homeTeam": "Utah", "homePoints": 35, "awayId": 2459, "awayTeam": "Northern Illinois", "awayPoints": 17, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "2019-09-07", "homeId": 258, "homeTeam": "Virginia", "homePoints": 52, "awayId": 2729, "awayTeam": "William & Mary", "awayPoints": 17, "neutral": false, "awayDivision": "fcs" },
+    { "week": 2, "seasonType": "regular", "date": "2019-09-07", "homeId": 259, "homeTeam": "Virginia Tech", "homePoints": 31, "awayId": 295, "awayTeam": "Old Dominion", "awayPoints": 17, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "2019-09-07", "homeId": 265, "homeTeam": "Washington State", "homePoints": 59, "awayId": 2458, "awayTeam": "Northern Colorado", "awayPoints": 17, "neutral": false, "awayDivision": "fcs" },
+    { "week": 2, "seasonType": "regular", "date": "2019-09-07", "homeId": 275, "homeTeam": "Wisconsin", "homePoints": 61, "awayId": 2117, "awayTeam": "Central Michigan", "awayPoints": 0, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "2019-09-07", "homeId": 333, "homeTeam": "Alabama", "homePoints": 62, "awayId": 166, "awayTeam": "New Mexico State", "awayPoints": 10, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "2019-09-07", "homeId": 344, "homeTeam": "Mississippi State", "homePoints": 38, "awayId": 2572, "awayTeam": "Southern Miss", "awayPoints": 15, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "2019-09-07", "homeId": 2026, "homeTeam": "App State", "homePoints": 56, "awayId": 2429, "awayTeam": "Charlotte", "awayPoints": 41, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "2019-09-07", "homeId": 2226, "homeTeam": "Florida Atlantic", "homePoints": 14, "awayId": 2116, "awayTeam": "UCF", "awayPoints": 48, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "2019-09-07", "homeId": 2294, "homeTeam": "Iowa", "homePoints": 30, "awayId": 164, "awayTeam": "Rutgers", "awayPoints": 0, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "2019-09-07", "homeId": 2306, "homeTeam": "Kansas State", "homePoints": 52, "awayId": 189, "awayTeam": "Bowling Green", "awayPoints": 0, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "2019-09-07", "homeId": 2483, "homeTeam": "Oregon", "homePoints": 77, "awayId": 2440, "awayTeam": "Nevada", "awayPoints": 6, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "2019-09-07", "homeId": 2567, "homeTeam": "SMU", "homePoints": 49, "awayId": 249, "awayTeam": "North Texas", "awayPoints": 27, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "2019-09-08", "homeId": 30, "homeTeam": "USC", "homePoints": 45, "awayId": 24, "awayTeam": "Stanford", "awayPoints": 20, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "2019-09-08", "homeId": 264, "homeTeam": "Washington", "homePoints": 19, "awayId": 25, "awayTeam": "California", "awayPoints": 20, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "2019-09-08", "homeId": 278, "homeTeam": "Fresno State", "homePoints": 35, "awayId": 135, "awayTeam": "Minnesota", "awayPoints": 38, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "2019-09-13", "homeId": 154, "homeTeam": "Wake Forest", "homePoints": 24, "awayId": 153, "awayTeam": "North Carolina", "awayPoints": 18, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "2019-09-14", "homeId": 2, "homeTeam": "Auburn", "homePoints": 55, "awayId": 2309, "awayTeam": "Kent State", "awayPoints": 16, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "2019-09-14", "homeId": 6, "homeTeam": "South Alabama", "homePoints": 6, "awayId": 235, "awayTeam": "Memphis", "awayPoints": 42, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "2019-09-14", "homeId": 25, "homeTeam": "California", "homePoints": 23, "awayId": 249, "awayTeam": "North Texas", "awayPoints": 17, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "2019-09-14", "homeId": 38, "homeTeam": "Colorado", "homePoints": 23, "awayId": 2005, "awayTeam": "Air Force", "awayPoints": 30, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "2019-09-14", "homeId": 61, "homeTeam": "Georgia", "homePoints": 55, "awayId": 2032, "awayTeam": "Arkansas State", "awayPoints": 0, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "2019-09-14", "homeId": 66, "homeTeam": "Iowa State", "homePoints": 17, "awayId": 2294, "awayTeam": "Iowa", "awayPoints": 18, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "2019-09-14", "homeId": 77, "homeTeam": "Northwestern", "homePoints": 30, "awayId": 2439, "awayTeam": "UNLV", "awayPoints": 14, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "2019-09-14", "homeId": 84, "homeTeam": "Indiana", "homePoints": 10, "awayId": 194, "awayTeam": "Ohio State", "awayPoints": 51, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "2019-09-14", "homeId": 87, "homeTeam": "Notre Dame", "homePoints": 66, "awayId": 167, "awayTeam": "New Mexico", "awayPoints": 14, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "2019-09-14", "homeId": 96, "homeTeam": "Kentucky", "homePoints": 21, "awayId": 57, "awayTeam": "Florida", "awayPoints": 29, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "2019-09-14", "homeId": 99, "homeTeam": "LSU", "homePoints": 65, "awayId": 2466, "awayTeam": "Northwestern State", "awayPoints": 14, "neutral": false, "awayDivision": "fcs" },
+    { "week": 3, "seasonType": "regular", "date": "2019-09-14", "homeId": 127, "homeTeam": "Michigan State", "homePoints": 7, "awayId": 9, "awayTeam": "Arizona State", "awayPoints": 10, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "2019-09-14", "homeId": 135, "homeTeam": "Minnesota", "homePoints": 35, "awayId": 290, "awayTeam": "Georgia Southern", "awayPoints": 32, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "2019-09-14", "homeId": 142, "homeTeam": "Missouri", "homePoints": 50, "awayId": 2546, "awayTeam": "Southeast Missouri State", "awayPoints": 0, "neutral": false, "awayDivision": "fcs" },
+    { "week": 3, "seasonType": "regular", "date": "2019-09-14", "homeId": 183, "homeTeam": "Syracuse", "homePoints": 6, "awayId": 228, "awayTeam": "Clemson", "awayPoints": 41, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "2019-09-14", "homeId": 202, "homeTeam": "Tulsa", "homePoints": 21, "awayId": 197, "awayTeam": "Oklahoma State", "awayPoints": 40, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "2019-09-14", "homeId": 213, "homeTeam": "Penn State", "homePoints": 17, "awayId": 221, "awayTeam": "Pittsburgh", "awayPoints": 10, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "2019-09-14", "homeId": 218, "homeTeam": "Temple", "homePoints": 20, "awayId": 120, "awayTeam": "Maryland", "awayPoints": 17, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "2019-09-14", "homeId": 245, "homeTeam": "Texas A&M", "homePoints": 62, "awayId": 2320, "awayTeam": "Lamar", "awayPoints": 3, "neutral": false, "awayDivision": "fcs" },
+    { "week": 3, "seasonType": "regular", "date": "2019-09-14", "homeId": 248, "homeTeam": "Houston", "homePoints": 24, "awayId": 265, "awayTeam": "Washington State", "awayPoints": 31, "neutral": true },
+    { "week": 3, "seasonType": "regular", "date": "2019-09-14", "homeId": 252, "homeTeam": "BYU", "homePoints": 30, "awayId": 30, "awayTeam": "USC", "awayPoints": 27, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "2019-09-14", "homeId": 254, "homeTeam": "Utah", "homePoints": 31, "awayId": 304, "awayTeam": "Idaho State", "awayPoints": 0, "neutral": false, "awayDivision": "fcs" },
+    { "week": 3, "seasonType": "regular", "date": "2019-09-14", "homeId": 258, "homeTeam": "Virginia", "homePoints": 31, "awayId": 52, "awayTeam": "Florida State", "awayPoints": 24, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "2019-09-14", "homeId": 259, "homeTeam": "Virginia Tech", "homePoints": 24, "awayId": 231, "awayTeam": "Furman", "awayPoints": 17, "neutral": false, "awayDivision": "fcs" },
+    { "week": 3, "seasonType": "regular", "date": "2019-09-14", "homeId": 264, "homeTeam": "Washington", "homePoints": 52, "awayId": 62, "awayTeam": "Hawai'i", "awayPoints": 20, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "2019-09-14", "homeId": 344, "homeTeam": "Mississippi State", "homePoints": 24, "awayId": 2306, "awayTeam": "Kansas State", "awayPoints": 31, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "2019-09-14", "homeId": 2116, "homeTeam": "UCF", "homePoints": 45, "awayId": 24, "awayTeam": "Stanford", "awayPoints": 27, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "2019-09-14", "homeId": 2132, "homeTeam": "Cincinnati", "homePoints": 35, "awayId": 193, "awayTeam": "Miami (OH)", "awayPoints": 13, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "2019-09-14", "homeId": 2426, "homeTeam": "Navy", "homePoints": 42, "awayId": 151, "awayTeam": "East Carolina", "awayPoints": 10, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "2019-09-14", "homeId": 2509, "homeTeam": "Purdue", "homePoints": 13, "awayId": 2628, "awayTeam": "TCU", "awayPoints": 34, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "2019-09-14", "homeId": 2567, "homeTeam": "SMU", "homePoints": 47, "awayId": 326, "awayTeam": "Texas State", "awayPoints": 17, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "2019-09-14", "homeId": 2579, "homeTeam": "South Carolina", "homePoints": 23, "awayId": 333, "awayTeam": "Alabama", "awayPoints": 47, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "2019-09-15", "homeId": 26, "homeTeam": "UCLA", "homePoints": 14, "awayId": 201, "awayTeam": "Oklahoma", "awayPoints": 48, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "2019-09-15", "homeId": 68, "homeTeam": "Boise State", "homePoints": 45, "awayId": 2502, "awayTeam": "Portland State", "awayPoints": 10, "neutral": false, "awayDivision": "fcs" },
+    { "week": 3, "seasonType": "regular", "date": "2019-09-15", "homeId": 158, "homeTeam": "Nebraska", "homePoints": 44, "awayId": 2459, "awayTeam": "Northern Illinois", "awayPoints": 8, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "2019-09-15", "homeId": 166, "homeTeam": "New Mexico State", "homePoints": 10, "awayId": 21, "awayTeam": "San Diego State", "awayPoints": 31, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "2019-09-15", "homeId": 242, "homeTeam": "Rice", "homePoints": 13, "awayId": 251, "awayTeam": "Texas", "awayPoints": 48, "neutral": true },
+    { "week": 3, "seasonType": "regular", "date": "2019-09-15", "homeId": 2483, "homeTeam": "Oregon", "homePoints": 35, "awayId": 149, "awayTeam": "Montana", "awayPoints": 3, "neutral": false, "awayDivision": "fcs" },
+    { "week": 4, "seasonType": "regular", "date": "2019-09-21", "homeId": 24, "homeTeam": "Stanford", "homePoints": 6, "awayId": 2483, "awayTeam": "Oregon", "awayPoints": 21, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "2019-09-21", "homeId": 30, "homeTeam": "USC", "homePoints": 30, "awayId": 254, "awayTeam": "Utah", "awayPoints": 23, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "2019-09-21", "homeId": 57, "homeTeam": "Florida", "homePoints": 34, "awayId": 2633, "awayTeam": "Tennessee", "awayPoints": 3, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "2019-09-21", "homeId": 66, "homeTeam": "Iowa State", "homePoints": 72, "awayId": 2433, "awayTeam": "UL Monroe", "awayPoints": 20, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "2019-09-21", "homeId": 68, "homeTeam": "Boise State", "homePoints": 30, "awayId": 2005, "awayTeam": "Air Force", "awayPoints": 19, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "2019-09-21", "homeId": 77, "homeTeam": "Northwestern", "homePoints": 10, "awayId": 127, "awayTeam": "Michigan State", "awayPoints": 31, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "2019-09-21", "homeId": 84, "homeTeam": "Indiana", "homePoints": 38, "awayId": 41, "awayTeam": "UConn", "awayPoints": 3, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "2019-09-21", "homeId": 142, "homeTeam": "Missouri", "homePoints": 34, "awayId": 2579, "awayTeam": "South Carolina", "awayPoints": 14, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "2019-09-21", "homeId": 145, "homeTeam": "Ole Miss", "homePoints": 20, "awayId": 25, "awayTeam": "California", "awayPoints": 28, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "2019-09-21", "homeId": 153, "homeTeam": "North Carolina", "homePoints": 31, "awayId": 2026, "awayTeam": "App State", "awayPoints": 34, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "2019-09-21", "homeId": 154, "homeTeam": "Wake Forest", "homePoints": 49, "awayId": 2210, "awayTeam": "Elon", "awayPoints": 7, "neutral": false, "awayDivision": "fcs" },
+    { "week": 4, "seasonType": "regular", "date": "2019-09-21", "homeId": 183, "homeTeam": "Syracuse", "homePoints": 52, "awayId": 2711, "awayTeam": "Western Michigan", "awayPoints": 33, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "2019-09-21", "homeId": 194, "homeTeam": "Ohio State", "homePoints": 76, "awayId": 193, "awayTeam": "Miami (OH)", "awayPoints": 5, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "2019-09-21", "homeId": 221, "homeTeam": "Pittsburgh", "homePoints": 35, "awayId": 2116, "awayTeam": "UCF", "awayPoints": 34, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "2019-09-21", "homeId": 228, "homeTeam": "Clemson", "homePoints": 52, "awayId": 2429, "awayTeam": "Charlotte", "awayPoints": 10, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "2019-09-21", "homeId": 238, "homeTeam": "Vanderbilt", "homePoints": 38, "awayId": 99, "awayTeam": "LSU", "awayPoints": 66, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "2019-09-21", "homeId": 242, "homeTeam": "Rice", "homePoints": 13, "awayId": 239, "awayTeam": "Baylor", "awayPoints": 21, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "2019-09-21", "homeId": 245, "homeTeam": "Texas A&M", "homePoints": 20, "awayId": 2, "awayTeam": "Auburn", "awayPoints": 28, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "2019-09-21", "homeId": 251, "homeTeam": "Texas", "homePoints": 36, "awayId": 197, "awayTeam": "Oklahoma State", "awayPoints": 30, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "2019-09-21", "homeId": 252, "homeTeam": "BYU", "homePoints": 19, "awayId": 264, "awayTeam": "Washington", "awayPoints": 45, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "2019-09-21", "homeId": 258, "homeTeam": "Virginia", "homePoints": 28, "awayId": 295, "awayTeam": "Old Dominion", "awayPoints": 17, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "2019-09-21", "homeId": 275, "homeTeam": "Wisconsin", "homePoints": 35, "awayId": 130, "awayTeam": "Michigan", "awayPoints": 14, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "2019-09-21", "homeId": 333, "homeTeam": "Alabama", "homePoints": 49, "awayId": 2572, "awayTeam": "Southern Miss", "awayPoints": 7, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "2019-09-21", "homeId": 344, "homeTeam": "Mississippi State", "homePoints": 28, "awayId": 96, "awayTeam": "Kentucky", "awayPoints": 13, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "2019-09-21", "homeId": 2084, "homeTeam": "Buffalo", "homePoints": 38, "awayId": 218, "awayTeam": "Temple", "awayPoints": 22, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "2019-09-21", "homeId": 2628, "homeTeam": "TCU", "homePoints": 38, "awayId": 2567, "awayTeam": "SMU", "awayPoints": 41, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "2019-09-22", "homeId": 9, "homeTeam": "Arizona State", "homePoints": 31, "awayId": 38, "awayTeam": "Colorado", "awayPoints": 34, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "2019-09-22", "homeId": 21, "homeTeam": "San Diego State", "homePoints": 17, "awayId": 328, "awayTeam": "Utah State", "awayPoints": 23, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "2019-09-22", "homeId": 61, "homeTeam": "Georgia", "homePoints": 23, "awayId": 87, "awayTeam": "Notre Dame", "awayPoints": 17, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "2019-09-22", "homeId": 265, "homeTeam": "Washington State", "homePoints": 63, "awayId": 26, "awayTeam": "UCLA", "awayPoints": 67, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "2019-09-22", "homeId": 356, "homeTeam": "Illinois", "homePoints": 38, "awayId": 158, "awayTeam": "Nebraska", "awayPoints": 42, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "2019-09-27", "homeId": 235, "homeTeam": "Memphis", "homePoints": 35, "awayId": 2426, "awayTeam": "Navy", "awayPoints": 23, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "2019-09-27", "homeId": 259, "homeTeam": "Virginia Tech", "homePoints": 10, "awayId": 150, "awayTeam": "Duke", "awayPoints": 45, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "2019-09-28", "homeId": 2, "homeTeam": "Auburn", "homePoints": 56, "awayId": 344, "awayTeam": "Mississippi State", "awayPoints": 23, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "2019-09-28", "homeId": 8, "homeTeam": "Arkansas", "homePoints": 27, "awayId": 245, "awayTeam": "Texas A&M", "awayPoints": 31, "neutral": true },
+    { "week": 5, "seasonType": "regular", "date": "2019-09-28", "homeId": 25, "homeTeam": "California", "homePoints": 17, "awayId": 9, "awayTeam": "Arizona State", "awayPoints": 24, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "2019-09-28", "homeId": 57, "homeTeam": "Florida", "homePoints": 38, "awayId": 119, "awayTeam": "Towson", "awayPoints": 0, "neutral": false, "awayDivision": "fcs" },
+    { "week": 5, "seasonType": "regular", "date": "2019-09-28", "homeId": 58, "homeTeam": "South Florida", "homePoints": 21, "awayId": 2567, "awayTeam": "SMU", "awayPoints": 48, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "2019-09-28", "homeId": 87, "homeTeam": "Notre Dame", "homePoints": 35, "awayId": 258, "awayTeam": "Virginia", "awayPoints": 20, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "2019-09-28", "homeId": 103, "homeTeam": "Boston College", "homePoints": 24, "awayId": 154, "awayTeam": "Wake Forest", "awayPoints": 27, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "2019-09-28", "homeId": 120, "homeTeam": "Maryland", "homePoints": 0, "awayId": 213, "awayTeam": "Penn State", "awayPoints": 59, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "2019-09-28", "homeId": 127, "homeTeam": "Michigan State", "homePoints": 40, "awayId": 84, "awayTeam": "Indiana", "awayPoints": 31, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "2019-09-28", "homeId": 130, "homeTeam": "Michigan", "homePoints": 52, "awayId": 164, "awayTeam": "Rutgers", "awayPoints": 0, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "2019-09-28", "homeId": 153, "homeTeam": "North Carolina", "homePoints": 20, "awayId": 228, "awayTeam": "Clemson", "awayPoints": 21, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "2019-09-28", "homeId": 158, "homeTeam": "Nebraska", "homePoints": 7, "awayId": 194, "awayTeam": "Ohio State", "awayPoints": 48, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "2019-09-28", "homeId": 183, "homeTeam": "Syracuse", "homePoints": 41, "awayId": 107, "awayTeam": "Holy Cross", "awayPoints": 3, "neutral": false, "awayDivision": "fcs" },
+    { "week": 5, "seasonType": "regular", "date": "2019-09-28", "homeId": 197, "homeTeam": "Oklahoma State", "homePoints": 26, "awayId": 2306, "awayTeam": "Kansas State", "awayPoints": 13, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "2019-09-28", "homeId": 201, "homeTeam": "Oklahoma", "homePoints": 55, "awayId": 2641, "awayTeam": "Texas Tech", "awayPoints": 16, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "2019-09-28", "homeId": 204, "homeTeam": "Oregon State", "homePoints": 28, "awayId": 24, "awayTeam": "Stanford", "awayPoints": 31, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "2019-09-28", "homeId": 218, "homeTeam": "Temple", "homePoints": 24, "awayId": 59, "awayTeam": "Georgia Tech", "awayPoints": 2, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "2019-09-28", "homeId": 239, "homeTeam": "Baylor", "homePoints": 23, "awayId": 66, "awayTeam": "Iowa State", "awayPoints": 21, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "2019-09-28", "homeId": 264, "homeTeam": "Washington", "homePoints": 28, "awayId": 30, "awayTeam": "USC", "awayPoints": 14, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "2019-09-28", "homeId": 275, "homeTeam": "Wisconsin", "homePoints": 24, "awayId": 77, "awayTeam": "Northwestern", "awayPoints": 15, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "2019-09-28", "homeId": 276, "homeTeam": "Marshall", "homePoints": 14, "awayId": 2132, "awayTeam": "Cincinnati", "awayPoints": 52, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "2019-09-28", "homeId": 333, "homeTeam": "Alabama", "homePoints": 59, "awayId": 145, "awayTeam": "Ole Miss", "awayPoints": 31, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "2019-09-28", "homeId": 2005, "homeTeam": "Air Force", "homePoints": 41, "awayId": 23, "awayTeam": "San José State", "awayPoints": 24, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "2019-09-28", "homeId": 2026, "homeTeam": "App State", "homePoints": 56, "awayId": 324, "awayTeam": "Coastal Carolina", "awayPoints": 37, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "2019-09-28", "homeId": 2116, "homeTeam": "UCF", "homePoints": 56, "awayId": 41, "awayTeam": "UConn", "awayPoints": 21, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "2019-09-28", "homeId": 2294, "homeTeam": "Iowa", "homePoints": 48, "awayId": 2393, "awayTeam": "Middle Tennessee", "awayPoints": 3, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "2019-09-28", "homeId": 2509, "homeTeam": "Purdue", "homePoints": 31, "awayId": 135, "awayTeam": "Minnesota", "awayPoints": 38, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "2019-09-28", "homeId": 2628, "homeTeam": "TCU", "homePoints": 51, "awayId": 2305, "awayTeam": "Kansas", "awayPoints": 14, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "2019-09-29", "homeId": 254, "homeTeam": "Utah", "homePoints": 38, "awayId": 265, "awayTeam": "Washington State", "awayPoints": 13, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "2019-10-04", "homeId": 151, "homeTeam": "East Carolina", "homePoints": 17, "awayId": 218, "awayTeam": "Temple", "awayPoints": 27, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "2019-10-05", "homeId": 57, "homeTeam": "Florida", "homePoints": 24, "awayId": 2, "awayTeam": "Auburn", "awayPoints": 13, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "2019-10-05", "homeId": 66, "homeTeam": "Iowa State", "homePoints": 49, "awayId": 2628, "awayTeam": "TCU", "awayPoints": 24, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "2019-10-05", "homeId": 87, "homeTeam": "Notre Dame", "homePoints": 52, "awayId": 189, "awayTeam": "Bowling Green", "awayPoints": 0, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "2019-10-05", "homeId": 99, "homeTeam": "LSU", "homePoints": 42, "awayId": 328, "awayTeam": "Utah State", "awayPoints": 6, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "2019-10-05", "homeId": 130, "homeTeam": "Michigan", "homePoints": 10, "awayId": 2294, "awayTeam": "Iowa", "awayPoints": 3, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "2019-10-05", "homeId": 135, "homeTeam": "Minnesota", "homePoints": 40, "awayId": 356, "awayTeam": "Illinois", "awayPoints": 17, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "2019-10-05", "homeId": 142, "homeTeam": "Missouri", "homePoints": 42, "awayId": 2653, "awayTeam": "Troy", "awayPoints": 10, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "2019-10-05", "homeId": 158, "homeTeam": "Nebraska", "homePoints": 13, "awayId": 77, "awayTeam": "Northwestern", "awayPoints": 10, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "2019-10-05", "homeId": 164, "homeTeam": "Rutgers", "homePoints": 7, "awayId": 120, "awayTeam": "Maryland", "awayPoints": 48, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "2019-10-05", "homeId": 194, "homeTeam": "Ohio State", "homePoints": 34, "awayId": 127, "awayTeam": "Michigan State", "awayPoints": 10, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "2019-10-05", "homeId": 213, "homeTeam": "Penn State", "homePoints": 35, "awayId": 2509, "awayTeam": "Purdue", "awayPoints": 7, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "2019-10-05", "homeId": 275, "homeTeam": "Wisconsin", "homePoints": 48, "awayId": 2309, "awayTeam": "Kent State", "awayPoints": 0, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "2019-10-05", "homeId": 277, "homeTeam": "West Virginia", "homePoints": 31, "awayId": 251, "awayTeam": "Texas", "awayPoints": 42, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "2019-10-05", "homeId": 2132, "homeTeam": "Cincinnati", "homePoints": 27, "awayId": 2116, "awayTeam": "UCF", "awayPoints": 24, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "2019-10-05", "homeId": 2305, "homeTeam": "Kansas", "homePoints": 20, "awayId": 201, "awayTeam": "Oklahoma", "awayPoints": 45, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "2019-10-05", "homeId": 2306, "homeTeam": "Kansas State", "homePoints": 12, "awayId": 239, "awayTeam": "Baylor", "awayPoints": 31, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "2019-10-05", "homeId": 2390, "homeTeam": "Miami", "homePoints": 35, "awayId": 259, "awayTeam": "Virginia Tech", "awayPoints": 42, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "2019-10-05", "homeId": 2426, "homeTeam": "Navy", "homePoints": 34, "awayId": 2005, "awayTeam": "Air Force", "awayPoints": 25, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "2019-10-05", "homeId": 2433, "homeTeam": "UL Monroe", "homePoints": 33, "awayId": 235, "awayTeam": "Memphis", "awayPoints": 52, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "2019-10-05", "homeId": 2567, "homeTeam": "SMU", "homePoints": 43, "awayId": 202, "awayTeam": "Tulsa", "awayPoints": 37, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "2019-10-05", "homeId": 2633, "homeTeam": "Tennessee", "homePoints": 14, "awayId": 61, "awayTeam": "Georgia", "awayPoints": 43, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "2019-10-05", "homeId": 2641, "homeTeam": "Texas Tech", "homePoints": 45, "awayId": 197, "awayTeam": "Oklahoma State", "awayPoints": 35, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "2019-10-06", "homeId": 24, "homeTeam": "Stanford", "homePoints": 23, "awayId": 264, "awayTeam": "Washington", "awayPoints": 13, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "2019-10-06", "homeId": 36, "homeTeam": "Colorado State", "homePoints": 10, "awayId": 21, "awayTeam": "San Diego State", "awayPoints": 24, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "2019-10-06", "homeId": 2439, "homeTeam": "UNLV", "homePoints": 13, "awayId": 68, "awayTeam": "Boise State", "awayPoints": 38, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "2019-10-06", "homeId": 2483, "homeTeam": "Oregon", "homePoints": 17, "awayId": 25, "awayTeam": "California", "awayPoints": 7, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "2019-10-10", "homeId": 309, "homeTeam": "Louisiana", "homePoints": 7, "awayId": 2026, "awayTeam": "App State", "awayPoints": 17, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "2019-10-11", "homeId": 152, "homeTeam": "NC State", "homePoints": 16, "awayId": 183, "awayTeam": "Syracuse", "awayPoints": 10, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "2019-10-12", "homeId": 9, "homeTeam": "Arizona State", "homePoints": 38, "awayId": 265, "awayTeam": "Washington State", "awayPoints": 34, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "2019-10-12", "homeId": 61, "homeTeam": "Georgia", "homePoints": 17, "awayId": 2579, "awayTeam": "South Carolina", "awayPoints": 20, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "2019-10-12", "homeId": 84, "homeTeam": "Indiana", "homePoints": 35, "awayId": 164, "awayTeam": "Rutgers", "awayPoints": 0, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "2019-10-12", "homeId": 87, "homeTeam": "Notre Dame", "homePoints": 30, "awayId": 30, "awayTeam": "USC", "awayPoints": 27, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "2019-10-12", "homeId": 135, "homeTeam": "Minnesota", "homePoints": 34, "awayId": 158, "awayTeam": "Nebraska", "awayPoints": 7, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "2019-10-12", "homeId": 142, "homeTeam": "Missouri", "homePoints": 38, "awayId": 145, "awayTeam": "Ole Miss", "awayPoints": 27, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "2019-10-12", "homeId": 154, "homeTeam": "Wake Forest", "homePoints": 59, "awayId": 97, "awayTeam": "Louisville", "awayPoints": 62, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "2019-10-12", "homeId": 202, "homeTeam": "Tulsa", "homePoints": 17, "awayId": 2426, "awayTeam": "Navy", "awayPoints": 45, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "2019-10-12", "homeId": 218, "homeTeam": "Temple", "homePoints": 30, "awayId": 235, "awayTeam": "Memphis", "awayPoints": 28, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "2019-10-12", "homeId": 228, "homeTeam": "Clemson", "homePoints": 45, "awayId": 52, "awayTeam": "Florida State", "awayPoints": 14, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "2019-10-12", "homeId": 239, "homeTeam": "Baylor", "homePoints": 33, "awayId": 2641, "awayTeam": "Texas Tech", "awayPoints": 30, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "2019-10-12", "homeId": 245, "homeTeam": "Texas A&M", "homePoints": 28, "awayId": 333, "awayTeam": "Alabama", "awayPoints": 47, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "2019-10-12", "homeId": 248, "homeTeam": "Houston", "homePoints": 23, "awayId": 2132, "awayTeam": "Cincinnati", "awayPoints": 38, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "2019-10-12", "homeId": 251, "homeTeam": "Texas", "homePoints": 27, "awayId": 201, "awayTeam": "Oklahoma", "awayPoints": 34, "neutral": true },
+    { "week": 7, "seasonType": "regular", "date": "2019-10-12", "homeId": 259, "homeTeam": "Virginia Tech", "homePoints": 34, "awayId": 227, "awayTeam": "Rhode Island", "awayPoints": 17, "neutral": false, "awayDivision": "fcs" },
+    { "week": 7, "seasonType": "regular", "date": "2019-10-12", "homeId": 275, "homeTeam": "Wisconsin", "homePoints": 38, "awayId": 127, "awayTeam": "Michigan State", "awayPoints": 0, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "2019-10-12", "homeId": 277, "homeTeam": "West Virginia", "homePoints": 14, "awayId": 66, "awayTeam": "Iowa State", "awayPoints": 38, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "2019-10-12", "homeId": 356, "homeTeam": "Illinois", "homePoints": 25, "awayId": 130, "awayTeam": "Michigan", "awayPoints": 42, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "2019-10-12", "homeId": 2005, "homeTeam": "Air Force", "homePoints": 43, "awayId": 278, "awayTeam": "Fresno State", "awayPoints": 24, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "2019-10-12", "homeId": 2294, "homeTeam": "Iowa", "homePoints": 12, "awayId": 213, "awayTeam": "Penn State", "awayPoints": 17, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "2019-10-12", "homeId": 2390, "homeTeam": "Miami", "homePoints": 17, "awayId": 258, "awayTeam": "Virginia", "awayPoints": 9, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "2019-10-12", "homeId": 2483, "homeTeam": "Oregon", "homePoints": 45, "awayId": 38, "awayTeam": "Colorado", "awayPoints": 3, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "2019-10-12", "homeId": 2509, "homeTeam": "Purdue", "homePoints": 40, "awayId": 120, "awayTeam": "Maryland", "awayPoints": 14, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "2019-10-12", "homeId": 2633, "homeTeam": "Tennessee", "homePoints": 20, "awayId": 344, "awayTeam": "Mississippi State", "awayPoints": 10, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "2019-10-13", "homeId": 12, "homeTeam": "Arizona", "homePoints": 27, "awayId": 264, "awayTeam": "Washington", "awayPoints": 51, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "2019-10-13", "homeId": 21, "homeTeam": "San Diego State", "homePoints": 26, "awayId": 2751, "awayTeam": "Wyoming", "awayPoints": 22, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "2019-10-13", "homeId": 68, "homeTeam": "Boise State", "homePoints": 59, "awayId": 62, "awayTeam": "Hawai'i", "awayPoints": 37, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "2019-10-13", "homeId": 99, "homeTeam": "LSU", "homePoints": 42, "awayId": 57, "awayTeam": "Florida", "awayPoints": 28, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "2019-10-13", "homeId": 204, "homeTeam": "Oregon State", "homePoints": 7, "awayId": 254, "awayTeam": "Utah", "awayPoints": 52, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "2019-10-18", "homeId": 24, "homeTeam": "Stanford", "homePoints": 16, "awayId": 26, "awayTeam": "UCLA", "awayPoints": 34, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "2019-10-18", "homeId": 183, "homeTeam": "Syracuse", "homePoints": 20, "awayId": 221, "awayTeam": "Pittsburgh", "awayPoints": 27, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "2019-10-19", "homeId": 8, "homeTeam": "Arkansas", "homePoints": 10, "awayId": 2, "awayTeam": "Auburn", "awayPoints": 51, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "2019-10-19", "homeId": 23, "homeTeam": "San José State", "homePoints": 17, "awayId": 21, "awayTeam": "San Diego State", "awayPoints": 27, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "2019-10-19", "homeId": 25, "homeTeam": "California", "homePoints": 17, "awayId": 204, "awayTeam": "Oregon State", "awayPoints": 21, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "2019-10-19", "homeId": 61, "homeTeam": "Georgia", "homePoints": 21, "awayId": 96, "awayTeam": "Kentucky", "awayPoints": 0, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "2019-10-19", "homeId": 77, "homeTeam": "Northwestern", "homePoints": 3, "awayId": 194, "awayTeam": "Ohio State", "awayPoints": 52, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "2019-10-19", "homeId": 97, "homeTeam": "Louisville", "homePoints": 10, "awayId": 228, "awayTeam": "Clemson", "awayPoints": 45, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "2019-10-19", "homeId": 120, "homeTeam": "Maryland", "homePoints": 28, "awayId": 84, "awayTeam": "Indiana", "awayPoints": 34, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "2019-10-19", "homeId": 145, "homeTeam": "Ole Miss", "homePoints": 17, "awayId": 245, "awayTeam": "Texas A&M", "awayPoints": 24, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "2019-10-19", "homeId": 154, "homeTeam": "Wake Forest", "homePoints": 22, "awayId": 52, "awayTeam": "Florida State", "awayPoints": 20, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "2019-10-19", "homeId": 164, "homeTeam": "Rutgers", "homePoints": 7, "awayId": 135, "awayTeam": "Minnesota", "awayPoints": 42, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "2019-10-19", "homeId": 197, "homeTeam": "Oklahoma State", "homePoints": 27, "awayId": 239, "awayTeam": "Baylor", "awayPoints": 45, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "2019-10-19", "homeId": 201, "homeTeam": "Oklahoma", "homePoints": 52, "awayId": 277, "awayTeam": "West Virginia", "awayPoints": 14, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "2019-10-19", "homeId": 213, "homeTeam": "Penn State", "homePoints": 28, "awayId": 130, "awayTeam": "Michigan", "awayPoints": 21, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "2019-10-19", "homeId": 235, "homeTeam": "Memphis", "homePoints": 47, "awayId": 2655, "awayTeam": "Tulane", "awayPoints": 17, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "2019-10-19", "homeId": 238, "homeTeam": "Vanderbilt", "homePoints": 21, "awayId": 142, "awayTeam": "Missouri", "awayPoints": 14, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "2019-10-19", "homeId": 251, "homeTeam": "Texas", "homePoints": 50, "awayId": 2305, "awayTeam": "Kansas", "awayPoints": 48, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "2019-10-19", "homeId": 254, "homeTeam": "Utah", "homePoints": 21, "awayId": 9, "awayTeam": "Arizona State", "awayPoints": 3, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "2019-10-19", "homeId": 258, "homeTeam": "Virginia", "homePoints": 48, "awayId": 150, "awayTeam": "Duke", "awayPoints": 14, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "2019-10-19", "homeId": 259, "homeTeam": "Virginia Tech", "homePoints": 43, "awayId": 153, "awayTeam": "North Carolina", "awayPoints": 41, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "2019-10-19", "homeId": 264, "homeTeam": "Washington", "homePoints": 31, "awayId": 2483, "awayTeam": "Oregon", "awayPoints": 35, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "2019-10-19", "homeId": 265, "homeTeam": "Washington State", "homePoints": 41, "awayId": 38, "awayTeam": "Colorado", "awayPoints": 10, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "2019-10-19", "homeId": 344, "homeTeam": "Mississippi State", "homePoints": 13, "awayId": 99, "awayTeam": "LSU", "awayPoints": 36, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "2019-10-19", "homeId": 356, "homeTeam": "Illinois", "homePoints": 24, "awayId": 275, "awayTeam": "Wisconsin", "awayPoints": 23, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "2019-10-19", "homeId": 2026, "homeTeam": "App State", "homePoints": 52, "awayId": 2433, "awayTeam": "UL Monroe", "awayPoints": 7, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "2019-10-19", "homeId": 2116, "homeTeam": "UCF", "homePoints": 41, "awayId": 151, "awayTeam": "East Carolina", "awayPoints": 28, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "2019-10-19", "homeId": 2132, "homeTeam": "Cincinnati", "homePoints": 24, "awayId": 202, "awayTeam": "Tulsa", "awayPoints": 13, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "2019-10-19", "homeId": 2294, "homeTeam": "Iowa", "homePoints": 26, "awayId": 2509, "awayTeam": "Purdue", "awayPoints": 20, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "2019-10-19", "homeId": 2306, "homeTeam": "Kansas State", "homePoints": 24, "awayId": 2628, "awayTeam": "TCU", "awayPoints": 17, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "2019-10-19", "homeId": 2426, "homeTeam": "Navy", "homePoints": 35, "awayId": 58, "awayTeam": "South Florida", "awayPoints": 3, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "2019-10-19", "homeId": 2567, "homeTeam": "SMU", "homePoints": 45, "awayId": 218, "awayTeam": "Temple", "awayPoints": 21, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "2019-10-19", "homeId": 2579, "homeTeam": "South Carolina", "homePoints": 27, "awayId": 57, "awayTeam": "Florida", "awayPoints": 38, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "2019-10-19", "homeId": 2641, "homeTeam": "Texas Tech", "homePoints": 24, "awayId": 66, "awayTeam": "Iowa State", "awayPoints": 34, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "2019-10-20", "homeId": 30, "homeTeam": "USC", "homePoints": 41, "awayId": 12, "awayTeam": "Arizona", "awayPoints": 14, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "2019-10-20", "homeId": 62, "homeTeam": "Hawai'i", "homePoints": 26, "awayId": 2005, "awayTeam": "Air Force", "awayPoints": 56, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "2019-10-20", "homeId": 252, "homeTeam": "BYU", "homePoints": 28, "awayId": 68, "awayTeam": "Boise State", "awayPoints": 25, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "2019-10-20", "homeId": 333, "homeTeam": "Alabama", "homePoints": 35, "awayId": 2633, "awayTeam": "Tennessee", "awayPoints": 13, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "2019-10-24", "homeId": 248, "homeTeam": "Houston", "homePoints": 31, "awayId": 2567, "awayTeam": "SMU", "awayPoints": 34, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "2019-10-26", "homeId": 6, "homeTeam": "South Alabama", "homePoints": 3, "awayId": 2026, "awayTeam": "App State", "awayPoints": 30, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "2019-10-26", "homeId": 24, "homeTeam": "Stanford", "homePoints": 41, "awayId": 12, "awayTeam": "Arizona", "awayPoints": 31, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "2019-10-26", "homeId": 26, "homeTeam": "UCLA", "homePoints": 42, "awayId": 9, "awayTeam": "Arizona State", "awayPoints": 32, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "2019-10-26", "homeId": 38, "homeTeam": "Colorado", "homePoints": 31, "awayId": 30, "awayTeam": "USC", "awayPoints": 35, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "2019-10-26", "homeId": 52, "homeTeam": "Florida State", "homePoints": 35, "awayId": 183, "awayTeam": "Syracuse", "awayPoints": 17, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "2019-10-26", "homeId": 66, "homeTeam": "Iowa State", "homePoints": 27, "awayId": 197, "awayTeam": "Oklahoma State", "awayPoints": 34, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "2019-10-26", "homeId": 77, "homeTeam": "Northwestern", "homePoints": 0, "awayId": 2294, "awayTeam": "Iowa", "awayPoints": 20, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "2019-10-26", "homeId": 96, "homeTeam": "Kentucky", "homePoints": 29, "awayId": 142, "awayTeam": "Missouri", "awayPoints": 7, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "2019-10-26", "homeId": 97, "homeTeam": "Louisville", "homePoints": 28, "awayId": 258, "awayTeam": "Virginia", "awayPoints": 21, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "2019-10-26", "homeId": 99, "homeTeam": "LSU", "homePoints": 23, "awayId": 2, "awayTeam": "Auburn", "awayPoints": 20, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "2019-10-26", "homeId": 127, "homeTeam": "Michigan State", "homePoints": 7, "awayId": 213, "awayTeam": "Penn State", "awayPoints": 28, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "2019-10-26", "homeId": 130, "homeTeam": "Michigan", "homePoints": 45, "awayId": 87, "awayTeam": "Notre Dame", "awayPoints": 14, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "2019-10-26", "homeId": 135, "homeTeam": "Minnesota", "homePoints": 52, "awayId": 120, "awayTeam": "Maryland", "awayPoints": 10, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "2019-10-26", "homeId": 158, "homeTeam": "Nebraska", "homePoints": 31, "awayId": 84, "awayTeam": "Indiana", "awayPoints": 38, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "2019-10-26", "homeId": 194, "homeTeam": "Ohio State", "homePoints": 38, "awayId": 275, "awayTeam": "Wisconsin", "awayPoints": 7, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "2019-10-26", "homeId": 202, "homeTeam": "Tulsa", "homePoints": 41, "awayId": 235, "awayTeam": "Memphis", "awayPoints": 42, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "2019-10-26", "homeId": 218, "homeTeam": "Temple", "homePoints": 21, "awayId": 2116, "awayTeam": "UCF", "awayPoints": 63, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "2019-10-26", "homeId": 228, "homeTeam": "Clemson", "homePoints": 59, "awayId": 103, "awayTeam": "Boston College", "awayPoints": 7, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "2019-10-26", "homeId": 245, "homeTeam": "Texas A&M", "homePoints": 49, "awayId": 344, "awayTeam": "Mississippi State", "awayPoints": 30, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "2019-10-26", "homeId": 333, "homeTeam": "Alabama", "homePoints": 48, "awayId": 8, "awayTeam": "Arkansas", "awayPoints": 7, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "2019-10-26", "homeId": 2306, "homeTeam": "Kansas State", "homePoints": 48, "awayId": 201, "awayTeam": "Oklahoma", "awayPoints": 41, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "2019-10-26", "homeId": 2426, "homeTeam": "Navy", "homePoints": 41, "awayId": 2655, "awayTeam": "Tulane", "awayPoints": 38, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "2019-10-26", "homeId": 2628, "homeTeam": "TCU", "homePoints": 37, "awayId": 251, "awayTeam": "Texas", "awayPoints": 27, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "2019-10-27", "homeId": 254, "homeTeam": "Utah", "homePoints": 35, "awayId": 25, "awayTeam": "California", "awayPoints": 0, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "2019-10-27", "homeId": 2005, "homeTeam": "Air Force", "homePoints": 31, "awayId": 328, "awayTeam": "Utah State", "awayPoints": 7, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "2019-10-27", "homeId": 2439, "homeTeam": "UNLV", "homePoints": 17, "awayId": 21, "awayTeam": "San Diego State", "awayPoints": 20, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "2019-10-27", "homeId": 2483, "homeTeam": "Oregon", "homePoints": 37, "awayId": 265, "awayTeam": "Washington State", "awayPoints": 35, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "2019-11-01", "homeId": 239, "homeTeam": "Baylor", "homePoints": 17, "awayId": 277, "awayTeam": "West Virginia", "awayPoints": 14, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "2019-11-01", "homeId": 2026, "homeTeam": "App State", "homePoints": 21, "awayId": 290, "awayTeam": "Georgia Southern", "awayPoints": 24, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "2019-11-02", "homeId": 2, "homeTeam": "Auburn", "homePoints": 20, "awayId": 145, "awayTeam": "Ole Miss", "awayPoints": 14, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "2019-11-02", "homeId": 8, "homeTeam": "Arkansas", "homePoints": 24, "awayId": 344, "awayTeam": "Mississippi State", "awayPoints": 54, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "2019-11-02", "homeId": 41, "homeTeam": "UConn", "homePoints": 10, "awayId": 2426, "awayTeam": "Navy", "awayPoints": 56, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "2019-11-02", "homeId": 57, "homeTeam": "Florida", "homePoints": 17, "awayId": 61, "awayTeam": "Georgia", "awayPoints": 24, "neutral": true },
+    { "week": 10, "seasonType": "regular", "date": "2019-11-02", "homeId": 84, "homeTeam": "Indiana", "homePoints": 34, "awayId": 77, "awayTeam": "Northwestern", "awayPoints": 3, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "2019-11-02", "homeId": 87, "homeTeam": "Notre Dame", "homePoints": 21, "awayId": 259, "awayTeam": "Virginia Tech", "awayPoints": 20, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "2019-11-02", "homeId": 120, "homeTeam": "Maryland", "homePoints": 7, "awayId": 130, "awayTeam": "Michigan", "awayPoints": 38, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "2019-11-02", "homeId": 151, "homeTeam": "East Carolina", "homePoints": 43, "awayId": 2132, "awayTeam": "Cincinnati", "awayPoints": 46, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "2019-11-02", "homeId": 153, "homeTeam": "North Carolina", "homePoints": 31, "awayId": 258, "awayTeam": "Virginia", "awayPoints": 38, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "2019-11-02", "homeId": 154, "homeTeam": "Wake Forest", "homePoints": 44, "awayId": 152, "awayTeam": "NC State", "awayPoints": 10, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "2019-11-02", "homeId": 183, "homeTeam": "Syracuse", "homePoints": 27, "awayId": 103, "awayTeam": "Boston College", "awayPoints": 58, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "2019-11-02", "homeId": 197, "homeTeam": "Oklahoma State", "homePoints": 34, "awayId": 2628, "awayTeam": "TCU", "awayPoints": 27, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "2019-11-02", "homeId": 228, "homeTeam": "Clemson", "homePoints": 59, "awayId": 2747, "awayTeam": "Wofford", "awayPoints": 14, "neutral": false, "awayDivision": "fcs" },
+    { "week": 10, "seasonType": "regular", "date": "2019-11-02", "homeId": 235, "homeTeam": "Memphis", "homePoints": 54, "awayId": 2567, "awayTeam": "SMU", "awayPoints": 48, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "2019-11-02", "homeId": 245, "homeTeam": "Texas A&M", "homePoints": 45, "awayId": 2636, "awayTeam": "UTSA", "awayPoints": 14, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "2019-11-02", "homeId": 264, "homeTeam": "Washington", "homePoints": 28, "awayId": 254, "awayTeam": "Utah", "awayPoints": 33, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "2019-11-02", "homeId": 2005, "homeTeam": "Air Force", "homePoints": 17, "awayId": 349, "awayTeam": "Army", "awayPoints": 13, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "2019-11-02", "homeId": 2116, "homeTeam": "UCF", "homePoints": 44, "awayId": 248, "awayTeam": "Houston", "awayPoints": 29, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "2019-11-02", "homeId": 2305, "homeTeam": "Kansas", "homePoints": 10, "awayId": 2306, "awayTeam": "Kansas State", "awayPoints": 38, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "2019-11-02", "homeId": 2509, "homeTeam": "Purdue", "homePoints": 31, "awayId": 158, "awayTeam": "Nebraska", "awayPoints": 27, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "2019-11-03", "homeId": 23, "homeTeam": "San José State", "homePoints": 42, "awayId": 68, "awayTeam": "Boise State", "awayPoints": 52, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "2019-11-03", "homeId": 30, "homeTeam": "USC", "homePoints": 24, "awayId": 2483, "awayTeam": "Oregon", "awayPoints": 56, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "2019-11-08", "homeId": 58, "homeTeam": "South Florida", "homePoints": 7, "awayId": 218, "awayTeam": "Temple", "awayPoints": 17, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "2019-11-09", "homeId": 9, "homeTeam": "Arizona State", "homePoints": 26, "awayId": 30, "awayTeam": "USC", "awayPoints": 31, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "2019-11-09", "homeId": 38, "homeTeam": "Colorado", "homePoints": 16, "awayId": 24, "awayTeam": "Stanford", "awayPoints": 13, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "2019-11-09", "homeId": 57, "homeTeam": "Florida", "homePoints": 56, "awayId": 238, "awayTeam": "Vanderbilt", "awayPoints": 0, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "2019-11-09", "homeId": 77, "homeTeam": "Northwestern", "homePoints": 22, "awayId": 2509, "awayTeam": "Purdue", "awayPoints": 24, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "2019-11-09", "homeId": 127, "homeTeam": "Michigan State", "homePoints": 34, "awayId": 356, "awayTeam": "Illinois", "awayPoints": 37, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "2019-11-09", "homeId": 135, "homeTeam": "Minnesota", "homePoints": 31, "awayId": 213, "awayTeam": "Penn State", "awayPoints": 26, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "2019-11-09", "homeId": 194, "homeTeam": "Ohio State", "homePoints": 73, "awayId": 120, "awayTeam": "Maryland", "awayPoints": 14, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "2019-11-09", "homeId": 202, "homeTeam": "Tulsa", "homePoints": 34, "awayId": 2116, "awayTeam": "UCF", "awayPoints": 31, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "2019-11-09", "homeId": 204, "homeTeam": "Oregon State", "homePoints": 7, "awayId": 264, "awayTeam": "Washington", "awayPoints": 19, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "2019-11-09", "homeId": 251, "homeTeam": "Texas", "homePoints": 27, "awayId": 2306, "awayTeam": "Kansas State", "awayPoints": 24, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "2019-11-09", "homeId": 258, "homeTeam": "Virginia", "homePoints": 33, "awayId": 59, "awayTeam": "Georgia Tech", "awayPoints": 28, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "2019-11-09", "homeId": 259, "homeTeam": "Virginia Tech", "homePoints": 36, "awayId": 154, "awayTeam": "Wake Forest", "awayPoints": 17, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "2019-11-09", "homeId": 275, "homeTeam": "Wisconsin", "homePoints": 24, "awayId": 2294, "awayTeam": "Iowa", "awayPoints": 22, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "2019-11-09", "homeId": 333, "homeTeam": "Alabama", "homePoints": 41, "awayId": 99, "awayTeam": "LSU", "awayPoints": 46, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "2019-11-09", "homeId": 2132, "homeTeam": "Cincinnati", "homePoints": 48, "awayId": 41, "awayTeam": "UConn", "awayPoints": 3, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "2019-11-09", "homeId": 2567, "homeTeam": "SMU", "homePoints": 59, "awayId": 151, "awayTeam": "East Carolina", "awayPoints": 51, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "2019-11-09", "homeId": 2628, "homeTeam": "TCU", "homePoints": 23, "awayId": 239, "awayTeam": "Baylor", "awayPoints": 29, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "2019-11-10", "homeId": 21, "homeTeam": "San Diego State", "homePoints": 13, "awayId": 2440, "awayTeam": "Nevada", "awayPoints": 17, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "2019-11-10", "homeId": 25, "homeTeam": "California", "homePoints": 33, "awayId": 265, "awayTeam": "Washington State", "awayPoints": 20, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "2019-11-10", "homeId": 61, "homeTeam": "Georgia", "homePoints": 27, "awayId": 142, "awayTeam": "Missouri", "awayPoints": 0, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "2019-11-10", "homeId": 68, "homeTeam": "Boise State", "homePoints": 20, "awayId": 2751, "awayTeam": "Wyoming", "awayPoints": 17, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "2019-11-10", "homeId": 150, "homeTeam": "Duke", "homePoints": 7, "awayId": 87, "awayTeam": "Notre Dame", "awayPoints": 38, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "2019-11-10", "homeId": 152, "homeTeam": "NC State", "homePoints": 10, "awayId": 228, "awayTeam": "Clemson", "awayPoints": 55, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "2019-11-10", "homeId": 201, "homeTeam": "Oklahoma", "homePoints": 42, "awayId": 66, "awayTeam": "Iowa State", "awayPoints": 41, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "2019-11-10", "homeId": 2579, "homeTeam": "South Carolina", "homePoints": 15, "awayId": 2026, "awayTeam": "App State", "awayPoints": 20, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "2019-11-16", "homeId": 2, "homeTeam": "Auburn", "homePoints": 14, "awayId": 61, "awayTeam": "Georgia", "awayPoints": 21, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "2019-11-16", "homeId": 21, "homeTeam": "San Diego State", "homePoints": 17, "awayId": 278, "awayTeam": "Fresno State", "awayPoints": 7, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "2019-11-16", "homeId": 59, "homeTeam": "Georgia Tech", "homePoints": 0, "awayId": 259, "awayTeam": "Virginia Tech", "awayPoints": 45, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "2019-11-16", "homeId": 66, "homeTeam": "Iowa State", "homePoints": 23, "awayId": 251, "awayTeam": "Texas", "awayPoints": 21, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "2019-11-16", "homeId": 77, "homeTeam": "Northwestern", "homePoints": 45, "awayId": 113, "awayTeam": "Massachusetts", "awayPoints": 6, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "2019-11-16", "homeId": 87, "homeTeam": "Notre Dame", "homePoints": 52, "awayId": 2426, "awayTeam": "Navy", "awayPoints": 20, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "2019-11-16", "homeId": 130, "homeTeam": "Michigan", "homePoints": 44, "awayId": 127, "awayTeam": "Michigan State", "awayPoints": 10, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "2019-11-16", "homeId": 142, "homeTeam": "Missouri", "homePoints": 6, "awayId": 57, "awayTeam": "Florida", "awayPoints": 23, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "2019-11-16", "homeId": 150, "homeTeam": "Duke", "homePoints": 6, "awayId": 183, "awayTeam": "Syracuse", "awayPoints": 49, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "2019-11-16", "homeId": 158, "homeTeam": "Nebraska", "homePoints": 21, "awayId": 275, "awayTeam": "Wisconsin", "awayPoints": 37, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "2019-11-16", "homeId": 164, "homeTeam": "Rutgers", "homePoints": 21, "awayId": 194, "awayTeam": "Ohio State", "awayPoints": 56, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "2019-11-16", "homeId": 197, "homeTeam": "Oklahoma State", "homePoints": 31, "awayId": 2305, "awayTeam": "Kansas", "awayPoints": 13, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "2019-11-16", "homeId": 213, "homeTeam": "Penn State", "homePoints": 34, "awayId": 84, "awayTeam": "Indiana", "awayPoints": 27, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "2019-11-16", "homeId": 218, "homeTeam": "Temple", "homePoints": 29, "awayId": 2655, "awayTeam": "Tulane", "awayPoints": 21, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "2019-11-16", "homeId": 228, "homeTeam": "Clemson", "homePoints": 52, "awayId": 154, "awayTeam": "Wake Forest", "awayPoints": 3, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "2019-11-16", "homeId": 248, "homeTeam": "Houston", "homePoints": 27, "awayId": 235, "awayTeam": "Memphis", "awayPoints": 45, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "2019-11-16", "homeId": 265, "homeTeam": "Washington State", "homePoints": 49, "awayId": 24, "awayTeam": "Stanford", "awayPoints": 22, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "2019-11-16", "homeId": 344, "homeTeam": "Mississippi State", "homePoints": 7, "awayId": 333, "awayTeam": "Alabama", "awayPoints": 38, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "2019-11-16", "homeId": 2294, "homeTeam": "Iowa", "homePoints": 23, "awayId": 135, "awayTeam": "Minnesota", "awayPoints": 19, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "2019-11-16", "homeId": 2306, "homeTeam": "Kansas State", "homePoints": 20, "awayId": 277, "awayTeam": "West Virginia", "awayPoints": 24, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "2019-11-16", "homeId": 2641, "homeTeam": "Texas Tech", "homePoints": 31, "awayId": 2628, "awayTeam": "TCU", "awayPoints": 33, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "2019-11-17", "homeId": 25, "homeTeam": "California", "homePoints": 17, "awayId": 30, "awayTeam": "USC", "awayPoints": 41, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "2019-11-17", "homeId": 36, "homeTeam": "Colorado State", "homePoints": 21, "awayId": 2005, "awayTeam": "Air Force", "awayPoints": 38, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "2019-11-17", "homeId": 58, "homeTeam": "South Florida", "homePoints": 17, "awayId": 2132, "awayTeam": "Cincinnati", "awayPoints": 20, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "2019-11-17", "homeId": 68, "homeTeam": "Boise State", "homePoints": 42, "awayId": 167, "awayTeam": "New Mexico", "awayPoints": 9, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "2019-11-17", "homeId": 145, "homeTeam": "Ole Miss", "homePoints": 37, "awayId": 99, "awayTeam": "LSU", "awayPoints": 58, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "2019-11-17", "homeId": 204, "homeTeam": "Oregon State", "homePoints": 35, "awayId": 9, "awayTeam": "Arizona State", "awayPoints": 34, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "2019-11-17", "homeId": 239, "homeTeam": "Baylor", "homePoints": 31, "awayId": 201, "awayTeam": "Oklahoma", "awayPoints": 34, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "2019-11-17", "homeId": 245, "homeTeam": "Texas A&M", "homePoints": 30, "awayId": 2579, "awayTeam": "South Carolina", "awayPoints": 6, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "2019-11-17", "homeId": 254, "homeTeam": "Utah", "homePoints": 49, "awayId": 26, "awayTeam": "UCLA", "awayPoints": 3, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "2019-11-17", "homeId": 2247, "homeTeam": "Georgia State", "homePoints": 27, "awayId": 2026, "awayTeam": "App State", "awayPoints": 56, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "2019-11-17", "homeId": 2483, "homeTeam": "Oregon", "homePoints": 34, "awayId": 12, "awayTeam": "Arizona", "awayPoints": 6, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "2019-11-23", "homeId": 2, "homeTeam": "Auburn", "homePoints": 52, "awayId": 2535, "awayTeam": "Samford", "awayPoints": 0, "neutral": false, "awayDivision": "fcs" },
+    { "week": 13, "seasonType": "regular", "date": "2019-11-23", "homeId": 24, "homeTeam": "Stanford", "homePoints": 20, "awayId": 25, "awayTeam": "California", "awayPoints": 24, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "2019-11-23", "homeId": 30, "homeTeam": "USC", "homePoints": 52, "awayId": 26, "awayTeam": "UCLA", "awayPoints": 35, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "2019-11-23", "homeId": 58, "homeTeam": "South Florida", "homePoints": 10, "awayId": 235, "awayTeam": "Memphis", "awayPoints": 49, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "2019-11-23", "homeId": 61, "homeTeam": "Georgia", "homePoints": 19, "awayId": 245, "awayTeam": "Texas A&M", "awayPoints": 13, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "2019-11-23", "homeId": 66, "homeTeam": "Iowa State", "homePoints": 41, "awayId": 2305, "awayTeam": "Kansas", "awayPoints": 31, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "2019-11-23", "homeId": 77, "homeTeam": "Northwestern", "homePoints": 22, "awayId": 135, "awayTeam": "Minnesota", "awayPoints": 38, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "2019-11-23", "homeId": 84, "homeTeam": "Indiana", "homePoints": 14, "awayId": 130, "awayTeam": "Michigan", "awayPoints": 39, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "2019-11-23", "homeId": 87, "homeTeam": "Notre Dame", "homePoints": 40, "awayId": 103, "awayTeam": "Boston College", "awayPoints": 7, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "2019-11-23", "homeId": 97, "homeTeam": "Louisville", "homePoints": 56, "awayId": 183, "awayTeam": "Syracuse", "awayPoints": 34, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "2019-11-23", "homeId": 120, "homeTeam": "Maryland", "homePoints": 7, "awayId": 158, "awayTeam": "Nebraska", "awayPoints": 54, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "2019-11-23", "homeId": 164, "homeTeam": "Rutgers", "homePoints": 0, "awayId": 127, "awayTeam": "Michigan State", "awayPoints": 27, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "2019-11-23", "homeId": 167, "homeTeam": "New Mexico", "homePoints": 22, "awayId": 2005, "awayTeam": "Air Force", "awayPoints": 44, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "2019-11-23", "homeId": 194, "homeTeam": "Ohio State", "homePoints": 28, "awayId": 213, "awayTeam": "Penn State", "awayPoints": 17, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "2019-11-23", "homeId": 239, "homeTeam": "Baylor", "homePoints": 24, "awayId": 251, "awayTeam": "Texas", "awayPoints": 10, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "2019-11-23", "homeId": 258, "homeTeam": "Virginia", "homePoints": 55, "awayId": 2335, "awayTeam": "Liberty", "awayPoints": 27, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "2019-11-23", "homeId": 259, "homeTeam": "Virginia Tech", "homePoints": 28, "awayId": 221, "awayTeam": "Pittsburgh", "awayPoints": 0, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "2019-11-23", "homeId": 275, "homeTeam": "Wisconsin", "homePoints": 45, "awayId": 2509, "awayTeam": "Purdue", "awayPoints": 24, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "2019-11-23", "homeId": 277, "homeTeam": "West Virginia", "homePoints": 13, "awayId": 197, "awayTeam": "Oklahoma State", "awayPoints": 20, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "2019-11-23", "homeId": 333, "homeTeam": "Alabama", "homePoints": 66, "awayId": 2717, "awayTeam": "Western Carolina", "awayPoints": 3, "neutral": false, "awayDivision": "fcs" },
+    { "week": 13, "seasonType": "regular", "date": "2019-11-23", "homeId": 2026, "homeTeam": "App State", "homePoints": 35, "awayId": 326, "awayTeam": "Texas State", "awayPoints": 13, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "2019-11-23", "homeId": 2294, "homeTeam": "Iowa", "homePoints": 19, "awayId": 356, "awayTeam": "Illinois", "awayPoints": 10, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "2019-11-23", "homeId": 2426, "homeTeam": "Navy", "homePoints": 35, "awayId": 2567, "awayTeam": "SMU", "awayPoints": 28, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "2019-11-23", "homeId": 2655, "homeTeam": "Tulane", "homePoints": 31, "awayId": 2116, "awayTeam": "UCF", "awayPoints": 34, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "2019-11-24", "homeId": 9, "homeTeam": "Arizona State", "homePoints": 31, "awayId": 2483, "awayTeam": "Oregon", "awayPoints": 28, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "2019-11-24", "homeId": 12, "homeTeam": "Arizona", "homePoints": 7, "awayId": 254, "awayTeam": "Utah", "awayPoints": 35, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "2019-11-24", "homeId": 38, "homeTeam": "Colorado", "homePoints": 20, "awayId": 264, "awayTeam": "Washington", "awayPoints": 14, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "2019-11-24", "homeId": 62, "homeTeam": "Hawai'i", "homePoints": 14, "awayId": 21, "awayTeam": "San Diego State", "awayPoints": 11, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "2019-11-24", "homeId": 99, "homeTeam": "LSU", "homePoints": 56, "awayId": 8, "awayTeam": "Arkansas", "awayPoints": 20, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "2019-11-24", "homeId": 142, "homeTeam": "Missouri", "homePoints": 20, "awayId": 2633, "awayTeam": "Tennessee", "awayPoints": 24, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "2019-11-24", "homeId": 154, "homeTeam": "Wake Forest", "homePoints": 39, "awayId": 150, "awayTeam": "Duke", "awayPoints": 27, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "2019-11-24", "homeId": 201, "homeTeam": "Oklahoma", "homePoints": 28, "awayId": 2628, "awayTeam": "TCU", "awayPoints": 24, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "2019-11-24", "homeId": 265, "homeTeam": "Washington State", "homePoints": 54, "awayId": 204, "awayTeam": "Oregon State", "awayPoints": 53, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "2019-11-24", "homeId": 328, "homeTeam": "Utah State", "homePoints": 21, "awayId": 68, "awayTeam": "Boise State", "awayPoints": 56, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "2019-11-24", "homeId": 344, "homeTeam": "Mississippi State", "homePoints": 45, "awayId": 2000, "awayTeam": "Abilene Christian", "awayPoints": 7, "neutral": false, "awayDivision": "fcs" },
+    { "week": 13, "seasonType": "regular", "date": "2019-11-24", "homeId": 2132, "homeTeam": "Cincinnati", "homePoints": 15, "awayId": 218, "awayTeam": "Temple", "awayPoints": 13, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "2019-11-24", "homeId": 2641, "homeTeam": "Texas Tech", "homePoints": 27, "awayId": 2306, "awayTeam": "Kansas State", "awayPoints": 30, "neutral": false },
+    { "week": 14, "seasonType": "regular", "date": "2019-11-29", "homeId": 8, "homeTeam": "Arkansas", "homePoints": 14, "awayId": 142, "awayTeam": "Missouri", "awayPoints": 24, "neutral": false },
+    { "week": 14, "seasonType": "regular", "date": "2019-11-29", "homeId": 36, "homeTeam": "Colorado State", "homePoints": 24, "awayId": 68, "awayTeam": "Boise State", "awayPoints": 31, "neutral": false },
+    { "week": 14, "seasonType": "regular", "date": "2019-11-29", "homeId": 158, "homeTeam": "Nebraska", "homePoints": 24, "awayId": 2294, "awayTeam": "Iowa", "awayPoints": 27, "neutral": false },
+    { "week": 14, "seasonType": "regular", "date": "2019-11-29", "homeId": 235, "homeTeam": "Memphis", "homePoints": 34, "awayId": 2132, "awayTeam": "Cincinnati", "awayPoints": 24, "neutral": false },
+    { "week": 14, "seasonType": "regular", "date": "2019-11-29", "homeId": 251, "homeTeam": "Texas", "homePoints": 49, "awayId": 2641, "awayTeam": "Texas Tech", "awayPoints": 24, "neutral": false },
+    { "week": 14, "seasonType": "regular", "date": "2019-11-29", "homeId": 258, "homeTeam": "Virginia", "homePoints": 39, "awayId": 259, "awayTeam": "Virginia Tech", "awayPoints": 30, "neutral": false },
+    { "week": 14, "seasonType": "regular", "date": "2019-11-29", "homeId": 264, "homeTeam": "Washington", "homePoints": 31, "awayId": 265, "awayTeam": "Washington State", "awayPoints": 13, "neutral": false },
+    { "week": 14, "seasonType": "regular", "date": "2019-11-29", "homeId": 344, "homeTeam": "Mississippi State", "homePoints": 21, "awayId": 145, "awayTeam": "Ole Miss", "awayPoints": 20, "neutral": false },
+    { "week": 14, "seasonType": "regular", "date": "2019-11-29", "homeId": 2628, "homeTeam": "TCU", "homePoints": 17, "awayId": 277, "awayTeam": "West Virginia", "awayPoints": 20, "neutral": false },
+    { "week": 14, "seasonType": "regular", "date": "2019-11-29", "homeId": 2653, "homeTeam": "Troy", "homePoints": 13, "awayId": 2026, "awayTeam": "App State", "awayPoints": 48, "neutral": false },
+    { "week": 14, "seasonType": "regular", "date": "2019-11-30", "homeId": 2, "homeTeam": "Auburn", "homePoints": 48, "awayId": 333, "awayTeam": "Alabama", "awayPoints": 45, "neutral": false },
+    { "week": 14, "seasonType": "regular", "date": "2019-11-30", "homeId": 24, "homeTeam": "Stanford", "homePoints": 24, "awayId": 87, "awayTeam": "Notre Dame", "awayPoints": 45, "neutral": false },
+    { "week": 14, "seasonType": "regular", "date": "2019-11-30", "homeId": 59, "homeTeam": "Georgia Tech", "homePoints": 7, "awayId": 61, "awayTeam": "Georgia", "awayPoints": 52, "neutral": false },
+    { "week": 14, "seasonType": "regular", "date": "2019-11-30", "homeId": 127, "homeTeam": "Michigan State", "homePoints": 19, "awayId": 120, "awayTeam": "Maryland", "awayPoints": 16, "neutral": false },
+    { "week": 14, "seasonType": "regular", "date": "2019-11-30", "homeId": 130, "homeTeam": "Michigan", "homePoints": 27, "awayId": 194, "awayTeam": "Ohio State", "awayPoints": 56, "neutral": false },
+    { "week": 14, "seasonType": "regular", "date": "2019-11-30", "homeId": 135, "homeTeam": "Minnesota", "homePoints": 17, "awayId": 275, "awayTeam": "Wisconsin", "awayPoints": 38, "neutral": false },
+    { "week": 14, "seasonType": "regular", "date": "2019-11-30", "homeId": 183, "homeTeam": "Syracuse", "homePoints": 39, "awayId": 154, "awayTeam": "Wake Forest", "awayPoints": 30, "neutral": false },
+    { "week": 14, "seasonType": "regular", "date": "2019-11-30", "homeId": 213, "homeTeam": "Penn State", "homePoints": 27, "awayId": 164, "awayTeam": "Rutgers", "awayPoints": 6, "neutral": false },
+    { "week": 14, "seasonType": "regular", "date": "2019-11-30", "homeId": 218, "homeTeam": "Temple", "homePoints": 49, "awayId": 41, "awayTeam": "UConn", "awayPoints": 17, "neutral": false },
+    { "week": 14, "seasonType": "regular", "date": "2019-11-30", "homeId": 356, "homeTeam": "Illinois", "homePoints": 10, "awayId": 77, "awayTeam": "Northwestern", "awayPoints": 29, "neutral": false },
+    { "week": 14, "seasonType": "regular", "date": "2019-11-30", "homeId": 2005, "homeTeam": "Air Force", "homePoints": 20, "awayId": 2751, "awayTeam": "Wyoming", "awayPoints": 6, "neutral": false },
+    { "week": 14, "seasonType": "regular", "date": "2019-11-30", "homeId": 2116, "homeTeam": "UCF", "homePoints": 34, "awayId": 58, "awayTeam": "South Florida", "awayPoints": 7, "neutral": false },
+    { "week": 14, "seasonType": "regular", "date": "2019-11-30", "homeId": 2305, "homeTeam": "Kansas", "homePoints": 6, "awayId": 239, "awayTeam": "Baylor", "awayPoints": 61, "neutral": false },
+    { "week": 14, "seasonType": "regular", "date": "2019-11-30", "homeId": 2483, "homeTeam": "Oregon", "homePoints": 24, "awayId": 204, "awayTeam": "Oregon State", "awayPoints": 10, "neutral": false },
+    { "week": 14, "seasonType": "regular", "date": "2019-11-30", "homeId": 2509, "homeTeam": "Purdue", "homePoints": 41, "awayId": 84, "awayTeam": "Indiana", "awayPoints": 44, "neutral": false },
+    { "week": 14, "seasonType": "regular", "date": "2019-11-30", "homeId": 2567, "homeTeam": "SMU", "homePoints": 37, "awayId": 2655, "awayTeam": "Tulane", "awayPoints": 20, "neutral": false },
+    { "week": 14, "seasonType": "regular", "date": "2019-11-30", "homeId": 2579, "homeTeam": "South Carolina", "homePoints": 3, "awayId": 228, "awayTeam": "Clemson", "awayPoints": 38, "neutral": false },
+    { "week": 14, "seasonType": "regular", "date": "2019-12-01", "homeId": 9, "homeTeam": "Arizona State", "homePoints": 24, "awayId": 12, "awayTeam": "Arizona", "awayPoints": 14, "neutral": false },
+    { "week": 14, "seasonType": "regular", "date": "2019-12-01", "homeId": 21, "homeTeam": "San Diego State", "homePoints": 13, "awayId": 252, "awayTeam": "BYU", "awayPoints": 3, "neutral": false },
+    { "week": 14, "seasonType": "regular", "date": "2019-12-01", "homeId": 26, "homeTeam": "UCLA", "homePoints": 18, "awayId": 25, "awayTeam": "California", "awayPoints": 28, "neutral": false },
+    { "week": 14, "seasonType": "regular", "date": "2019-12-01", "homeId": 57, "homeTeam": "Florida", "homePoints": 40, "awayId": 52, "awayTeam": "Florida State", "awayPoints": 17, "neutral": false },
+    { "week": 14, "seasonType": "regular", "date": "2019-12-01", "homeId": 99, "homeTeam": "LSU", "homePoints": 50, "awayId": 245, "awayTeam": "Texas A&M", "awayPoints": 7, "neutral": false },
+    { "week": 14, "seasonType": "regular", "date": "2019-12-01", "homeId": 197, "homeTeam": "Oklahoma State", "homePoints": 16, "awayId": 201, "awayTeam": "Oklahoma", "awayPoints": 34, "neutral": false },
+    { "week": 14, "seasonType": "regular", "date": "2019-12-01", "homeId": 248, "homeTeam": "Houston", "homePoints": 41, "awayId": 2426, "awayTeam": "Navy", "awayPoints": 56, "neutral": false },
+    { "week": 14, "seasonType": "regular", "date": "2019-12-01", "homeId": 254, "homeTeam": "Utah", "homePoints": 45, "awayId": 38, "awayTeam": "Colorado", "awayPoints": 15, "neutral": false },
+    { "week": 14, "seasonType": "regular", "date": "2019-12-01", "homeId": 2306, "homeTeam": "Kansas State", "homePoints": 27, "awayId": 66, "awayTeam": "Iowa State", "awayPoints": 17, "neutral": false },
+    { "week": 15, "seasonType": "regular", "date": "2019-12-07", "homeId": 68, "homeTeam": "Boise State", "homePoints": 31, "awayId": 62, "awayTeam": "Hawai'i", "awayPoints": 10, "neutral": false },
+    { "week": 15, "seasonType": "regular", "date": "2019-12-07", "homeId": 99, "homeTeam": "LSU", "homePoints": 37, "awayId": 61, "awayTeam": "Georgia", "awayPoints": 10, "neutral": true },
+    { "week": 15, "seasonType": "regular", "date": "2019-12-07", "homeId": 201, "homeTeam": "Oklahoma", "homePoints": 30, "awayId": 239, "awayTeam": "Baylor", "awayPoints": 23, "neutral": true },
+    { "week": 15, "seasonType": "regular", "date": "2019-12-07", "homeId": 235, "homeTeam": "Memphis", "homePoints": 29, "awayId": 2132, "awayTeam": "Cincinnati", "awayPoints": 24, "neutral": false },
+    { "week": 15, "seasonType": "regular", "date": "2019-12-07", "homeId": 2026, "homeTeam": "App State", "homePoints": 45, "awayId": 309, "awayTeam": "Louisiana", "awayPoints": 38, "neutral": false },
+    { "week": 15, "seasonType": "regular", "date": "2019-12-07", "homeId": 2483, "homeTeam": "Oregon", "homePoints": 37, "awayId": 254, "awayTeam": "Utah", "awayPoints": 15, "neutral": true },
+    { "week": 15, "seasonType": "regular", "date": "2019-12-08", "homeId": 228, "homeTeam": "Clemson", "homePoints": 62, "awayId": 258, "awayTeam": "Virginia", "awayPoints": 17, "neutral": true },
+    { "week": 15, "seasonType": "regular", "date": "2019-12-08", "homeId": 275, "homeTeam": "Wisconsin", "homePoints": 21, "awayId": 194, "awayTeam": "Ohio State", "awayPoints": 34, "neutral": true },
+    { "week": 15, "seasonType": "regular", "date": "2019-12-14", "homeId": 2426, "homeTeam": "Navy", "homePoints": 31, "awayId": 349, "awayTeam": "Army", "awayPoints": 7, "neutral": true },
+    { "week": 1, "seasonType": "postseason", "date": "2019-12-21", "homeId": 21, "homeTeam": "San Diego State", "homePoints": 48, "awayId": 2117, "awayTeam": "Central Michigan", "awayPoints": 11, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "2019-12-21", "homeId": 2226, "homeTeam": "Florida Atlantic", "homePoints": 52, "awayId": 2567, "awayTeam": "SMU", "awayPoints": 28, "neutral": false, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "2019-12-22", "homeId": 5, "homeTeam": "UAB", "homePoints": 17, "awayId": 2026, "awayTeam": "App State", "awayPoints": 31, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "2019-12-22", "homeId": 264, "homeTeam": "Washington", "homePoints": 38, "awayId": 68, "awayTeam": "Boise State", "awayPoints": 7, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "2019-12-23", "homeId": 276, "homeTeam": "Marshall", "homePoints": 25, "awayId": 2116, "awayTeam": "UCF", "awayPoints": 48, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "2019-12-27", "homeId": 154, "homeTeam": "Wake Forest", "homePoints": 21, "awayId": 127, "awayTeam": "Michigan State", "awayPoints": 27, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "2019-12-27", "homeId": 218, "homeTeam": "Temple", "homePoints": 13, "awayId": 153, "awayTeam": "North Carolina", "awayPoints": 55, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "2019-12-27", "homeId": 245, "homeTeam": "Texas A&M", "homePoints": 24, "awayId": 197, "awayTeam": "Oklahoma State", "awayPoints": 21, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "2019-12-28", "homeId": 66, "homeTeam": "Iowa State", "homePoints": 9, "awayId": 87, "awayTeam": "Notre Dame", "awayPoints": 33, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "2019-12-28", "homeId": 99, "homeTeam": "LSU", "homePoints": 63, "awayId": 201, "awayTeam": "Oklahoma", "awayPoints": 28, "neutral": true, "event": "CFP Semifinal (Peach Bowl)" },
+    { "week": 1, "seasonType": "postseason", "date": "2019-12-28", "homeId": 213, "homeTeam": "Penn State", "homePoints": 53, "awayId": 235, "awayTeam": "Memphis", "awayPoints": 39, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "2019-12-28", "homeId": 265, "homeTeam": "Washington State", "homePoints": 21, "awayId": 2005, "awayTeam": "Air Force", "awayPoints": 31, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "2019-12-28", "homeId": 2294, "homeTeam": "Iowa", "homePoints": 49, "awayId": 30, "awayTeam": "USC", "awayPoints": 24, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "2019-12-29", "homeId": 194, "homeTeam": "Ohio State", "homePoints": 23, "awayId": 228, "awayTeam": "Clemson", "awayPoints": 29, "neutral": true, "event": "CFP Semifinal (Fiesta Bowl)" },
+    { "week": 1, "seasonType": "postseason", "date": "2019-12-30", "homeId": 97, "homeTeam": "Louisville", "homePoints": 38, "awayId": 344, "awayTeam": "Mississippi State", "awayPoints": 28, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "2019-12-30", "homeId": 356, "homeTeam": "Illinois", "homePoints": 20, "awayId": 25, "awayTeam": "California", "awayPoints": 35, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "2019-12-31", "homeId": 9, "homeTeam": "Arizona State", "homePoints": 20, "awayId": 52, "awayTeam": "Florida State", "awayPoints": 14, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "2019-12-31", "homeId": 96, "homeTeam": "Kentucky", "homePoints": 37, "awayId": 259, "awayTeam": "Virginia Tech", "awayPoints": 30, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "2019-12-31", "homeId": 258, "homeTeam": "Virginia", "homePoints": 28, "awayId": 57, "awayTeam": "Florida", "awayPoints": 36, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "2019-12-31", "homeId": 2306, "homeTeam": "Kansas State", "homePoints": 17, "awayId": 2426, "awayTeam": "Navy", "awayPoints": 20, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "2020-01-01", "homeId": 2, "homeTeam": "Auburn", "homePoints": 24, "awayId": 135, "awayTeam": "Minnesota", "awayPoints": 31, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "2020-01-01", "homeId": 251, "homeTeam": "Texas", "homePoints": 38, "awayId": 254, "awayTeam": "Utah", "awayPoints": 10, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "2020-01-01", "homeId": 275, "homeTeam": "Wisconsin", "homePoints": 27, "awayId": 2483, "awayTeam": "Oregon", "awayPoints": 28, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "2020-01-01", "homeId": 333, "homeTeam": "Alabama", "homePoints": 35, "awayId": 130, "awayTeam": "Michigan", "awayPoints": 16, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "2020-01-02", "homeId": 239, "homeTeam": "Baylor", "homePoints": 14, "awayId": 61, "awayTeam": "Georgia", "awayPoints": 26, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "2020-01-02", "homeId": 2132, "homeTeam": "Cincinnati", "homePoints": 38, "awayId": 103, "awayTeam": "Boston College", "awayPoints": 6, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "2020-01-03", "homeId": 2633, "homeTeam": "Tennessee", "homePoints": 23, "awayId": 84, "awayTeam": "Indiana", "awayPoints": 22, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "2020-01-14", "homeId": 99, "homeTeam": "LSU", "homePoints": 42, "awayId": 228, "awayTeam": "Clemson", "awayPoints": 25, "neutral": true, "event": "CFP National Championship" }
+  ]
 }

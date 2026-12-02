@@ -11,6 +11,9 @@ interface Props {
 }
 
 const rankLabel = (e: HistoryEntry) => (e.rank == null ? 'NR' : e.tied ? `T-${e.rank}` : `#${e.rank}`);
+/** "13–2", or null when the season has no game data. */
+export const historyRecord = (e: HistoryEntry | undefined) =>
+  e?.wins == null ? null : `${e.wins}–${e.losses}${e.ties ? `–${e.ties}` : ''}`;
 
 /** Change from the previous season's final poll, when the team was ranked in both. */
 function Change({ prev, now }: { prev: HistorySeason | undefined; now: HistoryEntry }) {
@@ -63,6 +66,7 @@ export function HistoryTooltip({ hover, seasons, pollName, seriesById, highlight
           tied: false,
           firstRank: null,
         };
+        const record = historyRecord(entry);
         const first =
           season.firstLabel === season.lastLabel
             ? null
@@ -77,7 +81,11 @@ export function HistoryTooltip({ hover, seasons, pollName, seriesById, highlight
               <span className="tooltip-name">{s?.name}</span>
               <Change prev={prev} now={entry} />
             </div>
-            {first && <div className="tooltip-detail">{first}</div>}
+            {(record || first) && (
+              <div className="tooltip-detail">
+                {[record && (season.inProgress ? `${record} so far` : record), first].filter(Boolean).join(' · ')}
+              </div>
+            )}
           </div>
         );
       })}

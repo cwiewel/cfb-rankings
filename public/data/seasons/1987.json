@@ -35,7 +35,8 @@
             { "teamId": 30, "rank": 19, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Pac-10" },
             { "teamId": 57, "rank": 20, "tied": true, "points": null, "firstPlaceVotes": null, "conference": "SEC" },
             { "teamId": 61, "rank": 20, "tied": true, "points": null, "firstPlaceVotes": null, "conference": "SEC" }
-          ]
+          ],
+          "gamesThrough": 1
         },
         {
           "index": 1,
@@ -66,7 +67,8 @@
             { "teamId": 221, "rank": 18, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "FBS Independents" },
             { "teamId": 333, "rank": 19, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "SEC" },
             { "teamId": 61, "rank": 20, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "SEC" }
-          ]
+          ],
+          "gamesThrough": 2
         },
         {
           "index": 2,
@@ -97,7 +99,8 @@
             { "teamId": 61, "rank": 18, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "SEC" },
             { "teamId": 130, "rank": 19, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big Ten" },
             { "teamId": 213, "rank": 20, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "FBS Independents" }
-          ]
+          ],
+          "gamesThrough": 3
         },
         {
           "index": 3,
@@ -128,7 +131,8 @@
             { "teamId": 264, "rank": 18, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Pac-10" },
             { "teamId": 2294, "rank": 19, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big Ten" },
             { "teamId": 61, "rank": 20, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "SEC" }
-          ]
+          ],
+          "gamesThrough": 4
         },
         {
           "index": 4,
@@ -159,7 +163,8 @@
             { "teamId": 2294, "rank": 17, "tied": true, "points": null, "firstPlaceVotes": null, "conference": "Big Ten" },
             { "teamId": 57, "rank": 19, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "SEC" },
             { "teamId": 61, "rank": 20, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "SEC" }
-          ]
+          ],
+          "gamesThrough": 5
         },
         {
           "index": 5,
@@ -190,7 +195,8 @@
             { "teamId": 57, "rank": 18, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "SEC" },
             { "teamId": 197, "rank": 19, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big 8" },
             { "teamId": 8, "rank": 20, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Southwest" }
-          ]
+          ],
+          "gamesThrough": 6
         },
         {
           "index": 6,
@@ -221,7 +227,8 @@
             { "teamId": 61, "rank": 18, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "SEC" },
             { "teamId": 127, "rank": 19, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big Ten" },
             { "teamId": 84, "rank": 20, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big Ten" }
-          ]
+          ],
+          "gamesThrough": 7
         },
         {
           "index": 7,
@@ -252,7 +259,8 @@
             { "teamId": 213, "rank": 18, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "FBS Independents" },
             { "teamId": 197, "rank": 19, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big 8" },
             { "teamId": 130, "rank": 20, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big Ten" }
-          ]
+          ],
+          "gamesThrough": 8
         },
         {
           "index": 8,
@@ -283,7 +291,8 @@
             { "teamId": 213, "rank": 18, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "FBS Independents" },
             { "teamId": 2579, "rank": 19, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "FBS Independents" },
             { "teamId": 127, "rank": 20, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big Ten" }
-          ]
+          ],
+          "gamesThrough": 9
         },
         {
           "index": 9,
@@ -314,7 +323,8 @@
             { "teamId": 84, "rank": 18, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big Ten" },
             { "teamId": 2633, "rank": 19, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "SEC" },
             { "teamId": 245, "rank": 20, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Southwest" }
-          ]
+          ],
+          "gamesThrough": 10
         },
         {
           "index": 10,
@@ -345,7 +355,8 @@
             { "teamId": 2633, "rank": 18, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "SEC" },
             { "teamId": 245, "rank": 19, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Southwest" },
             { "teamId": 8, "rank": 20, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Southwest" }
-          ]
+          ],
+          "gamesThrough": 11
         },
         {
           "index": 11,
@@ -376,7 +387,8 @@
             { "teamId": 2294, "rank": 18, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big Ten" },
             { "teamId": 221, "rank": 19, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "FBS Independents" },
             { "teamId": 84, "rank": 20, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big Ten" }
-          ]
+          ],
+          "gamesThrough": 12
         },
         {
           "index": 12,
@@ -407,7 +419,8 @@
             { "teamId": 333, "rank": 18, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "SEC" },
             { "teamId": 2294, "rank": 19, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big Ten" },
             { "teamId": 221, "rank": 20, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "FBS Independents" }
-          ]
+          ],
+          "gamesThrough": 13
         },
         {
           "index": 13,
@@ -438,7 +451,8 @@
             { "teamId": 2294, "rank": 18, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big Ten" },
             { "teamId": 221, "rank": 19, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "FBS Independents" },
             { "teamId": 213, "rank": 20, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "FBS Independents" }
-          ]
+          ],
+          "gamesThrough": 14
         },
         {
           "index": 14,
@@ -469,7 +483,8 @@
             { "teamId": 2294, "rank": 18, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big Ten" },
             { "teamId": 221, "rank": 19, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "FBS Independents" },
             { "teamId": 213, "rank": 20, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "FBS Independents" }
-          ]
+          ],
+          "gamesThrough": 15
         },
         {
           "index": 15,
@@ -500,9 +515,288 @@
             { "teamId": 30, "rank": 18, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Pac-10" },
             { "teamId": 130, "rank": 19, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big Ten" },
             { "teamId": 9, "rank": 20, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Pac-10" }
-          ]
+          ],
+          "gamesThrough": 999
         }
-      ]
+      ],
+      "gameWeekOffset": 0
     }
-  }
+  },
+  "games": [
+    { "week": 1, "seasonType": "regular", "date": "1987-08-30", "homeId": 2633, "homeTeam": "Tennessee", "homePoints": 23, "awayId": 2294, "awayTeam": "Iowa", "awayPoints": 22, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "1987-09-02", "homeId": 252, "homeTeam": "BYU", "homePoints": 17, "awayId": 221, "awayTeam": "Pittsburgh", "awayPoints": 27, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "1987-09-05", "homeId": 2, "homeTeam": "Auburn", "homePoints": 31, "awayId": 251, "awayTeam": "Texas", "awayPoints": 3, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "1987-09-05", "homeId": 26, "homeTeam": "UCLA", "homePoints": 47, "awayId": 21, "awayTeam": "San Diego State", "awayPoints": 14, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "1987-09-05", "homeId": 52, "homeTeam": "Florida State", "homePoints": 40, "awayId": 2641, "awayTeam": "Texas Tech", "awayPoints": 16, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "1987-09-05", "homeId": 61, "homeTeam": "Georgia", "homePoints": 30, "awayId": 258, "awayTeam": "Virginia", "awayPoints": 22, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "1987-09-05", "homeId": 158, "homeTeam": "Nebraska", "homePoints": 56, "awayId": 328, "awayTeam": "Utah State", "awayPoints": 12, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "1987-09-05", "homeId": 183, "homeTeam": "Syracuse", "homePoints": 25, "awayId": 120, "awayTeam": "Maryland", "awayPoints": 11, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "1987-09-05", "homeId": 197, "homeTeam": "Oklahoma State", "homePoints": 39, "awayId": 202, "awayTeam": "Tulsa", "awayPoints": 28, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "1987-09-05", "homeId": 201, "homeTeam": "Oklahoma", "homePoints": 69, "awayId": 249, "awayTeam": "North Texas", "awayPoints": 14, "neutral": false, "awayDivision": "fcs" },
+    { "week": 2, "seasonType": "regular", "date": "1987-09-05", "homeId": 213, "homeTeam": "Penn State", "homePoints": 45, "awayId": 189, "awayTeam": "Bowling Green", "awayPoints": 19, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "1987-09-05", "homeId": 228, "homeTeam": "Clemson", "homePoints": 43, "awayId": 2717, "awayTeam": "Western Carolina", "awayPoints": 0, "neutral": false, "awayDivision": "fcs" },
+    { "week": 2, "seasonType": "regular", "date": "1987-09-05", "homeId": 245, "homeTeam": "Texas A&M", "homePoints": 3, "awayId": 99, "awayTeam": "LSU", "awayPoints": 17, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "1987-09-05", "homeId": 264, "homeTeam": "Washington", "homePoints": 31, "awayId": 24, "awayTeam": "Stanford", "awayPoints": 21, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "1987-09-05", "homeId": 333, "homeTeam": "Alabama", "homePoints": 38, "awayId": 2572, "awayTeam": "Southern Miss", "awayPoints": 6, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "1987-09-05", "homeId": 2390, "homeTeam": "Miami", "homePoints": 31, "awayId": 57, "awayTeam": "Florida", "awayPoints": 4, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "1987-09-05", "homeId": 2579, "homeTeam": "South Carolina", "homePoints": 24, "awayId": 2026, "awayTeam": "App State", "awayPoints": 3, "neutral": false, "awayDivision": "fcs" },
+    { "week": 2, "seasonType": "regular", "date": "1987-09-05", "homeId": 2633, "homeTeam": "Tennessee", "homePoints": 49, "awayId": 36, "awayTeam": "Colorado State", "awayPoints": 3, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "1987-09-07", "homeId": 127, "homeTeam": "Michigan State", "homePoints": 27, "awayId": 30, "awayTeam": "USC", "awayPoints": 13, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1987-09-12", "homeId": 2, "homeTeam": "Auburn", "homePoints": 49, "awayId": 2305, "awayTeam": "Kansas", "awayPoints": 0, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1987-09-12", "homeId": 12, "homeTeam": "Arizona", "homePoints": 14, "awayId": 2294, "awayTeam": "Iowa", "awayPoints": 15, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1987-09-12", "homeId": 38, "homeTeam": "Colorado", "homePoints": 7, "awayId": 2483, "awayTeam": "Oregon", "awayPoints": 10, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1987-09-12", "homeId": 57, "homeTeam": "Florida", "homePoints": 52, "awayId": 202, "awayTeam": "Tulsa", "awayPoints": 0, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1987-09-12", "homeId": 61, "homeTeam": "Georgia", "homePoints": 41, "awayId": 204, "awayTeam": "Oregon State", "awayPoints": 7, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1987-09-12", "homeId": 84, "homeTeam": "Indiana", "homePoints": 35, "awayId": 242, "awayTeam": "Rice", "awayPoints": 13, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1987-09-12", "homeId": 99, "homeTeam": "LSU", "homePoints": 56, "awayId": 1000012, "awayTeam": "Cal State Fullerton", "awayPoints": 12, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1987-09-12", "homeId": 130, "homeTeam": "Michigan", "homePoints": 7, "awayId": 87, "awayTeam": "Notre Dame", "awayPoints": 26, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1987-09-12", "homeId": 145, "homeTeam": "Ole Miss", "homePoints": 10, "awayId": 8, "awayTeam": "Arkansas", "awayPoints": 31, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1987-09-12", "homeId": 151, "homeTeam": "East Carolina", "homePoints": 3, "awayId": 52, "awayTeam": "Florida State", "awayPoints": 44, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1987-09-12", "homeId": 158, "homeTeam": "Nebraska", "homePoints": 42, "awayId": 26, "awayTeam": "UCLA", "awayPoints": 33, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1987-09-12", "homeId": 164, "homeTeam": "Rutgers", "homePoints": 3, "awayId": 183, "awayTeam": "Syracuse", "awayPoints": 20, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1987-09-12", "homeId": 194, "homeTeam": "Ohio State", "homePoints": 24, "awayId": 277, "awayTeam": "West Virginia", "awayPoints": 3, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1987-09-12", "homeId": 201, "homeTeam": "Oklahoma", "homePoints": 28, "awayId": 153, "awayTeam": "North Carolina", "awayPoints": 0, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1987-09-12", "homeId": 213, "homeTeam": "Penn State", "homePoints": 13, "awayId": 333, "awayTeam": "Alabama", "awayPoints": 24, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1987-09-12", "homeId": 221, "homeTeam": "Pittsburgh", "homePoints": 34, "awayId": 152, "awayTeam": "NC State", "awayPoints": 0, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1987-09-12", "homeId": 248, "homeTeam": "Houston", "homePoints": 0, "awayId": 197, "awayTeam": "Oklahoma State", "awayPoints": 35, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1987-09-12", "homeId": 259, "homeTeam": "Virginia Tech", "homePoints": 10, "awayId": 228, "awayTeam": "Clemson", "awayPoints": 22, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1987-09-12", "homeId": 264, "homeTeam": "Washington", "homePoints": 28, "awayId": 2509, "awayTeam": "Purdue", "awayPoints": 10, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1987-09-12", "homeId": 344, "homeTeam": "Mississippi State", "homePoints": 10, "awayId": 2633, "awayTeam": "Tennessee", "awayPoints": 38, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1987-09-12", "homeId": 356, "homeTeam": "Illinois", "homePoints": 7, "awayId": 9, "awayTeam": "Arizona State", "awayPoints": 21, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1987-09-12", "homeId": 2579, "homeTeam": "South Carolina", "homePoints": 31, "awayId": 2717, "awayTeam": "Western Carolina", "awayPoints": 6, "neutral": false, "awayDivision": "fcs" },
+    { "week": 4, "seasonType": "regular", "date": "1987-09-19", "homeId": 8, "homeTeam": "Arkansas", "homePoints": 30, "awayId": 202, "awayTeam": "Tulsa", "awayPoints": 15, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "1987-09-19", "homeId": 9, "homeTeam": "Arizona State", "homePoints": 31, "awayId": 1000044, "awayTeam": "Pacific", "awayPoints": 12, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "1987-09-19", "homeId": 26, "homeTeam": "UCLA", "homePoints": 17, "awayId": 278, "awayTeam": "Fresno State", "awayPoints": 0, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "1987-09-19", "homeId": 30, "homeTeam": "USC", "homePoints": 23, "awayId": 103, "awayTeam": "Boston College", "awayPoints": 17, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "1987-09-19", "homeId": 52, "homeTeam": "Florida State", "homePoints": 41, "awayId": 235, "awayTeam": "Memphis", "awayPoints": 24, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "1987-09-19", "homeId": 66, "homeTeam": "Iowa State", "homePoints": 9, "awayId": 2294, "awayTeam": "Iowa", "awayPoints": 48, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "1987-09-19", "homeId": 87, "homeTeam": "Notre Dame", "homePoints": 31, "awayId": 127, "awayTeam": "Michigan State", "awayPoints": 8, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "1987-09-19", "homeId": 96, "homeTeam": "Kentucky", "homePoints": 34, "awayId": 84, "awayTeam": "Indiana", "awayPoints": 15, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "1987-09-19", "homeId": 99, "homeTeam": "LSU", "homePoints": 49, "awayId": 242, "awayTeam": "Rice", "awayPoints": 16, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "1987-09-19", "homeId": 130, "homeTeam": "Michigan", "homePoints": 44, "awayId": 265, "awayTeam": "Washington State", "awayPoints": 18, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "1987-09-19", "homeId": 183, "homeTeam": "Syracuse", "homePoints": 24, "awayId": 193, "awayTeam": "Miami (OH)", "awayPoints": 10, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "1987-09-19", "homeId": 194, "homeTeam": "Ohio State", "homePoints": 24, "awayId": 2483, "awayTeam": "Oregon", "awayPoints": 14, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "1987-09-19", "homeId": 213, "homeTeam": "Penn State", "homePoints": 41, "awayId": 2132, "awayTeam": "Cincinnati", "awayPoints": 0, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "1987-09-19", "homeId": 221, "homeTeam": "Pittsburgh", "homePoints": 21, "awayId": 218, "awayTeam": "Temple", "awayPoints": 24, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "1987-09-19", "homeId": 228, "homeTeam": "Clemson", "homePoints": 21, "awayId": 61, "awayTeam": "Georgia", "awayPoints": 20, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "1987-09-19", "homeId": 245, "homeTeam": "Texas A&M", "homePoints": 29, "awayId": 264, "awayTeam": "Washington", "awayPoints": 12, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "1987-09-19", "homeId": 333, "homeTeam": "Alabama", "homePoints": 14, "awayId": 57, "awayTeam": "Florida", "awayPoints": 23, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "1987-09-19", "homeId": 2751, "homeTeam": "Wyoming", "homePoints": 29, "awayId": 197, "awayTeam": "Oklahoma State", "awayPoints": 35, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "1987-09-26", "homeId": 2, "homeTeam": "Auburn", "homePoints": 20, "awayId": 2633, "awayTeam": "Tennessee", "awayPoints": 20, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "1987-09-26", "homeId": 8, "homeTeam": "Arkansas", "homePoints": 7, "awayId": 2390, "awayTeam": "Miami", "awayPoints": 51, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "1987-09-26", "homeId": 9, "homeTeam": "Arizona State", "homePoints": 28, "awayId": 158, "awayTeam": "Nebraska", "awayPoints": 35, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "1987-09-26", "homeId": 25, "homeTeam": "California", "homePoints": 14, "awayId": 30, "awayTeam": "USC", "awayPoints": 31, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "1987-09-26", "homeId": 26, "homeTeam": "UCLA", "homePoints": 34, "awayId": 12, "awayTeam": "Arizona", "awayPoints": 24, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "1987-09-26", "homeId": 57, "homeTeam": "Florida", "homePoints": 38, "awayId": 344, "awayTeam": "Mississippi State", "awayPoints": 3, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "1987-09-26", "homeId": 61, "homeTeam": "Georgia", "homePoints": 13, "awayId": 2579, "awayTeam": "South Carolina", "awayPoints": 6, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "1987-09-26", "homeId": 84, "homeTeam": "Indiana", "homePoints": 20, "awayId": 142, "awayTeam": "Missouri", "awayPoints": 17, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "1987-09-26", "homeId": 103, "homeTeam": "Boston College", "homePoints": 17, "awayId": 213, "awayTeam": "Penn State", "awayPoints": 27, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "1987-09-26", "homeId": 127, "homeTeam": "Michigan State", "homePoints": 3, "awayId": 52, "awayTeam": "Florida State", "awayPoints": 31, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "1987-09-26", "homeId": 130, "homeTeam": "Michigan", "homePoints": 49, "awayId": 1000006, "awayTeam": "Long Beach State", "awayPoints": 0, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "1987-09-26", "homeId": 194, "homeTeam": "Ohio State", "homePoints": 13, "awayId": 99, "awayTeam": "LSU", "awayPoints": 13, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "1987-09-26", "homeId": 197, "homeTeam": "Oklahoma State", "homePoints": 36, "awayId": 309, "awayTeam": "Louisiana", "awayPoints": 0, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "1987-09-26", "homeId": 202, "homeTeam": "Tulsa", "homePoints": 0, "awayId": 201, "awayTeam": "Oklahoma", "awayPoints": 65, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "1987-09-26", "homeId": 228, "homeTeam": "Clemson", "homePoints": 33, "awayId": 59, "awayTeam": "Georgia Tech", "awayPoints": 12, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "1987-09-26", "homeId": 238, "homeTeam": "Vanderbilt", "homePoints": 23, "awayId": 333, "awayTeam": "Alabama", "awayPoints": 30, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "1987-09-26", "homeId": 259, "homeTeam": "Virginia Tech", "homePoints": 21, "awayId": 183, "awayTeam": "Syracuse", "awayPoints": 35, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "1987-09-26", "homeId": 264, "homeTeam": "Washington", "homePoints": 31, "awayId": 1000044, "awayTeam": "Pacific", "awayPoints": 3, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "1987-09-26", "homeId": 277, "homeTeam": "West Virginia", "homePoints": 3, "awayId": 221, "awayTeam": "Pittsburgh", "awayPoints": 6, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "1987-09-26", "homeId": 2294, "homeTeam": "Iowa", "homePoints": 38, "awayId": 2306, "awayTeam": "Kansas State", "awayPoints": 13, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "1987-09-26", "homeId": 2483, "homeTeam": "Oregon", "homePoints": 25, "awayId": 21, "awayTeam": "San Diego State", "awayPoints": 20, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "1987-09-26", "homeId": 2509, "homeTeam": "Purdue", "homePoints": 20, "awayId": 87, "awayTeam": "Notre Dame", "awayPoints": 44, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "1987-09-26", "homeId": 2572, "homeTeam": "Southern Miss", "homePoints": 14, "awayId": 245, "awayTeam": "Texas A&M", "awayPoints": 27, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1987-10-03", "homeId": 9, "homeTeam": "Arizona State", "homePoints": 35, "awayId": 2638, "awayTeam": "UTEP", "awayPoints": 16, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1987-10-03", "homeId": 24, "homeTeam": "Stanford", "homePoints": 0, "awayId": 26, "awayTeam": "UCLA", "awayPoints": 49, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1987-10-03", "homeId": 30, "homeTeam": "USC", "homePoints": 48, "awayId": 204, "awayTeam": "Oregon State", "awayPoints": 14, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1987-10-03", "homeId": 52, "homeTeam": "Florida State", "homePoints": 25, "awayId": 2390, "awayTeam": "Miami", "awayPoints": 26, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1987-10-03", "homeId": 66, "homeTeam": "Iowa State", "homePoints": 3, "awayId": 201, "awayTeam": "Oklahoma", "awayPoints": 56, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1987-10-03", "homeId": 84, "homeTeam": "Indiana", "homePoints": 35, "awayId": 77, "awayTeam": "Northwestern", "awayPoints": 18, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1987-10-03", "homeId": 99, "homeTeam": "LSU", "homePoints": 13, "awayId": 57, "awayTeam": "Florida", "awayPoints": 10, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1987-10-03", "homeId": 130, "homeTeam": "Michigan", "homePoints": 49, "awayId": 275, "awayTeam": "Wisconsin", "awayPoints": 0, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1987-10-03", "homeId": 142, "homeTeam": "Missouri", "homePoints": 13, "awayId": 183, "awayTeam": "Syracuse", "awayPoints": 24, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1987-10-03", "homeId": 145, "homeTeam": "Ole Miss", "homePoints": 14, "awayId": 61, "awayTeam": "Georgia", "awayPoints": 31, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1987-10-03", "homeId": 153, "homeTeam": "North Carolina", "homePoints": 10, "awayId": 2, "awayTeam": "Auburn", "awayPoints": 20, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1987-10-03", "homeId": 158, "homeTeam": "Nebraska", "homePoints": 30, "awayId": 2579, "awayTeam": "South Carolina", "awayPoints": 21, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1987-10-03", "homeId": 213, "homeTeam": "Penn State", "homePoints": 27, "awayId": 218, "awayTeam": "Temple", "awayPoints": 13, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1987-10-03", "homeId": 221, "homeTeam": "Pittsburgh", "homePoints": 10, "awayId": 103, "awayTeam": "Boston College", "awayPoints": 13, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1987-10-03", "homeId": 333, "homeTeam": "Alabama", "homePoints": 38, "awayId": 309, "awayTeam": "Louisiana", "awayPoints": 10, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1987-10-03", "homeId": 356, "homeTeam": "Illinois", "homePoints": 6, "awayId": 194, "awayTeam": "Ohio State", "awayPoints": 10, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1987-10-03", "homeId": 2294, "homeTeam": "Iowa", "homePoints": 14, "awayId": 127, "awayTeam": "Michigan State", "awayPoints": 19, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1987-10-03", "homeId": 2483, "homeTeam": "Oregon", "homePoints": 29, "awayId": 264, "awayTeam": "Washington", "awayPoints": 22, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1987-10-03", "homeId": 2628, "homeTeam": "TCU", "homePoints": 10, "awayId": 8, "awayTeam": "Arkansas", "awayPoints": 20, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1987-10-03", "homeId": 2633, "homeTeam": "Tennessee", "homePoints": 38, "awayId": 25, "awayTeam": "California", "awayPoints": 12, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1987-10-03", "homeId": 2641, "homeTeam": "Texas Tech", "homePoints": 27, "awayId": 245, "awayTeam": "Texas A&M", "awayPoints": 21, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1987-10-10", "homeId": 2, "homeTeam": "Auburn", "homePoints": 48, "awayId": 238, "awayTeam": "Vanderbilt", "awayPoints": 15, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1987-10-10", "homeId": 57, "homeTeam": "Florida", "homePoints": 65, "awayId": 1000012, "awayTeam": "Cal State Fullerton", "awayPoints": 0, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1987-10-10", "homeId": 61, "homeTeam": "Georgia", "homePoints": 23, "awayId": 99, "awayTeam": "LSU", "awayPoints": 26, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1987-10-10", "homeId": 127, "homeTeam": "Michigan State", "homePoints": 17, "awayId": 130, "awayTeam": "Michigan", "awayPoints": 11, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1987-10-10", "homeId": 158, "homeTeam": "Nebraska", "homePoints": 54, "awayId": 2305, "awayTeam": "Kansas", "awayPoints": 2, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1987-10-10", "homeId": 194, "homeTeam": "Ohio State", "homePoints": 10, "awayId": 84, "awayTeam": "Indiana", "awayPoints": 31, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1987-10-10", "homeId": 197, "homeTeam": "Oklahoma State", "homePoints": 42, "awayId": 38, "awayTeam": "Colorado", "awayPoints": 17, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1987-10-10", "homeId": 201, "homeTeam": "Oklahoma", "homePoints": 44, "awayId": 251, "awayTeam": "Texas", "awayPoints": 9, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1987-10-10", "homeId": 213, "homeTeam": "Penn State", "homePoints": 35, "awayId": 164, "awayTeam": "Rutgers", "awayPoints": 21, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1987-10-10", "homeId": 221, "homeTeam": "Pittsburgh", "homePoints": 30, "awayId": 87, "awayTeam": "Notre Dame", "awayPoints": 22, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1987-10-10", "homeId": 228, "homeTeam": "Clemson", "homePoints": 38, "awayId": 258, "awayTeam": "Virginia", "awayPoints": 21, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1987-10-10", "homeId": 235, "homeTeam": "Memphis", "homePoints": 13, "awayId": 333, "awayTeam": "Alabama", "awayPoints": 10, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1987-10-10", "homeId": 245, "homeTeam": "Texas A&M", "homePoints": 22, "awayId": 248, "awayTeam": "Houston", "awayPoints": 17, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1987-10-10", "homeId": 264, "homeTeam": "Washington", "homePoints": 27, "awayId": 9, "awayTeam": "Arizona State", "awayPoints": 14, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1987-10-10", "homeId": 275, "homeTeam": "Wisconsin", "homePoints": 10, "awayId": 2294, "awayTeam": "Iowa", "awayPoints": 31, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1987-10-10", "homeId": 2390, "homeTeam": "Miami", "homePoints": 46, "awayId": 120, "awayTeam": "Maryland", "awayPoints": 16, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1987-10-10", "homeId": 2483, "homeTeam": "Oregon", "homePoints": 34, "awayId": 30, "awayTeam": "USC", "awayPoints": 27, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1987-10-10", "homeId": 2572, "homeTeam": "Southern Miss", "homePoints": 10, "awayId": 52, "awayTeam": "Florida State", "awayPoints": 61, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1987-10-10", "homeId": 2579, "homeTeam": "South Carolina", "homePoints": 40, "awayId": 259, "awayTeam": "Virginia Tech", "awayPoints": 10, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1987-10-10", "homeId": 2641, "homeTeam": "Texas Tech", "homePoints": 0, "awayId": 8, "awayTeam": "Arkansas", "awayPoints": 31, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1987-10-16", "homeId": 135, "homeTeam": "Minnesota", "homePoints": 17, "awayId": 84, "awayTeam": "Indiana", "awayPoints": 18, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1987-10-17", "homeId": 8, "homeTeam": "Arkansas", "homePoints": 14, "awayId": 251, "awayTeam": "Texas", "awayPoints": 16, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1987-10-17", "homeId": 9, "homeTeam": "Arizona State", "homePoints": 38, "awayId": 265, "awayTeam": "Washington State", "awayPoints": 7, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1987-10-17", "homeId": 26, "homeTeam": "UCLA", "homePoints": 41, "awayId": 2483, "awayTeam": "Oregon", "awayPoints": 10, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1987-10-17", "homeId": 52, "homeTeam": "Florida State", "homePoints": 32, "awayId": 97, "awayTeam": "Louisville", "awayPoints": 9, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1987-10-17", "homeId": 57, "homeTeam": "Florida", "homePoints": 34, "awayId": 218, "awayTeam": "Temple", "awayPoints": 3, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1987-10-17", "homeId": 59, "homeTeam": "Georgia Tech", "homePoints": 10, "awayId": 2, "awayTeam": "Auburn", "awayPoints": 20, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1987-10-17", "homeId": 77, "homeTeam": "Northwestern", "homePoints": 0, "awayId": 127, "awayTeam": "Michigan State", "awayPoints": 38, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1987-10-17", "homeId": 99, "homeTeam": "LSU", "homePoints": 34, "awayId": 96, "awayTeam": "Kentucky", "awayPoints": 9, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1987-10-17", "homeId": 130, "homeTeam": "Michigan", "homePoints": 37, "awayId": 2294, "awayTeam": "Iowa", "awayPoints": 10, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1987-10-17", "homeId": 183, "homeTeam": "Syracuse", "homePoints": 48, "awayId": 213, "awayTeam": "Penn State", "awayPoints": 21, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1987-10-17", "homeId": 197, "homeTeam": "Oklahoma State", "homePoints": 0, "awayId": 158, "awayTeam": "Nebraska", "awayPoints": 35, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1987-10-17", "homeId": 228, "homeTeam": "Clemson", "homePoints": 17, "awayId": 150, "awayTeam": "Duke", "awayPoints": 10, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1987-10-17", "homeId": 238, "homeTeam": "Vanderbilt", "homePoints": 24, "awayId": 61, "awayTeam": "Georgia", "awayPoints": 52, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1987-10-17", "homeId": 239, "homeTeam": "Baylor", "homePoints": 10, "awayId": 245, "awayTeam": "Texas A&M", "awayPoints": 34, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1987-10-17", "homeId": 264, "homeTeam": "Washington", "homePoints": 23, "awayId": 30, "awayTeam": "USC", "awayPoints": 37, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1987-10-17", "homeId": 333, "homeTeam": "Alabama", "homePoints": 41, "awayId": 2633, "awayTeam": "Tennessee", "awayPoints": 22, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1987-10-17", "homeId": 2005, "homeTeam": "Air Force", "homePoints": 14, "awayId": 87, "awayTeam": "Notre Dame", "awayPoints": 35, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1987-10-17", "homeId": 2306, "homeTeam": "Kansas State", "homePoints": 10, "awayId": 201, "awayTeam": "Oklahoma", "awayPoints": 59, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1987-10-17", "homeId": 2509, "homeTeam": "Purdue", "homePoints": 17, "awayId": 194, "awayTeam": "Ohio State", "awayPoints": 20, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1987-10-17", "homeId": 2579, "homeTeam": "South Carolina", "homePoints": 58, "awayId": 258, "awayTeam": "Virginia", "awayPoints": 10, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1987-10-24", "homeId": 2, "homeTeam": "Auburn", "homePoints": 38, "awayId": 344, "awayTeam": "Mississippi State", "awayPoints": 7, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1987-10-24", "homeId": 8, "homeTeam": "Arkansas", "homePoints": 21, "awayId": 248, "awayTeam": "Houston", "awayPoints": 17, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1987-10-24", "homeId": 24, "homeTeam": "Stanford", "homePoints": 13, "awayId": 2483, "awayTeam": "Oregon", "awayPoints": 10, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1987-10-24", "homeId": 26, "homeTeam": "UCLA", "homePoints": 42, "awayId": 25, "awayTeam": "California", "awayPoints": 18, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1987-10-24", "homeId": 61, "homeTeam": "Georgia", "homePoints": 17, "awayId": 96, "awayTeam": "Kentucky", "awayPoints": 14, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1987-10-24", "homeId": 84, "homeTeam": "Indiana", "homePoints": 14, "awayId": 130, "awayTeam": "Michigan", "awayPoints": 10, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1987-10-24", "homeId": 87, "homeTeam": "Notre Dame", "homePoints": 26, "awayId": 30, "awayTeam": "USC", "awayPoints": 15, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1987-10-24", "homeId": 142, "homeTeam": "Missouri", "homePoints": 20, "awayId": 197, "awayTeam": "Oklahoma State", "awayPoints": 24, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1987-10-24", "homeId": 158, "homeTeam": "Nebraska", "homePoints": 56, "awayId": 2306, "awayTeam": "Kansas State", "awayPoints": 3, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1987-10-24", "homeId": 183, "homeTeam": "Syracuse", "homePoints": 52, "awayId": 2142, "awayTeam": "Colgate", "awayPoints": 6, "neutral": false, "awayDivision": "fcs" },
+    { "week": 9, "seasonType": "regular", "date": "1987-10-24", "homeId": 194, "homeTeam": "Ohio State", "homePoints": 42, "awayId": 135, "awayTeam": "Minnesota", "awayPoints": 9, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1987-10-24", "homeId": 201, "homeTeam": "Oklahoma", "homePoints": 24, "awayId": 38, "awayTeam": "Colorado", "awayPoints": 6, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1987-10-24", "homeId": 204, "homeTeam": "Oregon State", "homePoints": 21, "awayId": 9, "awayTeam": "Arizona State", "awayPoints": 30, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1987-10-24", "homeId": 228, "homeTeam": "Clemson", "homePoints": 28, "awayId": 152, "awayTeam": "NC State", "awayPoints": 30, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1987-10-24", "homeId": 242, "homeTeam": "Rice", "homePoints": 21, "awayId": 245, "awayTeam": "Texas A&M", "awayPoints": 34, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1987-10-24", "homeId": 356, "homeTeam": "Illinois", "homePoints": 14, "awayId": 127, "awayTeam": "Michigan State", "awayPoints": 14, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1987-10-24", "homeId": 2132, "homeTeam": "Cincinnati", "homePoints": 10, "awayId": 2390, "awayTeam": "Miami", "awayPoints": 48, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1987-10-24", "homeId": 2294, "homeTeam": "Iowa", "homePoints": 38, "awayId": 2509, "awayTeam": "Purdue", "awayPoints": 14, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1987-10-24", "homeId": 2426, "homeTeam": "Navy", "homePoints": 6, "awayId": 221, "awayTeam": "Pittsburgh", "awayPoints": 10, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1987-10-24", "homeId": 2579, "homeTeam": "South Carolina", "homePoints": 34, "awayId": 151, "awayTeam": "East Carolina", "awayPoints": 12, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1987-10-24", "homeId": 2633, "homeTeam": "Tennessee", "homePoints": 29, "awayId": 59, "awayTeam": "Georgia Tech", "awayPoints": 15, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1987-10-31", "homeId": 2, "homeTeam": "Auburn", "homePoints": 29, "awayId": 57, "awayTeam": "Florida", "awayPoints": 6, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1987-10-31", "homeId": 9, "homeTeam": "Arizona State", "homePoints": 23, "awayId": 26, "awayTeam": "UCLA", "awayPoints": 31, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1987-10-31", "homeId": 30, "homeTeam": "USC", "homePoints": 42, "awayId": 265, "awayTeam": "Washington State", "awayPoints": 7, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1987-10-31", "homeId": 52, "homeTeam": "Florida State", "homePoints": 73, "awayId": 2655, "awayTeam": "Tulane", "awayPoints": 14, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1987-10-31", "homeId": 87, "homeTeam": "Notre Dame", "homePoints": 56, "awayId": 2426, "awayTeam": "Navy", "awayPoints": 13, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1987-10-31", "homeId": 103, "homeTeam": "Boston College", "homePoints": 20, "awayId": 2633, "awayTeam": "Tennessee", "awayPoints": 18, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1987-10-31", "homeId": 130, "homeTeam": "Michigan", "homePoints": 29, "awayId": 77, "awayTeam": "Northwestern", "awayPoints": 6, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1987-10-31", "homeId": 142, "homeTeam": "Missouri", "homePoints": 7, "awayId": 158, "awayTeam": "Nebraska", "awayPoints": 42, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1987-10-31", "homeId": 145, "homeTeam": "Ole Miss", "homePoints": 13, "awayId": 99, "awayTeam": "LSU", "awayPoints": 42, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1987-10-31", "homeId": 151, "homeTeam": "East Carolina", "homePoints": 3, "awayId": 2390, "awayTeam": "Miami", "awayPoints": 41, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1987-10-31", "homeId": 194, "homeTeam": "Ohio State", "homePoints": 7, "awayId": 127, "awayTeam": "Michigan State", "awayPoints": 13, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1987-10-31", "homeId": 197, "homeTeam": "Oklahoma State", "homePoints": 56, "awayId": 2306, "awayTeam": "Kansas State", "awayPoints": 7, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1987-10-31", "homeId": 213, "homeTeam": "Penn State", "homePoints": 25, "awayId": 277, "awayTeam": "West Virginia", "awayPoints": 21, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1987-10-31", "homeId": 221, "homeTeam": "Pittsburgh", "homePoints": 10, "awayId": 183, "awayTeam": "Syracuse", "awayPoints": 24, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1987-10-31", "homeId": 228, "homeTeam": "Clemson", "homePoints": 31, "awayId": 154, "awayTeam": "Wake Forest", "awayPoints": 17, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1987-10-31", "homeId": 242, "homeTeam": "Rice", "homePoints": 14, "awayId": 8, "awayTeam": "Arkansas", "awayPoints": 38, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1987-10-31", "homeId": 245, "homeTeam": "Texas A&M", "homePoints": 32, "awayId": 2348, "awayTeam": "Louisiana Tech", "awayPoints": 3, "neutral": false, "awayDivision": "fcs" },
+    { "week": 10, "seasonType": "regular", "date": "1987-10-31", "homeId": 264, "homeTeam": "Washington", "homePoints": 28, "awayId": 204, "awayTeam": "Oregon State", "awayPoints": 12, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1987-10-31", "homeId": 333, "homeTeam": "Alabama", "homePoints": 21, "awayId": 344, "awayTeam": "Mississippi State", "awayPoints": 18, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1987-10-31", "homeId": 2294, "homeTeam": "Iowa", "homePoints": 29, "awayId": 84, "awayTeam": "Indiana", "awayPoints": 21, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1987-10-31", "homeId": 2305, "homeTeam": "Kansas", "homePoints": 10, "awayId": 201, "awayTeam": "Oklahoma", "awayPoints": 71, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1987-10-31", "homeId": 2483, "homeTeam": "Oregon", "homePoints": 6, "awayId": 25, "awayTeam": "California", "awayPoints": 20, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1987-10-31", "homeId": 2579, "homeTeam": "South Carolina", "homePoints": 48, "awayId": 152, "awayTeam": "NC State", "awayPoints": 0, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "1987-11-07", "homeId": 2, "homeTeam": "Auburn", "homePoints": 6, "awayId": 52, "awayTeam": "Florida State", "awayPoints": 34, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "1987-11-07", "homeId": 8, "homeTeam": "Arkansas", "homePoints": 10, "awayId": 239, "awayTeam": "Baylor", "awayPoints": 7, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "1987-11-07", "homeId": 9, "homeTeam": "Arizona State", "homePoints": 37, "awayId": 2483, "awayTeam": "Oregon", "awayPoints": 17, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "1987-11-07", "homeId": 30, "homeTeam": "USC", "homePoints": 39, "awayId": 24, "awayTeam": "Stanford", "awayPoints": 24, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "1987-11-07", "homeId": 61, "homeTeam": "Georgia", "homePoints": 23, "awayId": 57, "awayTeam": "Florida", "awayPoints": 10, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "1987-11-07", "homeId": 77, "homeTeam": "Northwestern", "homePoints": 24, "awayId": 2294, "awayTeam": "Iowa", "awayPoints": 52, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "1987-11-07", "homeId": 84, "homeTeam": "Indiana", "homePoints": 34, "awayId": 356, "awayTeam": "Illinois", "awayPoints": 22, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "1987-11-07", "homeId": 87, "homeTeam": "Notre Dame", "homePoints": 32, "awayId": 103, "awayTeam": "Boston College", "awayPoints": 25, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "1987-11-07", "homeId": 99, "homeTeam": "LSU", "homePoints": 10, "awayId": 333, "awayTeam": "Alabama", "awayPoints": 22, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "1987-11-07", "homeId": 120, "homeTeam": "Maryland", "homePoints": 16, "awayId": 213, "awayTeam": "Penn State", "awayPoints": 21, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "1987-11-07", "homeId": 127, "homeTeam": "Michigan State", "homePoints": 45, "awayId": 2509, "awayTeam": "Purdue", "awayPoints": 3, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "1987-11-07", "homeId": 135, "homeTeam": "Minnesota", "homePoints": 20, "awayId": 130, "awayTeam": "Michigan", "awayPoints": 30, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "1987-11-07", "homeId": 153, "homeTeam": "North Carolina", "homePoints": 10, "awayId": 228, "awayTeam": "Clemson", "awayPoints": 13, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "1987-11-07", "homeId": 158, "homeTeam": "Nebraska", "homePoints": 42, "awayId": 66, "awayTeam": "Iowa State", "awayPoints": 3, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "1987-11-07", "homeId": 164, "homeTeam": "Rutgers", "homePoints": 0, "awayId": 221, "awayTeam": "Pittsburgh", "awayPoints": 17, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "1987-11-07", "homeId": 201, "homeTeam": "Oklahoma", "homePoints": 29, "awayId": 197, "awayTeam": "Oklahoma State", "awayPoints": 10, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "1987-11-07", "homeId": 204, "homeTeam": "Oregon State", "homePoints": 17, "awayId": 26, "awayTeam": "UCLA", "awayPoints": 52, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "1987-11-07", "homeId": 264, "homeTeam": "Washington", "homePoints": 21, "awayId": 12, "awayTeam": "Arizona", "awayPoints": 21, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "1987-11-07", "homeId": 275, "homeTeam": "Wisconsin", "homePoints": 26, "awayId": 194, "awayTeam": "Ohio State", "awayPoints": 24, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "1987-11-07", "homeId": 2390, "homeTeam": "Miami", "homePoints": 54, "awayId": 193, "awayTeam": "Miami (OH)", "awayPoints": 3, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "1987-11-07", "homeId": 2426, "homeTeam": "Navy", "homePoints": 10, "awayId": 183, "awayTeam": "Syracuse", "awayPoints": 34, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "1987-11-07", "homeId": 2633, "homeTeam": "Tennessee", "homePoints": 41, "awayId": 97, "awayTeam": "Louisville", "awayPoints": 10, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "1987-11-14", "homeId": 25, "homeTeam": "California", "homePoints": 38, "awayId": 9, "awayTeam": "Arizona State", "awayPoints": 20, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "1987-11-14", "homeId": 26, "homeTeam": "UCLA", "homePoints": 47, "awayId": 264, "awayTeam": "Washington", "awayPoints": 14, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "1987-11-14", "homeId": 30, "homeTeam": "USC", "homePoints": 12, "awayId": 12, "awayTeam": "Arizona", "awayPoints": 10, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "1987-11-14", "homeId": 52, "homeTeam": "Florida State", "homePoints": 41, "awayId": 231, "awayTeam": "Furman", "awayPoints": 10, "neutral": false, "awayDivision": "fcs" },
+    { "week": 12, "seasonType": "regular", "date": "1987-11-14", "homeId": 57, "homeTeam": "Florida", "homePoints": 27, "awayId": 96, "awayTeam": "Kentucky", "awayPoints": 14, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "1987-11-14", "homeId": 61, "homeTeam": "Georgia", "homePoints": 11, "awayId": 2, "awayTeam": "Auburn", "awayPoints": 27, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "1987-11-14", "homeId": 87, "homeTeam": "Notre Dame", "homePoints": 37, "awayId": 333, "awayTeam": "Alabama", "awayPoints": 6, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "1987-11-14", "homeId": 99, "homeTeam": "LSU", "homePoints": 34, "awayId": 344, "awayTeam": "Mississippi State", "awayPoints": 14, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "1987-11-14", "homeId": 127, "homeTeam": "Michigan State", "homePoints": 27, "awayId": 84, "awayTeam": "Indiana", "awayPoints": 3, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "1987-11-14", "homeId": 154, "homeTeam": "Wake Forest", "homePoints": 0, "awayId": 2579, "awayTeam": "South Carolina", "awayPoints": 30, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "1987-11-14", "homeId": 183, "homeTeam": "Syracuse", "homePoints": 45, "awayId": 103, "awayTeam": "Boston College", "awayPoints": 17, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "1987-11-14", "homeId": 194, "homeTeam": "Ohio State", "homePoints": 27, "awayId": 2294, "awayTeam": "Iowa", "awayPoints": 29, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "1987-11-14", "homeId": 201, "homeTeam": "Oklahoma", "homePoints": 17, "awayId": 142, "awayTeam": "Missouri", "awayPoints": 13, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "1987-11-14", "homeId": 221, "homeTeam": "Pittsburgh", "homePoints": 10, "awayId": 213, "awayTeam": "Penn State", "awayPoints": 0, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "1987-11-14", "homeId": 228, "homeTeam": "Clemson", "homePoints": 45, "awayId": 120, "awayTeam": "Maryland", "awayPoints": 16, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "1987-11-14", "homeId": 245, "homeTeam": "Texas A&M", "homePoints": 14, "awayId": 8, "awayTeam": "Arkansas", "awayPoints": 0, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "1987-11-14", "homeId": 265, "homeTeam": "Washington State", "homePoints": 17, "awayId": 2483, "awayTeam": "Oregon", "awayPoints": 31, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "1987-11-14", "homeId": 356, "homeTeam": "Illinois", "homePoints": 14, "awayId": 130, "awayTeam": "Michigan", "awayPoints": 17, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "1987-11-14", "homeId": 2305, "homeTeam": "Kansas", "homePoints": 17, "awayId": 197, "awayTeam": "Oklahoma State", "awayPoints": 49, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "1987-11-14", "homeId": 2390, "homeTeam": "Miami", "homePoints": 27, "awayId": 259, "awayTeam": "Virginia Tech", "awayPoints": 13, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "1987-11-14", "homeId": 2633, "homeTeam": "Tennessee", "homePoints": 55, "awayId": 145, "awayTeam": "Ole Miss", "awayPoints": 13, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "1987-11-21", "homeId": 30, "homeTeam": "USC", "homePoints": 17, "awayId": 26, "awayTeam": "UCLA", "awayPoints": 13, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "1987-11-21", "homeId": 84, "homeTeam": "Indiana", "homePoints": 35, "awayId": 2509, "awayTeam": "Purdue", "awayPoints": 14, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "1987-11-21", "homeId": 96, "homeTeam": "Kentucky", "homePoints": 22, "awayId": 2633, "awayTeam": "Tennessee", "awayPoints": 24, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "1987-11-21", "homeId": 130, "homeTeam": "Michigan", "homePoints": 20, "awayId": 194, "awayTeam": "Ohio State", "awayPoints": 23, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "1987-11-21", "homeId": 158, "homeTeam": "Nebraska", "homePoints": 7, "awayId": 201, "awayTeam": "Oklahoma", "awayPoints": 17, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "1987-11-21", "homeId": 183, "homeTeam": "Syracuse", "homePoints": 32, "awayId": 277, "awayTeam": "West Virginia", "awayPoints": 31, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "1987-11-21", "homeId": 197, "homeTeam": "Oklahoma State", "homePoints": 48, "awayId": 66, "awayTeam": "Iowa State", "awayPoints": 27, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "1987-11-21", "homeId": 213, "homeTeam": "Penn State", "homePoints": 21, "awayId": 87, "awayTeam": "Notre Dame", "awayPoints": 20, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "1987-11-21", "homeId": 221, "homeTeam": "Pittsburgh", "homePoints": 28, "awayId": 2309, "awayTeam": "Kent State", "awayPoints": 5, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "1987-11-21", "homeId": 264, "homeTeam": "Washington", "homePoints": 34, "awayId": 265, "awayTeam": "Washington State", "awayPoints": 19, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "1987-11-21", "homeId": 275, "homeTeam": "Wisconsin", "homePoints": 9, "awayId": 127, "awayTeam": "Michigan State", "awayPoints": 30, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "1987-11-21", "homeId": 2294, "homeTeam": "Iowa", "homePoints": 34, "awayId": 135, "awayTeam": "Minnesota", "awayPoints": 20, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "1987-11-21", "homeId": 2390, "homeTeam": "Miami", "homePoints": 24, "awayId": 2649, "awayTeam": "Toledo", "awayPoints": 14, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "1987-11-21", "homeId": 2483, "homeTeam": "Oregon", "homePoints": 44, "awayId": 204, "awayTeam": "Oregon State", "awayPoints": 0, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "1987-11-21", "homeId": 2579, "homeTeam": "South Carolina", "homePoints": 20, "awayId": 228, "awayTeam": "Clemson", "awayPoints": 7, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "1987-11-21", "homeId": 2628, "homeTeam": "TCU", "homePoints": 24, "awayId": 245, "awayTeam": "Texas A&M", "awayPoints": 42, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "1987-11-21", "homeId": 2655, "homeTeam": "Tulane", "homePoints": 36, "awayId": 99, "awayTeam": "LSU", "awayPoints": 41, "neutral": false },
+    { "week": 14, "seasonType": "regular", "date": "1987-11-26", "homeId": 245, "homeTeam": "Texas A&M", "homePoints": 20, "awayId": 251, "awayTeam": "Texas", "awayPoints": 13, "neutral": false },
+    { "week": 14, "seasonType": "regular", "date": "1987-11-27", "homeId": 2, "homeTeam": "Auburn", "homePoints": 10, "awayId": 333, "awayTeam": "Alabama", "awayPoints": 0, "neutral": false },
+    { "week": 14, "seasonType": "regular", "date": "1987-11-28", "homeId": 8, "homeTeam": "Arkansas", "homePoints": 43, "awayId": 167, "awayTeam": "New Mexico", "awayPoints": 25, "neutral": false },
+    { "week": 14, "seasonType": "regular", "date": "1987-11-28", "homeId": 12, "homeTeam": "Arizona", "homePoints": 24, "awayId": 9, "awayTeam": "Arizona State", "awayPoints": 24, "neutral": false },
+    { "week": 14, "seasonType": "regular", "date": "1987-11-28", "homeId": 38, "homeTeam": "Colorado", "homePoints": 7, "awayId": 158, "awayTeam": "Nebraska", "awayPoints": 24, "neutral": false },
+    { "week": 14, "seasonType": "regular", "date": "1987-11-28", "homeId": 57, "homeTeam": "Florida", "homePoints": 14, "awayId": 52, "awayTeam": "Florida State", "awayPoints": 28, "neutral": false },
+    { "week": 14, "seasonType": "regular", "date": "1987-11-28", "homeId": 59, "homeTeam": "Georgia Tech", "homePoints": 16, "awayId": 61, "awayTeam": "Georgia", "awayPoints": 30, "neutral": false },
+    { "week": 14, "seasonType": "regular", "date": "1987-11-28", "homeId": 2390, "homeTeam": "Miami", "homePoints": 24, "awayId": 87, "awayTeam": "Notre Dame", "awayPoints": 0, "neutral": false },
+    { "week": 14, "seasonType": "regular", "date": "1987-11-28", "homeId": 2633, "homeTeam": "Tennessee", "homePoints": 38, "awayId": 238, "awayTeam": "Vanderbilt", "awayPoints": 36, "neutral": false },
+    { "week": 15, "seasonType": "regular", "date": "1987-12-05", "homeId": 62, "homeTeam": "Hawai'i", "homePoints": 20, "awayId": 8, "awayTeam": "Arkansas", "awayPoints": 38, "neutral": false },
+    { "week": 15, "seasonType": "regular", "date": "1987-12-05", "homeId": 2390, "homeTeam": "Miami", "homePoints": 20, "awayId": 2579, "awayTeam": "South Carolina", "awayPoints": 16, "neutral": false },
+    { "week": 1, "seasonType": "postseason", "date": "1987-12-19", "homeId": 264, "homeTeam": "Washington", "homePoints": 24, "awayId": 2655, "awayTeam": "Tulane", "awayPoints": 12, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "1987-12-25", "homeId": 26, "homeTeam": "UCLA", "homePoints": 20, "awayId": 57, "awayTeam": "Florida", "awayPoints": 16, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "1987-12-25", "homeId": 197, "homeTeam": "Oklahoma State", "homePoints": 35, "awayId": 277, "awayTeam": "West Virginia", "awayPoints": 33, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "1987-12-29", "homeId": 61, "homeTeam": "Georgia", "homePoints": 20, "awayId": 8, "awayTeam": "Arkansas", "awayPoints": 17, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "1987-12-30", "homeId": 9, "homeTeam": "Arizona State", "homePoints": 33, "awayId": 2005, "awayTeam": "Air Force", "awayPoints": 28, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "1987-12-30", "homeId": 2294, "homeTeam": "Iowa", "homePoints": 20, "awayId": 2751, "awayTeam": "Wyoming", "awayPoints": 19, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "1987-12-31", "homeId": 99, "homeTeam": "LSU", "homePoints": 30, "awayId": 2579, "awayTeam": "South Carolina", "awayPoints": 13, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "1987-12-31", "homeId": 251, "homeTeam": "Texas", "homePoints": 32, "awayId": 221, "awayTeam": "Pittsburgh", "awayPoints": 27, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "1988-01-01", "homeId": 30, "homeTeam": "USC", "homePoints": 17, "awayId": 127, "awayTeam": "Michigan State", "awayPoints": 20, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "1988-01-01", "homeId": 52, "homeTeam": "Florida State", "homePoints": 31, "awayId": 158, "awayTeam": "Nebraska", "awayPoints": 28, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "1988-01-01", "homeId": 183, "homeTeam": "Syracuse", "homePoints": 16, "awayId": 2, "awayTeam": "Auburn", "awayPoints": 16, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "1988-01-01", "homeId": 228, "homeTeam": "Clemson", "homePoints": 35, "awayId": 213, "awayTeam": "Penn State", "awayPoints": 10, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "1988-01-01", "homeId": 245, "homeTeam": "Texas A&M", "homePoints": 35, "awayId": 87, "awayTeam": "Notre Dame", "awayPoints": 10, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "1988-01-01", "homeId": 2390, "homeTeam": "Miami", "homePoints": 20, "awayId": 201, "awayTeam": "Oklahoma", "awayPoints": 14, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "1988-01-02", "homeId": 130, "homeTeam": "Michigan", "homePoints": 28, "awayId": 333, "awayTeam": "Alabama", "awayPoints": 24, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "1988-01-02", "homeId": 2633, "homeTeam": "Tennessee", "homePoints": 27, "awayId": 84, "awayTeam": "Indiana", "awayPoints": 22, "neutral": true, "event": "Bowl game" }
+  ]
 }

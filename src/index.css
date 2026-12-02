@@ -647,9 +647,17 @@ body {
 
 .mover-group li {
   display: flex;
+  flex-wrap: wrap;
   align-items: baseline;
-  gap: 6px;
+  column-gap: 6px;
+  row-gap: 0;
   padding: 2px 0;
+}
+
+/* The game(s) behind a move: "L 32–34 vs. App State". */
+.mover-game {
+  color: var(--text-muted);
+  font-size: 0.75rem;
 }
 
 .mover-group p {

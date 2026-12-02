@@ -24,7 +24,8 @@
             { "teamId": 150, "rank": 8, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "ACC" },
             { "teamId": 213, "rank": 9, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "FBS Independents" },
             { "teamId": 264, "rank": 10, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "AAWU" }
-          ]
+          ],
+          "gamesThrough": 1
         },
         {
           "index": 1,
@@ -45,7 +46,8 @@
             { "teamId": 59, "rank": 8, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "SEC" },
             { "teamId": 30, "rank": 9, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "AAWU" },
             { "teamId": 142, "rank": 10, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big 8" }
-          ]
+          ],
+          "gamesThrough": 2
         },
         {
           "index": 2,
@@ -66,7 +68,8 @@
             { "teamId": 264, "rank": 8, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "AAWU" },
             { "teamId": 2390, "rank": 9, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "FBS Independents" },
             { "teamId": 349, "rank": 10, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "FBS Independents" }
-          ]
+          ],
+          "gamesThrough": 3
         },
         {
           "index": 3,
@@ -87,7 +90,8 @@
             { "teamId": 8, "rank": 8, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Southwest" },
             { "teamId": 2509, "rank": 9, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big Ten" },
             { "teamId": 194, "rank": 10, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big Ten" }
-          ]
+          ],
+          "gamesThrough": 4
         },
         {
           "index": 4,
@@ -108,7 +112,8 @@
             { "teamId": 77, "rank": 8, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big Ten" },
             { "teamId": 264, "rank": 9, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "AAWU" },
             { "teamId": 275, "rank": 10, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big Ten" }
-          ]
+          ],
+          "gamesThrough": 5
         },
         {
           "index": 5,
@@ -129,7 +134,8 @@
             { "teamId": 264, "rank": 8, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "AAWU" },
             { "teamId": 8, "rank": 9, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Southwest" },
             { "teamId": 127, "rank": 10, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big Ten" }
-          ]
+          ],
+          "gamesThrough": 6
         },
         {
           "index": 6,
@@ -150,7 +156,8 @@
             { "teamId": 8, "rank": 8, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Southwest" },
             { "teamId": 264, "rank": 9, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "AAWU" },
             { "teamId": 2, "rank": 10, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "SEC" }
-          ]
+          ],
+          "gamesThrough": 7
         },
         {
           "index": 7,
@@ -171,7 +178,8 @@
             { "teamId": 275, "rank": 8, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big Ten" },
             { "teamId": 99, "rank": 9, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "SEC" },
             { "teamId": 135, "rank": 10, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big Ten" }
-          ]
+          ],
+          "gamesThrough": 8
         },
         {
           "index": 8,
@@ -192,7 +200,8 @@
             { "teamId": 135, "rank": 8, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big Ten" },
             { "teamId": 77, "rank": 9, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big Ten" },
             { "teamId": 99, "rank": 10, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "SEC" }
-          ]
+          ],
+          "gamesThrough": 9
         },
         {
           "index": 9,
@@ -213,7 +222,8 @@
             { "teamId": 99, "rank": 8, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "SEC" },
             { "teamId": 213, "rank": 9, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "FBS Independents" },
             { "teamId": 201, "rank": 10, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big 8" }
-          ]
+          ],
+          "gamesThrough": 10
         },
         {
           "index": 10,
@@ -234,7 +244,8 @@
             { "teamId": 201, "rank": 8, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big 8" },
             { "teamId": 213, "rank": 9, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "FBS Independents" },
             { "teamId": 135, "rank": 10, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big Ten" }
-          ]
+          ],
+          "gamesThrough": 11
         },
         {
           "index": 11,
@@ -255,9 +266,197 @@
             { "teamId": 201, "rank": 8, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big 8" },
             { "teamId": 213, "rank": 9, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "FBS Independents" },
             { "teamId": 135, "rank": 10, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big Ten" }
-          ]
+          ],
+          "gamesThrough": 99
         }
-      ]
+      ],
+      "gameWeekOffset": 0
     }
-  }
+  },
+  "games": [
+    { "week": 1, "seasonType": "regular", "date": "1962-09-15", "homeId": 221, "homeTeam": "Pittsburgh", "homePoints": 14, "awayId": 2390, "awayTeam": "Miami", "awayPoints": 23, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "1962-09-22", "homeId": 8, "homeTeam": "Arkansas", "homePoints": 34, "awayId": 197, "awayTeam": "Oklahoma State", "awayPoints": 7, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "1962-09-22", "homeId": 25, "homeTeam": "California", "homePoints": 10, "awayId": 142, "awayTeam": "Missouri", "awayPoints": 21, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "1962-09-22", "homeId": 30, "homeTeam": "USC", "homePoints": 14, "awayId": 150, "awayTeam": "Duke", "awayPoints": 7, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "1962-09-22", "homeId": 59, "homeTeam": "Georgia Tech", "homePoints": 26, "awayId": 228, "awayTeam": "Clemson", "awayPoints": 9, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "1962-09-22", "homeId": 77, "homeTeam": "Northwestern", "homePoints": 37, "awayId": 2579, "awayTeam": "South Carolina", "awayPoints": 20, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "1962-09-22", "homeId": 99, "homeTeam": "LSU", "homePoints": 21, "awayId": 245, "awayTeam": "Texas A&M", "awayPoints": 0, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "1962-09-22", "homeId": 201, "homeTeam": "Oklahoma", "homePoints": 7, "awayId": 183, "awayTeam": "Syracuse", "awayPoints": 3, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "1962-09-22", "homeId": 213, "homeTeam": "Penn State", "homePoints": 41, "awayId": 2426, "awayTeam": "Navy", "awayPoints": 7, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "1962-09-22", "homeId": 235, "homeTeam": "Memphis", "homePoints": 7, "awayId": 145, "awayTeam": "Ole Miss", "awayPoints": 21, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "1962-09-22", "homeId": 251, "homeTeam": "Texas", "homePoints": 25, "awayId": 2483, "awayTeam": "Oregon", "awayPoints": 13, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "1962-09-22", "homeId": 333, "homeTeam": "Alabama", "homePoints": 35, "awayId": 61, "awayTeam": "Georgia", "awayPoints": 0, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "1962-09-22", "homeId": 349, "homeTeam": "Army", "homePoints": 40, "awayId": 154, "awayTeam": "Wake Forest", "awayPoints": 14, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "1962-09-22", "homeId": 2509, "homeTeam": "Purdue", "homePoints": 7, "awayId": 264, "awayTeam": "Washington", "awayPoints": 7, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1962-09-28", "homeId": 2655, "homeTeam": "Tulane", "homePoints": 6, "awayId": 333, "awayTeam": "Alabama", "awayPoints": 44, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1962-09-29", "homeId": 2, "homeTeam": "Auburn", "homePoints": 22, "awayId": 2633, "awayTeam": "Tennessee", "awayPoints": 21, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1962-09-29", "homeId": 8, "homeTeam": "Arkansas", "homePoints": 42, "awayId": 202, "awayTeam": "Tulsa", "awayPoints": 14, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1962-09-29", "homeId": 24, "homeTeam": "Stanford", "homePoints": 16, "awayId": 127, "awayTeam": "Michigan State", "awayPoints": 13, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1962-09-29", "homeId": 57, "homeTeam": "Florida", "homePoints": 0, "awayId": 59, "awayTeam": "Georgia Tech", "awayPoints": 17, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1962-09-29", "homeId": 142, "homeTeam": "Missouri", "homePoints": 0, "awayId": 135, "awayTeam": "Minnesota", "awayPoints": 0, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1962-09-29", "homeId": 145, "homeTeam": "Ole Miss", "homePoints": 14, "awayId": 96, "awayTeam": "Kentucky", "awayPoints": 0, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1962-09-29", "homeId": 150, "homeTeam": "Duke", "homePoints": 21, "awayId": 2579, "awayTeam": "South Carolina", "awayPoints": 8, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1962-09-29", "homeId": 194, "homeTeam": "Ohio State", "homePoints": 41, "awayId": 153, "awayTeam": "North Carolina", "awayPoints": 7, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1962-09-29", "homeId": 201, "homeTeam": "Oklahoma", "homePoints": 7, "awayId": 87, "awayTeam": "Notre Dame", "awayPoints": 13, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1962-09-29", "homeId": 213, "homeTeam": "Penn State", "homePoints": 20, "awayId": 2005, "awayTeam": "Air Force", "awayPoints": 6, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1962-09-29", "homeId": 242, "homeTeam": "Rice", "homePoints": 6, "awayId": 99, "awayTeam": "LSU", "awayPoints": 6, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1962-09-29", "homeId": 264, "homeTeam": "Washington", "homePoints": 28, "awayId": 356, "awayTeam": "Illinois", "awayPoints": 7, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1962-09-29", "homeId": 275, "homeTeam": "Wisconsin", "homePoints": 69, "awayId": 166, "awayTeam": "New Mexico State", "awayPoints": 13, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1962-09-29", "homeId": 349, "homeTeam": "Army", "homePoints": 9, "awayId": 183, "awayTeam": "Syracuse", "awayPoints": 2, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1962-09-29", "homeId": 2390, "homeTeam": "Miami", "homePoints": 21, "awayId": 2628, "awayTeam": "TCU", "awayPoints": 20, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1962-09-29", "homeId": 2567, "homeTeam": "SMU", "homePoints": 3, "awayId": 30, "awayTeam": "USC", "awayPoints": 33, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1962-09-29", "homeId": 2641, "homeTeam": "Texas Tech", "homePoints": 0, "awayId": 251, "awayTeam": "Texas", "awayPoints": 34, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "1962-10-05", "homeId": 2390, "homeTeam": "Miami", "homePoints": 7, "awayId": 52, "awayTeam": "Florida State", "awayPoints": 6, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "1962-10-06", "homeId": 26, "homeTeam": "UCLA", "homePoints": 9, "awayId": 194, "awayTeam": "Ohio State", "awayPoints": 7, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "1962-10-06", "homeId": 57, "homeTeam": "Florida", "homePoints": 21, "awayId": 150, "awayTeam": "Duke", "awayPoints": 28, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "1962-10-06", "homeId": 59, "homeTeam": "Georgia Tech", "homePoints": 7, "awayId": 99, "awayTeam": "LSU", "awayPoints": 10, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "1962-10-06", "homeId": 77, "homeTeam": "Northwestern", "homePoints": 45, "awayId": 356, "awayTeam": "Illinois", "awayPoints": 0, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "1962-10-06", "homeId": 87, "homeTeam": "Notre Dame", "homePoints": 6, "awayId": 2509, "awayTeam": "Purdue", "awayPoints": 24, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "1962-10-06", "homeId": 96, "homeTeam": "Kentucky", "homePoints": 6, "awayId": 2, "awayTeam": "Auburn", "awayPoints": 16, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "1962-10-06", "homeId": 127, "homeTeam": "Michigan State", "homePoints": 38, "awayId": 153, "awayTeam": "North Carolina", "awayPoints": 6, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "1962-10-06", "homeId": 130, "homeTeam": "Michigan", "homePoints": 17, "awayId": 349, "awayTeam": "Army", "awayPoints": 7, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "1962-10-06", "homeId": 135, "homeTeam": "Minnesota", "homePoints": 21, "awayId": 2426, "awayTeam": "Navy", "awayPoints": 0, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "1962-10-06", "homeId": 142, "homeTeam": "Missouri", "homePoints": 17, "awayId": 12, "awayTeam": "Arizona", "awayPoints": 7, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "1962-10-06", "homeId": 145, "homeTeam": "Ole Miss", "homePoints": 40, "awayId": 248, "awayTeam": "Houston", "awayPoints": 7, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "1962-10-06", "homeId": 242, "homeTeam": "Rice", "homePoints": 7, "awayId": 213, "awayTeam": "Penn State", "awayPoints": 18, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "1962-10-06", "homeId": 251, "homeTeam": "Texas", "homePoints": 35, "awayId": 2655, "awayTeam": "Tulane", "awayPoints": 8, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "1962-10-06", "homeId": 264, "homeTeam": "Washington", "homePoints": 41, "awayId": 2306, "awayTeam": "Kansas State", "awayPoints": 0, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "1962-10-06", "homeId": 275, "homeTeam": "Wisconsin", "homePoints": 30, "awayId": 84, "awayTeam": "Indiana", "awayPoints": 6, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "1962-10-06", "homeId": 333, "homeTeam": "Alabama", "homePoints": 17, "awayId": 238, "awayTeam": "Vanderbilt", "awayPoints": 7, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "1962-10-06", "homeId": 2294, "homeTeam": "Iowa", "homePoints": 0, "awayId": 30, "awayTeam": "USC", "awayPoints": 7, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "1962-10-06", "homeId": 2628, "homeTeam": "TCU", "homePoints": 14, "awayId": 8, "awayTeam": "Arkansas", "awayPoints": 42, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "1962-10-13", "homeId": 2, "homeTeam": "Auburn", "homePoints": 54, "awayId": 236, "awayTeam": "Chattanooga", "awayPoints": 6, "neutral": false, "awayDivision": "ii/iii" },
+    { "week": 5, "seasonType": "regular", "date": "1962-10-13", "homeId": 8, "homeTeam": "Arkansas", "homePoints": 28, "awayId": 239, "awayTeam": "Baylor", "awayPoints": 21, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "1962-10-13", "homeId": 59, "homeTeam": "Georgia Tech", "homePoints": 17, "awayId": 2633, "awayTeam": "Tennessee", "awayPoints": 0, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "1962-10-13", "homeId": 99, "homeTeam": "LSU", "homePoints": 17, "awayId": 2390, "awayTeam": "Miami", "awayPoints": 3, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "1962-10-13", "homeId": 127, "homeTeam": "Michigan State", "homePoints": 28, "awayId": 130, "awayTeam": "Michigan", "awayPoints": 0, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "1962-10-13", "homeId": 135, "homeTeam": "Minnesota", "homePoints": 22, "awayId": 77, "awayTeam": "Northwestern", "awayPoints": 34, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "1962-10-13", "homeId": 150, "homeTeam": "Duke", "homePoints": 21, "awayId": 25, "awayTeam": "California", "awayPoints": 7, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "1962-10-13", "homeId": 204, "homeTeam": "Oregon State", "homePoints": 13, "awayId": 264, "awayTeam": "Washington", "awayPoints": 14, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "1962-10-13", "homeId": 251, "homeTeam": "Texas", "homePoints": 9, "awayId": 201, "awayTeam": "Oklahoma", "awayPoints": 6, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "1962-10-13", "homeId": 275, "homeTeam": "Wisconsin", "homePoints": 17, "awayId": 87, "awayTeam": "Notre Dame", "awayPoints": 8, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "1962-10-13", "homeId": 333, "homeTeam": "Alabama", "homePoints": 14, "awayId": 248, "awayTeam": "Houston", "awayPoints": 3, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "1962-10-13", "homeId": 349, "homeTeam": "Army", "homePoints": 9, "awayId": 213, "awayTeam": "Penn State", "awayPoints": 6, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "1962-10-13", "homeId": 356, "homeTeam": "Illinois", "homePoints": 15, "awayId": 194, "awayTeam": "Ohio State", "awayPoints": 51, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "1962-10-13", "homeId": 2306, "homeTeam": "Kansas State", "homePoints": 0, "awayId": 142, "awayTeam": "Missouri", "awayPoints": 32, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "1962-10-13", "homeId": 2509, "homeTeam": "Purdue", "homePoints": 7, "awayId": 193, "awayTeam": "Miami (OH)", "awayPoints": 10, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1962-10-19", "homeId": 2390, "homeTeam": "Miami", "homePoints": 28, "awayId": 120, "awayTeam": "Maryland", "awayPoints": 24, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1962-10-20", "homeId": 2, "homeTeam": "Auburn", "homePoints": 17, "awayId": 59, "awayTeam": "Georgia Tech", "awayPoints": 14, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1962-10-20", "homeId": 24, "homeTeam": "Stanford", "homePoints": 0, "awayId": 264, "awayTeam": "Washington", "awayPoints": 14, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1962-10-20", "homeId": 30, "homeTeam": "USC", "homePoints": 32, "awayId": 25, "awayTeam": "California", "awayPoints": 6, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1962-10-20", "homeId": 87, "homeTeam": "Notre Dame", "homePoints": 7, "awayId": 127, "awayTeam": "Michigan State", "awayPoints": 31, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1962-10-20", "homeId": 96, "homeTeam": "Kentucky", "homePoints": 0, "awayId": 99, "awayTeam": "LSU", "awayPoints": 7, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1962-10-20", "homeId": 135, "homeTeam": "Minnesota", "homePoints": 17, "awayId": 356, "awayTeam": "Illinois", "awayPoints": 0, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1962-10-20", "homeId": 142, "homeTeam": "Missouri", "homePoints": 23, "awayId": 197, "awayTeam": "Oklahoma State", "awayPoints": 6, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1962-10-20", "homeId": 145, "homeTeam": "Ole Miss", "homePoints": 21, "awayId": 2655, "awayTeam": "Tulane", "awayPoints": 0, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1962-10-20", "homeId": 194, "homeTeam": "Ohio State", "homePoints": 14, "awayId": 77, "awayTeam": "Northwestern", "awayPoints": 18, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1962-10-20", "homeId": 213, "homeTeam": "Penn State", "homePoints": 20, "awayId": 183, "awayTeam": "Syracuse", "awayPoints": 19, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1962-10-20", "homeId": 228, "homeTeam": "Clemson", "homePoints": 0, "awayId": 150, "awayTeam": "Duke", "awayPoints": 16, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1962-10-20", "homeId": 251, "homeTeam": "Texas", "homePoints": 7, "awayId": 8, "awayTeam": "Arkansas", "awayPoints": 3, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1962-10-20", "homeId": 275, "homeTeam": "Wisconsin", "homePoints": 42, "awayId": 2294, "awayTeam": "Iowa", "awayPoints": 14, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1962-10-20", "homeId": 349, "homeTeam": "Army", "homePoints": 20, "awayId": 259, "awayTeam": "Virginia Tech", "awayPoints": 12, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1962-10-20", "homeId": 2305, "homeTeam": "Kansas", "homePoints": 7, "awayId": 201, "awayTeam": "Oklahoma", "awayPoints": 13, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1962-10-20", "homeId": 2509, "homeTeam": "Purdue", "homePoints": 37, "awayId": 130, "awayTeam": "Michigan", "awayPoints": 0, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1962-10-20", "homeId": 2633, "homeTeam": "Tennessee", "homePoints": 7, "awayId": 333, "awayTeam": "Alabama", "awayPoints": 27, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1962-10-27", "homeId": 8, "homeTeam": "Arkansas", "homePoints": 49, "awayId": 2810, "awayTeam": "Hardin Simmons", "awayPoints": 7, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1962-10-27", "homeId": 25, "homeTeam": "California", "homePoints": 21, "awayId": 213, "awayTeam": "Penn State", "awayPoints": 23, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1962-10-27", "homeId": 59, "homeTeam": "Georgia Tech", "homePoints": 42, "awayId": 2655, "awayTeam": "Tulane", "awayPoints": 12, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1962-10-27", "homeId": 77, "homeTeam": "Northwestern", "homePoints": 35, "awayId": 87, "awayTeam": "Notre Dame", "awayPoints": 6, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1962-10-27", "homeId": 84, "homeTeam": "Indiana", "homePoints": 8, "awayId": 127, "awayTeam": "Michigan State", "awayPoints": 26, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1962-10-27", "homeId": 99, "homeTeam": "LSU", "homePoints": 23, "awayId": 57, "awayTeam": "Florida", "awayPoints": 0, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1962-10-27", "homeId": 130, "homeTeam": "Michigan", "homePoints": 0, "awayId": 135, "awayTeam": "Minnesota", "awayPoints": 17, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1962-10-27", "homeId": 142, "homeTeam": "Missouri", "homePoints": 21, "awayId": 66, "awayTeam": "Iowa State", "awayPoints": 6, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1962-10-27", "homeId": 145, "homeTeam": "Ole Miss", "homePoints": 35, "awayId": 238, "awayTeam": "Vanderbilt", "awayPoints": 0, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1962-10-27", "homeId": 150, "homeTeam": "Duke", "homePoints": 21, "awayId": 152, "awayTeam": "NC State", "awayPoints": 14, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1962-10-27", "homeId": 194, "homeTeam": "Ohio State", "homePoints": 14, "awayId": 275, "awayTeam": "Wisconsin", "awayPoints": 7, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1962-10-27", "homeId": 201, "homeTeam": "Oklahoma", "homePoints": 47, "awayId": 2306, "awayTeam": "Kansas State", "awayPoints": 0, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1962-10-27", "homeId": 228, "homeTeam": "Clemson", "homePoints": 14, "awayId": 2, "awayTeam": "Auburn", "awayPoints": 17, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1962-10-27", "homeId": 251, "homeTeam": "Texas", "homePoints": 14, "awayId": 242, "awayTeam": "Rice", "awayPoints": 14, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1962-10-27", "homeId": 333, "homeTeam": "Alabama", "homePoints": 35, "awayId": 202, "awayTeam": "Tulsa", "awayPoints": 6, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1962-10-27", "homeId": 356, "homeTeam": "Illinois", "homePoints": 16, "awayId": 30, "awayTeam": "USC", "awayPoints": 28, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1962-10-27", "homeId": 2005, "homeTeam": "Air Force", "homePoints": 3, "awayId": 2390, "awayTeam": "Miami", "awayPoints": 21, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1962-10-27", "homeId": 2294, "homeTeam": "Iowa", "homePoints": 3, "awayId": 2509, "awayTeam": "Purdue", "awayPoints": 26, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1962-10-27", "homeId": 2483, "homeTeam": "Oregon", "homePoints": 21, "awayId": 264, "awayTeam": "Washington", "awayPoints": 21, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1962-10-27", "homeId": 1000025, "homeTeam": "George Washington", "homePoints": 0, "awayId": 349, "awayTeam": "Army", "awayPoints": 14, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1962-11-02", "homeId": 2390, "homeTeam": "Miami", "homePoints": 25, "awayId": 96, "awayTeam": "Kentucky", "awayPoints": 17, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1962-11-03", "homeId": 30, "homeTeam": "USC", "homePoints": 14, "awayId": 264, "awayTeam": "Washington", "awayPoints": 0, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1962-11-03", "homeId": 38, "homeTeam": "Colorado", "homePoints": 0, "awayId": 201, "awayTeam": "Oklahoma", "awayPoints": 62, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1962-11-03", "homeId": 57, "homeTeam": "Florida", "homePoints": 22, "awayId": 2, "awayTeam": "Auburn", "awayPoints": 3, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1962-11-03", "homeId": 84, "homeTeam": "Indiana", "homePoints": 21, "awayId": 77, "awayTeam": "Northwestern", "awayPoints": 26, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1962-11-03", "homeId": 99, "homeTeam": "LSU", "homePoints": 7, "awayId": 145, "awayTeam": "Ole Miss", "awayPoints": 15, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1962-11-03", "homeId": 127, "homeTeam": "Michigan State", "homePoints": 7, "awayId": 135, "awayTeam": "Minnesota", "awayPoints": 28, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1962-11-03", "homeId": 130, "homeTeam": "Michigan", "homePoints": 12, "awayId": 275, "awayTeam": "Wisconsin", "awayPoints": 34, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1962-11-03", "homeId": 150, "homeTeam": "Duke", "homePoints": 9, "awayId": 59, "awayTeam": "Georgia Tech", "awayPoints": 20, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1962-11-03", "homeId": 158, "homeTeam": "Nebraska", "homePoints": 7, "awayId": 142, "awayTeam": "Missouri", "awayPoints": 16, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1962-11-03", "homeId": 213, "homeTeam": "Penn State", "homePoints": 23, "awayId": 120, "awayTeam": "Maryland", "awayPoints": 7, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1962-11-03", "homeId": 245, "homeTeam": "Texas A&M", "homePoints": 7, "awayId": 8, "awayTeam": "Arkansas", "awayPoints": 17, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1962-11-03", "homeId": 251, "homeTeam": "Texas", "homePoints": 6, "awayId": 2567, "awayTeam": "SMU", "awayPoints": 0, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1962-11-03", "homeId": 344, "homeTeam": "Mississippi State", "homePoints": 0, "awayId": 333, "awayTeam": "Alabama", "awayPoints": 20, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1962-11-03", "homeId": 2294, "homeTeam": "Iowa", "homePoints": 28, "awayId": 194, "awayTeam": "Ohio State", "awayPoints": 14, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1962-11-03", "homeId": 2509, "homeTeam": "Purdue", "homePoints": 10, "awayId": 356, "awayTeam": "Illinois", "awayPoints": 14, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1962-11-03", "homeId": 1000010, "homeTeam": "Boston University", "homePoints": 0, "awayId": 349, "awayTeam": "Army", "awayPoints": 26, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1962-11-10", "homeId": 2, "homeTeam": "Auburn", "homePoints": 9, "awayId": 344, "awayTeam": "Mississippi State", "awayPoints": 3, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1962-11-10", "homeId": 8, "homeTeam": "Arkansas", "homePoints": 28, "awayId": 242, "awayTeam": "Rice", "awayPoints": 14, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1962-11-10", "homeId": 24, "homeTeam": "Stanford", "homePoints": 14, "awayId": 30, "awayTeam": "USC", "awayPoints": 39, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1962-11-10", "homeId": 52, "homeTeam": "Florida State", "homePoints": 14, "awayId": 59, "awayTeam": "Georgia Tech", "awayPoints": 14, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1962-11-10", "homeId": 66, "homeTeam": "Iowa State", "homePoints": 0, "awayId": 201, "awayTeam": "Oklahoma", "awayPoints": 41, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1962-11-10", "homeId": 99, "homeTeam": "LSU", "homePoints": 5, "awayId": 2628, "awayTeam": "TCU", "awayPoints": 0, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1962-11-10", "homeId": 127, "homeTeam": "Michigan State", "homePoints": 9, "awayId": 2509, "awayTeam": "Purdue", "awayPoints": 17, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1962-11-10", "homeId": 135, "homeTeam": "Minnesota", "homePoints": 10, "awayId": 2294, "awayTeam": "Iowa", "awayPoints": 0, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1962-11-10", "homeId": 142, "homeTeam": "Missouri", "homePoints": 57, "awayId": 38, "awayTeam": "Colorado", "awayPoints": 0, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1962-11-10", "homeId": 145, "homeTeam": "Ole Miss", "homePoints": 52, "awayId": 236, "awayTeam": "Chattanooga", "awayPoints": 7, "neutral": false, "awayDivision": "ii/iii" },
+    { "week": 9, "seasonType": "regular", "date": "1962-11-10", "homeId": 150, "homeTeam": "Duke", "homePoints": 10, "awayId": 120, "awayTeam": "Maryland", "awayPoints": 7, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1962-11-10", "homeId": 194, "homeTeam": "Ohio State", "homePoints": 10, "awayId": 84, "awayTeam": "Indiana", "awayPoints": 7, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1962-11-10", "homeId": 213, "homeTeam": "Penn State", "homePoints": 34, "awayId": 277, "awayTeam": "West Virginia", "awayPoints": 6, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1962-11-10", "homeId": 239, "homeTeam": "Baylor", "homePoints": 12, "awayId": 251, "awayTeam": "Texas", "awayPoints": 27, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1962-11-10", "homeId": 264, "homeTeam": "Washington", "homePoints": 27, "awayId": 25, "awayTeam": "California", "awayPoints": 0, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1962-11-10", "homeId": 275, "homeTeam": "Wisconsin", "homePoints": 37, "awayId": 77, "awayTeam": "Northwestern", "awayPoints": 6, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1962-11-10", "homeId": 333, "homeTeam": "Alabama", "homePoints": 36, "awayId": 2390, "awayTeam": "Miami", "awayPoints": 3, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1962-11-10", "homeId": 349, "homeTeam": "Army", "homePoints": 7, "awayId": 197, "awayTeam": "Oklahoma State", "awayPoints": 12, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1962-11-17", "homeId": 2, "homeTeam": "Auburn", "homePoints": 21, "awayId": 61, "awayTeam": "Georgia", "awayPoints": 30, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1962-11-17", "homeId": 8, "homeTeam": "Arkansas", "homePoints": 9, "awayId": 2567, "awayTeam": "SMU", "awayPoints": 7, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1962-11-17", "homeId": 30, "homeTeam": "USC", "homePoints": 13, "awayId": 2426, "awayTeam": "Navy", "awayPoints": 6, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1962-11-17", "homeId": 59, "homeTeam": "Georgia Tech", "homePoints": 7, "awayId": 333, "awayTeam": "Alabama", "awayPoints": 6, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1962-11-17", "homeId": 77, "homeTeam": "Northwestern", "homePoints": 7, "awayId": 127, "awayTeam": "Michigan State", "awayPoints": 31, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1962-11-17", "homeId": 107, "homeTeam": "Holy Cross", "homePoints": 20, "awayId": 213, "awayTeam": "Penn State", "awayPoints": 48, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1962-11-17", "homeId": 135, "homeTeam": "Minnesota", "homePoints": 7, "awayId": 2509, "awayTeam": "Purdue", "awayPoints": 6, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1962-11-17", "homeId": 154, "homeTeam": "Wake Forest", "homePoints": 0, "awayId": 150, "awayTeam": "Duke", "awayPoints": 50, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1962-11-17", "homeId": 194, "homeTeam": "Ohio State", "homePoints": 26, "awayId": 2483, "awayTeam": "Oregon", "awayPoints": 7, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1962-11-17", "homeId": 201, "homeTeam": "Oklahoma", "homePoints": 13, "awayId": 142, "awayTeam": "Missouri", "awayPoints": 0, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1962-11-17", "homeId": 264, "homeTeam": "Washington", "homePoints": 30, "awayId": 26, "awayTeam": "UCLA", "awayPoints": 0, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1962-11-17", "homeId": 344, "homeTeam": "Mississippi State", "homePoints": 0, "awayId": 99, "awayTeam": "LSU", "awayPoints": 28, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1962-11-17", "homeId": 349, "homeTeam": "Army", "homePoints": 6, "awayId": 221, "awayTeam": "Pittsburgh", "awayPoints": 7, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1962-11-17", "homeId": 356, "homeTeam": "Illinois", "homePoints": 6, "awayId": 275, "awayTeam": "Wisconsin", "awayPoints": 35, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1962-11-17", "homeId": 2628, "homeTeam": "TCU", "homePoints": 0, "awayId": 251, "awayTeam": "Texas", "awayPoints": 14, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1962-11-17", "homeId": 2633, "homeTeam": "Tennessee", "homePoints": 6, "awayId": 145, "awayTeam": "Ole Miss", "awayPoints": 19, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "1962-11-22", "homeId": 251, "homeTeam": "Texas", "homePoints": 13, "awayId": 245, "awayTeam": "Texas A&M", "awayPoints": 3, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "1962-11-23", "homeId": 2390, "homeTeam": "Miami", "homePoints": 7, "awayId": 77, "awayTeam": "Northwestern", "awayPoints": 29, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "1962-11-24", "homeId": 26, "homeTeam": "UCLA", "homePoints": 3, "awayId": 30, "awayTeam": "USC", "awayPoints": 14, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "1962-11-24", "homeId": 52, "homeTeam": "Florida State", "homePoints": 14, "awayId": 2, "awayTeam": "Auburn", "awayPoints": 14, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "1962-11-24", "homeId": 153, "homeTeam": "North Carolina", "homePoints": 14, "awayId": 150, "awayTeam": "Duke", "awayPoints": 16, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "1962-11-24", "homeId": 194, "homeTeam": "Ohio State", "homePoints": 28, "awayId": 130, "awayTeam": "Michigan", "awayPoints": 0, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "1962-11-24", "homeId": 201, "homeTeam": "Oklahoma", "homePoints": 34, "awayId": 158, "awayTeam": "Nebraska", "awayPoints": 6, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "1962-11-24", "homeId": 221, "homeTeam": "Pittsburgh", "homePoints": 0, "awayId": 213, "awayTeam": "Penn State", "awayPoints": 16, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "1962-11-24", "homeId": 265, "homeTeam": "Washington State", "homePoints": 21, "awayId": 264, "awayTeam": "Washington", "awayPoints": 26, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "1962-11-24", "homeId": 275, "homeTeam": "Wisconsin", "homePoints": 14, "awayId": 135, "awayTeam": "Minnesota", "awayPoints": 9, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "1962-11-24", "homeId": 356, "homeTeam": "Illinois", "homePoints": 7, "awayId": 127, "awayTeam": "Michigan State", "awayPoints": 6, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "1962-11-24", "homeId": 2305, "homeTeam": "Kansas", "homePoints": 3, "awayId": 142, "awayTeam": "Missouri", "awayPoints": 3, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "1962-11-24", "homeId": 2509, "homeTeam": "Purdue", "homePoints": 7, "awayId": 84, "awayTeam": "Indiana", "awayPoints": 12, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "1962-11-24", "homeId": 2641, "homeTeam": "Texas Tech", "homePoints": 0, "awayId": 8, "awayTeam": "Arkansas", "awayPoints": 34, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "1962-11-24", "homeId": 2655, "homeTeam": "Tulane", "homePoints": 3, "awayId": 99, "awayTeam": "LSU", "awayPoints": 38, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "1962-12-01", "homeId": 30, "homeTeam": "USC", "homePoints": 25, "awayId": 87, "awayTeam": "Notre Dame", "awayPoints": 0, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "1962-12-01", "homeId": 61, "homeTeam": "Georgia", "homePoints": 6, "awayId": 59, "awayTeam": "Georgia Tech", "awayPoints": 37, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "1962-12-01", "homeId": 145, "homeTeam": "Ole Miss", "homePoints": 13, "awayId": 344, "awayTeam": "Mississippi State", "awayPoints": 6, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "1962-12-01", "homeId": 197, "homeTeam": "Oklahoma State", "homePoints": 6, "awayId": 201, "awayTeam": "Oklahoma", "awayPoints": 37, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "1962-12-01", "homeId": 333, "homeTeam": "Alabama", "homePoints": 38, "awayId": 2, "awayTeam": "Auburn", "awayPoints": 0, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "1962-12-01", "homeId": 2390, "homeTeam": "Miami", "homePoints": 17, "awayId": 57, "awayTeam": "Florida", "awayPoints": 15, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "1962-12-01", "homeId": 2426, "homeTeam": "Navy", "homePoints": 34, "awayId": 349, "awayTeam": "Army", "awayPoints": 14, "neutral": false },
+    { "week": 1, "seasonType": "postseason", "date": "1962-12-15", "homeId": 158, "homeTeam": "Nebraska", "homePoints": 36, "awayId": 2390, "awayTeam": "Miami", "awayPoints": 34, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "1962-12-22", "homeId": 142, "homeTeam": "Missouri", "homePoints": 14, "awayId": 59, "awayTeam": "Georgia Tech", "awayPoints": 10, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "1962-12-29", "homeId": 57, "homeTeam": "Florida", "homePoints": 17, "awayId": 213, "awayTeam": "Penn State", "awayPoints": 7, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "1963-01-01", "homeId": 30, "homeTeam": "USC", "homePoints": 42, "awayId": 275, "awayTeam": "Wisconsin", "awayPoints": 37, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "1963-01-01", "homeId": 99, "homeTeam": "LSU", "homePoints": 13, "awayId": 251, "awayTeam": "Texas", "awayPoints": 0, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "1963-01-01", "homeId": 145, "homeTeam": "Ole Miss", "homePoints": 17, "awayId": 8, "awayTeam": "Arkansas", "awayPoints": 13, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "1963-01-01", "homeId": 333, "homeTeam": "Alabama", "homePoints": 17, "awayId": 201, "awayTeam": "Oklahoma", "awayPoints": 0, "neutral": true, "event": "Bowl game" }
+  ]
 }

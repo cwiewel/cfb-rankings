@@ -428,6 +428,7 @@ function SeasonExplorer({ index, teams, hashContext, active, urlVersion }: Seaso
             renderTooltip={(hover) => (
               <PollTooltip
                 hover={hover}
+                season={season!}
                 poll={poll}
                 pollName={pollName}
                 seriesById={seriesById}
@@ -439,6 +440,7 @@ function SeasonExplorer({ index, teams, hashContext, active, urlVersion }: Seaso
           />
           {focusedWeek != null && (
             <WeekMovers
+              season={season!}
               poll={poll}
               column={focusedWeek}
               bounds={weekBounds}
@@ -449,6 +451,7 @@ function SeasonExplorer({ index, teams, hashContext, active, urlVersion }: Seaso
             />
           )}
           <SeasonNotes
+            season={season!}
             poll={poll}
             start={start}
             end={end}

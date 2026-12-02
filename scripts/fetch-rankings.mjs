@@ -4,7 +4,8 @@
  * normalized static JSON for the front end. The browser never calls CFBD.
  *
  * Two stages:
- *   1. fetch     -> data/raw/rankings/{year}.json, data/raw/teams.json (gitignored cache)
+ *   1. fetch     -> data/raw/rankings/{year}.json, data/raw/games/{year}.json,
+ *                   data/raw/teams.json (gitignored cache)
  *   2. normalize -> public/data/seasons/{year}.json, public/data/teams.json, public/data/index.json,
  *                   public/data/history.json (final ranks by season, for the multi-season view)
  *
@@ -21,6 +22,8 @@
  *
  * Seasons that already have a raw cache or a public season file are skipped
  * unless --force. The current season is always refetched (it is in progress).
+ * Games (/games, one call per season) are fetched the same way, and stored in
+ * each season file with the game weeks each poll release reflects.
  *
  * Reads CFBD_API_KEY from the environment, or from .env at the repo root.
  * See DATA_NOTES.md for the API quirks handled here.
@@ -33,6 +36,7 @@ import { fileURLToPath } from 'node:url';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const RAW_RANKINGS_DIR = path.join(ROOT, 'data/raw/rankings');
 const RAW_TEAMS_PATH = path.join(ROOT, 'data/raw/teams.json');
+const RAW_GAMES_DIR = path.join(ROOT, 'data/raw/games');
 const OUT_DIR = path.join(ROOT, 'public/data');
 const OUT_SEASONS_DIR = path.join(OUT_DIR, 'seasons');
 
@@ -105,6 +109,7 @@ function range(from, to) {
 
 const rawSeasonPath = (year) => path.join(RAW_RANKINGS_DIR, `${year}.json`);
 const outSeasonPath = (year) => path.join(OUT_SEASONS_DIR, `${year}.json`);
+const rawGamesPath = (year) => path.join(RAW_GAMES_DIR, `${year}.json`);
 
 function readJson(file) {
   return JSON.parse(fs.readFileSync(file, 'utf8'));
@@ -177,6 +182,133 @@ function createClient() {
   }
 
   return { get, state };
+}
+
+// ---------------------------------------------------------------------------
+// Games
+
+/**
+ * Order of game weeks within a season: regular week w is w, postseason week w
+ * is POSTSEASON_GAMES + w. A release's `gamesThrough` uses the same scale.
+ */
+const POSTSEASON_GAMES = 100;
+/** gamesThrough for a release that reflects every regular-season game but no bowls. */
+const THROUGH_REGULAR = POSTSEASON_GAMES - 1;
+/** gamesThrough for a release that reflects every game, bowls included. */
+const THROUGH_ALL = 999;
+/** The AP's final poll came out after the bowls only in 1965 and from 1968 on. */
+const apFinalAfterBowls = (year) => year === 1965 || year >= 1968;
+
+const gameKey = (g) => (g.seasonType === 'postseason' ? POSTSEASON_GAMES + g.week : g.week);
+const lowerDivision = (c) => (c && c !== 'fbs' ? c : undefined);
+
+/** Completed games involving a team ranked in any poll this season, oldest first, in a compact shape. */
+function compactGames(rawGames, rankedIds) {
+  return rawGames
+    .filter((g) => g.homePoints != null && g.awayPoints != null && (rankedIds.has(g.homeId) || rankedIds.has(g.awayId)))
+    .map((g) => {
+      const out = {
+        week: g.week,
+        seasonType: g.seasonType,
+        date: g.startDate ? g.startDate.slice(0, 10) : null,
+        homeId: g.homeId,
+        homeTeam: g.homeTeam,
+        homePoints: g.homePoints,
+        awayId: g.awayId,
+        awayTeam: g.awayTeam,
+        awayPoints: g.awayPoints,
+        neutral: Boolean(g.neutralSite),
+      };
+      // Postseason games say what they were. Bowl names in the data carry
+      // sponsors and vary by year, so only playoff games are named.
+      if (g.seasonType === 'postseason') {
+        const p = g.playoff;
+        out.event = p ? `CFP ${p.roundName}${p.bowlName ? ` (${p.bowlName})` : ''}` : 'Bowl game';
+      }
+      // Only lower divisions are noted ("App State (FCS)"); FBS and unknown are left out.
+      if (lowerDivision(g.homeClassification)) out.homeDivision = g.homeClassification;
+      if (lowerDivision(g.awayClassification)) out.awayDivision = g.awayClassification;
+      return out;
+    })
+    .sort((a, b) => gameKey(a) - gameKey(b) || (a.date ?? '').localeCompare(b.date ?? '') || a.homeId - b.homeId);
+}
+
+/**
+ * How far a poll's week numbers run ahead of the game weeks they reflect:
+ * regular-season poll "Week w" reflects games through game week w - offset.
+ * Modern seasons use 1 (poll Week 2 follows game week 1); older seasons,
+ * where the AP poll started mid-season, are offset differently. Picks the
+ * offset under which ranked teams that lost most often dropped in the next
+ * poll, among offsets that cover at least half of the losses.
+ */
+function detectGameOffset(releases, games) {
+  const results = [];
+  for (let k = -15; k <= 3; k++) {
+    let losses = 0;
+    let dropped = 0;
+    for (let i = 1; i < releases.length; i++) {
+      const r = releases[i];
+      const p = releases[i - 1];
+      if (r.seasonType !== 'regular' || p.seasonType !== 'regular') continue;
+      const before = new Map(p.ranks.map((e) => [e.teamId, e.rank]));
+      const after = new Map(r.ranks.map((e) => [e.teamId, e.rank]));
+      for (const g of games) {
+        if (g.seasonType !== 'regular' || g.week <= p.week - k || g.week > r.week - k) continue;
+        for (const [id, pts, opp] of [
+          [g.homeId, g.homePoints, g.awayPoints],
+          [g.awayId, g.awayPoints, g.homePoints],
+        ]) {
+          if (pts >= opp || !before.has(id)) continue;
+          losses++;
+          if ((after.get(id) ?? Infinity) > before.get(id)) dropped++;
+        }
+      }
+    }
+    results.push({ k, losses, rate: losses ? dropped / losses : 0 });
+  }
+  const most = Math.max(0, ...results.map((r) => r.losses));
+  const eligible = results.filter((r) => r.losses >= Math.max(3, most / 2));
+  if (!eligible.length) return { offset: 1, rate: null };
+  eligible.sort((a, b) => b.rate - a.rate || Math.abs(a.k - 1) - Math.abs(b.k - 1));
+  return { offset: eligible[0].k, rate: eligible[0].rate };
+}
+
+/**
+ * Adds the season's games and, on each release, `gamesThrough`: the last game
+ * week (see gameKey) the release reflects. The games since the previous
+ * release are those with gameKey in (previous gamesThrough, gamesThrough].
+ */
+function attachGames(year, season, games, warn) {
+  season.games = games;
+  for (const [key, poll] of Object.entries(season.polls)) {
+    const { offset, rate } = detectGameOffset(poll.releases, games);
+    if (rate !== null && rate < 0.8) warn(year, `${key}: game-week match is weak (${Math.round(rate * 100)}% of ranked losers dropped)`);
+    poll.gameWeekOffset = offset;
+    let last = -Infinity;
+    for (const r of poll.releases) {
+      if (r.seasonType === 'regular') r.gamesThrough = Math.max(0, r.week - offset);
+      else if (key === 'cfp') r.gamesThrough = THROUGH_REGULAR; // selection day, before the bowls
+      else if (key === 'ap' && !apFinalAfterBowls(year)) r.gamesThrough = THROUGH_REGULAR;
+      else r.gamesThrough = THROUGH_ALL;
+      if (r.gamesThrough < last) warn(year, `${key} ${r.label}: gamesThrough goes backwards`);
+      last = r.gamesThrough;
+    }
+  }
+}
+
+/** Wins, losses, and ties in games through `through` (a gameKey). */
+function recordThrough(games, teamId, through) {
+  const rec = { wins: 0, losses: 0, ties: 0 };
+  for (const g of games) {
+    if (gameKey(g) > through) continue;
+    const home = g.homeId === teamId;
+    if (!home && g.awayId !== teamId) continue;
+    const [us, them] = home ? [g.homePoints, g.awayPoints] : [g.awayPoints, g.homePoints];
+    if (us > them) rec.wins++;
+    else if (us < them) rec.losses++;
+    else rec.ties++;
+  }
+  return rec;
 }
 
 // ---------------------------------------------------------------------------
@@ -375,10 +507,18 @@ function buildHistory(seasonFiles, index) {
       const first = releases[0];
       const last = releases.at(-1);
       const firstRank = new Map(first.ranks.map((e) => [e.teamId, e.rank]));
-      const ranks = last.ranks.map((e) => ({ teamId: e.teamId, rank: e.rank, tied: e.tied, firstRank: firstRank.get(e.teamId) ?? null }));
+      // Record through the season's last release, when the season has games.
+      const record = (teamId) => (s.games && last.gamesThrough != null ? recordThrough(s.games, teamId, last.gamesThrough) : {});
+      const ranks = last.ranks.map((e) => ({
+        teamId: e.teamId,
+        rank: e.rank,
+        tied: e.tied,
+        firstRank: firstRank.get(e.teamId) ?? null,
+        ...record(e.teamId),
+      }));
       const inLast = new Set(last.ranks.map((e) => e.teamId));
       for (const e of first.ranks) {
-        if (!inLast.has(e.teamId)) ranks.push({ teamId: e.teamId, rank: null, tied: false, firstRank: e.rank });
+        if (!inLast.has(e.teamId)) ranks.push({ teamId: e.teamId, rank: null, tied: false, firstRank: e.rank, ...record(e.teamId) });
       }
       polls[key].push({
         year: s.year,
@@ -451,6 +591,15 @@ async function main() {
       fetched++;
       console.log(`${data.length} snapshots (${client.state.remaining ?? '?'} calls left)`);
     }
+    for (const year of years) {
+      const out = fs.existsSync(outSeasonPath(year)) ? readJson(outSeasonPath(year)) : null;
+      const cached = fs.existsSync(rawGamesPath(year)) || Boolean(out?.games);
+      if (cached && !opts.force && year !== cur) continue;
+      process.stdout.write(`fetch  ${year} games ... `);
+      const data = await client.get(`/games?year=${year}&seasonType=both`);
+      writeRaw(rawGamesPath(year), data);
+      console.log(`${data.length} games (${client.state.remaining ?? '?'} calls left)`);
+    }
     if (opts.teams || !fs.existsSync(RAW_TEAMS_PATH)) await fetchTeams();
   }
 
@@ -464,6 +613,13 @@ async function main() {
       warn(year, 'no AP, Coaches, or CFP polls; no season file written');
       continue;
     }
+    // Games come from the raw cache, or else from the season file already on
+    // disk (CI has no raw cache for past seasons).
+    const rankedIds = new Set(Object.values(season.polls).flatMap((p) => p.releases.flatMap((r) => r.ranks.map((e) => e.teamId))));
+    const previous = fs.existsSync(outSeasonPath(year)) ? readJson(outSeasonPath(year)) : null;
+    const games = fs.existsSync(rawGamesPath(year)) ? compactGames(readJson(rawGamesPath(year)), rankedIds) : previous?.games;
+    if (games) attachGames(year, season, games, warn);
+    else warn(year, 'no games cached; season file written without games');
     if (writeOutput(outSeasonPath(year), season)) written++;
     else unchanged++;
   }

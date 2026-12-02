@@ -23,17 +23,48 @@ export interface Release {
   /** 10, 20, or 25 depending on the era. */
   pollSize: number;
   ranks: RankEntry[];
+  /**
+   * Last game week this release reflects, on the gameKey scale (regular week w
+   * = w, postseason week w = 100 + w; 99 = all regular games, 999 = all games).
+   * The games since the previous release are those after its gamesThrough, up
+   * to this one. Absent when the season has no game data.
+   */
+  gamesThrough?: number;
 }
 
 export interface Poll {
   hasPoints: boolean;
   hasFirstPlaceVotes: boolean;
   releases: Release[];
+  /** Poll "Week w" reflects games through game week w - gameWeekOffset (1 in modern seasons). */
+  gameWeekOffset?: number;
+}
+
+/** A completed game involving a team ranked in some poll that season. */
+export interface Game {
+  week: number;
+  seasonType: 'regular' | 'postseason';
+  /** YYYY-MM-DD, or null if unknown. */
+  date: string | null;
+  homeId: number;
+  homeTeam: string;
+  homePoints: number;
+  awayId: number;
+  awayTeam: string;
+  awayPoints: number;
+  neutral: boolean;
+  /** Postseason only: "Bowl game", or the playoff round, e.g. "CFP Semifinal (Peach Bowl)". */
+  event?: string;
+  /** Set only for lower divisions: 'fcs', 'ii', 'iii', or 'ii/iii'. */
+  homeDivision?: string;
+  awayDivision?: string;
 }
 
 export interface Season {
   year: number;
   polls: Partial<Record<PollKey, Poll>>;
+  /** Oldest first. Absent if the season has no game data. */
+  games?: Game[];
 }
 
 export interface Team {
@@ -68,6 +99,10 @@ export interface HistoryEntry {
   tied: boolean;
   /** Rank in the season's first release (Preseason, or Week 1 before 1950), or null. */
   firstRank: number | null;
+  /** Record through the season's last release, when the season has game data. */
+  wins?: number;
+  losses?: number;
+  ties?: number;
 }
 
 export interface HistorySeason {

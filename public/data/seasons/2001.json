@@ -39,7 +39,8 @@
             { "teamId": 194, "rank": 23, "tied": false, "points": null, "firstPlaceVotes": 0, "conference": "Big Ten" },
             { "teamId": 36, "rank": 24, "tied": false, "points": null, "firstPlaceVotes": 0, "conference": "Mountain West" },
             { "teamId": 333, "rank": 25, "tied": false, "points": null, "firstPlaceVotes": 0, "conference": "SEC" }
-          ]
+          ],
+          "gamesThrough": 0
         },
         {
           "index": 1,
@@ -75,7 +76,8 @@
             { "teamId": 194, "rank": 23, "tied": false, "points": null, "firstPlaceVotes": 0, "conference": "Big Ten" },
             { "teamId": 36, "rank": 24, "tied": false, "points": null, "firstPlaceVotes": 0, "conference": "Mountain West" },
             { "teamId": 333, "rank": 25, "tied": false, "points": null, "firstPlaceVotes": 0, "conference": "SEC" }
-          ]
+          ],
+          "gamesThrough": 1
         },
         {
           "index": 2,
@@ -111,7 +113,8 @@
             { "teamId": 275, "rank": 23, "tied": false, "points": null, "firstPlaceVotes": 0, "conference": "Big Ten" },
             { "teamId": 194, "rank": 24, "tied": false, "points": null, "firstPlaceVotes": 0, "conference": "Big Ten" },
             { "teamId": 61, "rank": 25, "tied": false, "points": null, "firstPlaceVotes": 0, "conference": "SEC" }
-          ]
+          ],
+          "gamesThrough": 2
         },
         {
           "index": 3,
@@ -147,7 +150,8 @@
             { "teamId": 127, "rank": 23, "tied": false, "points": null, "firstPlaceVotes": 0, "conference": "Big Ten" },
             { "teamId": 2509, "rank": 24, "tied": false, "points": null, "firstPlaceVotes": 0, "conference": "Big Ten" },
             { "teamId": 2649, "rank": 25, "tied": false, "points": null, "firstPlaceVotes": 0, "conference": "Mid-American" }
-          ]
+          ],
+          "gamesThrough": 5
         },
         {
           "index": 4,
@@ -183,7 +187,8 @@
             { "teamId": 2649, "rank": 23, "tied": false, "points": null, "firstPlaceVotes": 0, "conference": "Mid-American" },
             { "teamId": 245, "rank": 24, "tied": false, "points": null, "firstPlaceVotes": 0, "conference": "Big 12" },
             { "teamId": 120, "rank": 25, "tied": false, "points": null, "firstPlaceVotes": 0, "conference": "ACC" }
-          ]
+          ],
+          "gamesThrough": 6
         },
         {
           "index": 5,
@@ -219,7 +224,8 @@
             { "teamId": 24, "rank": 23, "tied": false, "points": null, "firstPlaceVotes": 0, "conference": "Pac-10" },
             { "teamId": 2306, "rank": 24, "tied": false, "points": null, "firstPlaceVotes": 0, "conference": "Big 12" },
             { "teamId": 245, "rank": 25, "tied": false, "points": null, "firstPlaceVotes": 0, "conference": "Big 12" }
-          ]
+          ],
+          "gamesThrough": 7
         },
         {
           "index": 6,
@@ -255,7 +261,8 @@
             { "teamId": 153, "rank": 23, "tied": false, "points": null, "firstPlaceVotes": 0, "conference": "ACC" },
             { "teamId": 2509, "rank": 24, "tied": false, "points": null, "firstPlaceVotes": 0, "conference": "Big Ten" },
             { "teamId": 38, "rank": 25, "tied": false, "points": null, "firstPlaceVotes": 0, "conference": "Big 12" }
-          ]
+          ],
+          "gamesThrough": 9
         },
         {
           "index": 7,
@@ -291,7 +298,8 @@
             { "teamId": 59, "rank": 23, "tied": false, "points": null, "firstPlaceVotes": 0, "conference": "ACC" },
             { "teamId": 245, "rank": 24, "tied": false, "points": null, "firstPlaceVotes": 0, "conference": "Big 12" },
             { "teamId": 38, "rank": 25, "tied": false, "points": null, "firstPlaceVotes": 0, "conference": "Big 12" }
-          ]
+          ],
+          "gamesThrough": 10
         },
         {
           "index": 8,
@@ -327,7 +335,8 @@
             { "teamId": 259, "rank": 23, "tied": false, "points": null, "firstPlaceVotes": 0, "conference": "Big East" },
             { "teamId": 2, "rank": 24, "tied": false, "points": null, "firstPlaceVotes": 0, "conference": "SEC" },
             { "teamId": 97, "rank": 25, "tied": false, "points": null, "firstPlaceVotes": 0, "conference": "Conference USA" }
-          ]
+          ],
+          "gamesThrough": 11
         },
         {
           "index": 9,
@@ -363,7 +372,8 @@
             { "teamId": 61, "rank": 23, "tied": false, "points": null, "firstPlaceVotes": 0, "conference": "SEC" },
             { "teamId": 276, "rank": 24, "tied": false, "points": null, "firstPlaceVotes": 0, "conference": "Mid-American" },
             { "teamId": 194, "rank": 25, "tied": false, "points": null, "firstPlaceVotes": 0, "conference": "Big Ten" }
-          ]
+          ],
+          "gamesThrough": 12
         },
         {
           "index": 10,
@@ -399,7 +409,8 @@
             { "teamId": 278, "rank": 23, "tied": false, "points": null, "firstPlaceVotes": 0, "conference": "Western Athletic" },
             { "teamId": 8, "rank": 24, "tied": false, "points": null, "firstPlaceVotes": 0, "conference": "SEC" },
             { "teamId": 103, "rank": 25, "tied": false, "points": null, "firstPlaceVotes": 0, "conference": "Big East" }
-          ]
+          ],
+          "gamesThrough": 13
         },
         {
           "index": 11,
@@ -435,7 +446,8 @@
             { "teamId": 194, "rank": 23, "tied": false, "points": null, "firstPlaceVotes": 0, "conference": "Big Ten" },
             { "teamId": 97, "rank": 24, "tied": false, "points": null, "firstPlaceVotes": 0, "conference": "Conference USA" },
             { "teamId": 2, "rank": 25, "tied": false, "points": null, "firstPlaceVotes": 0, "conference": "SEC" }
-          ]
+          ],
+          "gamesThrough": 14
         },
         {
           "index": 12,
@@ -471,7 +483,8 @@
             { "teamId": 97, "rank": 23, "tied": false, "points": null, "firstPlaceVotes": 0, "conference": "Conference USA" },
             { "teamId": 52, "rank": 24, "tied": false, "points": null, "firstPlaceVotes": 0, "conference": "ACC" },
             { "teamId": 2649, "rank": 25, "tied": false, "points": null, "firstPlaceVotes": 0, "conference": "Mid-American" }
-          ]
+          ],
+          "gamesThrough": 15
         },
         {
           "index": 13,
@@ -507,9 +520,11 @@
             { "teamId": 97, "rank": 23, "tied": false, "points": null, "firstPlaceVotes": 0, "conference": "Conference USA" },
             { "teamId": 52, "rank": 24, "tied": false, "points": null, "firstPlaceVotes": 0, "conference": "ACC" },
             { "teamId": 2649, "rank": 25, "tied": false, "points": null, "firstPlaceVotes": 0, "conference": "Mid-American" }
-          ]
+          ],
+          "gamesThrough": 999
         }
-      ]
+      ],
+      "gameWeekOffset": 1
     },
     "coaches": {
       "hasPoints": true,
@@ -549,7 +564,8 @@
             { "teamId": 275, "rank": 23, "tied": false, "points": 204, "firstPlaceVotes": 0, "conference": "Big Ten" },
             { "teamId": 36, "rank": 24, "tied": false, "points": 168, "firstPlaceVotes": 0, "conference": "Mountain West" },
             { "teamId": 333, "rank": 25, "tied": false, "points": 131, "firstPlaceVotes": 0, "conference": "SEC" }
-          ]
+          ],
+          "gamesThrough": 0
         },
         {
           "index": 1,
@@ -585,7 +601,8 @@
             { "teamId": 275, "rank": 23, "tied": false, "points": 224, "firstPlaceVotes": 0, "conference": "Big Ten" },
             { "teamId": 36, "rank": 24, "tied": false, "points": 146, "firstPlaceVotes": 0, "conference": "Mountain West" },
             { "teamId": 333, "rank": 25, "tied": false, "points": 132, "firstPlaceVotes": 0, "conference": "SEC" }
-          ]
+          ],
+          "gamesThrough": 1
         },
         {
           "index": 2,
@@ -621,7 +638,8 @@
             { "teamId": 275, "rank": 23, "tied": false, "points": 132, "firstPlaceVotes": 0, "conference": "Big Ten" },
             { "teamId": 61, "rank": 24, "tied": false, "points": 105, "firstPlaceVotes": 0, "conference": "SEC" },
             { "teamId": 2509, "rank": 25, "tied": false, "points": 88, "firstPlaceVotes": 0, "conference": "Big Ten" }
-          ]
+          ],
+          "gamesThrough": 2
         },
         {
           "index": 3,
@@ -657,7 +675,8 @@
             { "teamId": 356, "rank": 23, "tied": false, "points": 132, "firstPlaceVotes": 0, "conference": "Big Ten" },
             { "teamId": 127, "rank": 24, "tied": false, "points": 120, "firstPlaceVotes": 0, "conference": "Big Ten" },
             { "teamId": 228, "rank": 25, "tied": false, "points": 98, "firstPlaceVotes": 0, "conference": "ACC" }
-          ]
+          ],
+          "gamesThrough": 5
         },
         {
           "index": 4,
@@ -693,7 +712,8 @@
             { "teamId": 2649, "rank": 23, "tied": false, "points": 157, "firstPlaceVotes": 0, "conference": "Mid-American" },
             { "teamId": 24, "rank": 24, "tied": false, "points": 129, "firstPlaceVotes": 0, "conference": "Pac-10" },
             { "teamId": 120, "rank": 25, "tied": false, "points": 105, "firstPlaceVotes": 0, "conference": "ACC" }
-          ]
+          ],
+          "gamesThrough": 6
         },
         {
           "index": 5,
@@ -729,7 +749,8 @@
             { "teamId": 2649, "rank": 23, "tied": false, "points": 193, "firstPlaceVotes": 0, "conference": "Mid-American" },
             { "teamId": 77, "rank": 24, "tied": false, "points": 177, "firstPlaceVotes": 0, "conference": "Big Ten" },
             { "teamId": 194, "rank": 25, "tied": false, "points": 171, "firstPlaceVotes": 0, "conference": "Big Ten" }
-          ]
+          ],
+          "gamesThrough": 7
         },
         {
           "index": 6,
@@ -765,7 +786,8 @@
             { "teamId": 356, "rank": 23, "tied": false, "points": 244, "firstPlaceVotes": 0, "conference": "Big Ten" },
             { "teamId": 245, "rank": 24, "tied": false, "points": 202, "firstPlaceVotes": 0, "conference": "Big 12" },
             { "teamId": 228, "rank": 25, "tied": false, "points": 90, "firstPlaceVotes": 0, "conference": "ACC" }
-          ]
+          ],
+          "gamesThrough": 9
         },
         {
           "index": 7,
@@ -801,7 +823,8 @@
             { "teamId": 61, "rank": 23, "tied": false, "points": 239, "firstPlaceVotes": 0, "conference": "SEC" },
             { "teamId": 228, "rank": 24, "tied": false, "points": 160, "firstPlaceVotes": 0, "conference": "ACC" },
             { "teamId": 38, "rank": 25, "tied": false, "points": 145, "firstPlaceVotes": 0, "conference": "Big 12" }
-          ]
+          ],
+          "gamesThrough": 10
         },
         {
           "index": 8,
@@ -837,7 +860,8 @@
             { "teamId": 127, "rank": 23, "tied": false, "points": 154, "firstPlaceVotes": 0, "conference": "Big Ten" },
             { "teamId": 2509, "rank": 24, "tied": false, "points": 145, "firstPlaceVotes": 0, "conference": "Big Ten" },
             { "teamId": 97, "rank": 25, "tied": false, "points": 141, "firstPlaceVotes": 0, "conference": "Conference USA" }
-          ]
+          ],
+          "gamesThrough": 11
         },
         {
           "index": 9,
@@ -873,7 +897,8 @@
             { "teamId": 59, "rank": 23, "tied": false, "points": 161, "firstPlaceVotes": 0, "conference": "ACC" },
             { "teamId": 276, "rank": 24, "tied": false, "points": 139, "firstPlaceVotes": 0, "conference": "Mid-American" },
             { "teamId": 278, "rank": 25, "tied": false, "points": 74, "firstPlaceVotes": 0, "conference": "Western Athletic" }
-          ]
+          ],
+          "gamesThrough": 12
         },
         {
           "index": 10,
@@ -909,7 +934,8 @@
             { "teamId": 61, "rank": 23, "tied": false, "points": 190, "firstPlaceVotes": 0, "conference": "SEC" },
             { "teamId": 2, "rank": 24, "tied": false, "points": 90, "firstPlaceVotes": 0, "conference": "SEC" },
             { "teamId": 8, "rank": 25, "tied": false, "points": 74, "firstPlaceVotes": 0, "conference": "SEC" }
-          ]
+          ],
+          "gamesThrough": 13
         },
         {
           "index": 11,
@@ -945,7 +971,8 @@
             { "teamId": 97, "rank": 23, "tied": false, "points": 205, "firstPlaceVotes": 0, "conference": "Conference USA" },
             { "teamId": 99, "rank": 24, "tied": false, "points": 164, "firstPlaceVotes": 0, "conference": "SEC" },
             { "teamId": 194, "rank": 25, "tied": false, "points": 105, "firstPlaceVotes": 0, "conference": "Big Ten" }
-          ]
+          ],
+          "gamesThrough": 14
         },
         {
           "index": 12,
@@ -981,7 +1008,8 @@
             { "teamId": 194, "rank": 23, "tied": false, "points": 198, "firstPlaceVotes": 0, "conference": "Big Ten" },
             { "teamId": 52, "rank": 24, "tied": false, "points": 137, "firstPlaceVotes": 0, "conference": "ACC" },
             { "teamId": 276, "rank": 25, "tied": false, "points": 59, "firstPlaceVotes": 0, "conference": "Mid-American" }
-          ]
+          ],
+          "gamesThrough": 15
         },
         {
           "index": 13,
@@ -1017,9 +1045,417 @@
             { "teamId": 194, "rank": 23, "tied": false, "points": 198, "firstPlaceVotes": 0, "conference": "Big Ten" },
             { "teamId": 52, "rank": 24, "tied": false, "points": 137, "firstPlaceVotes": 0, "conference": "ACC" },
             { "teamId": 276, "rank": 25, "tied": false, "points": 59, "firstPlaceVotes": 0, "conference": "Mid-American" }
-          ]
+          ],
+          "gamesThrough": 999
         }
-      ]
+      ],
+      "gameWeekOffset": 1
     }
-  }
+  },
+  "games": [
+    { "week": 1, "seasonType": "regular", "date": "2001-08-23", "homeId": 97, "homeTeam": "Louisville", "homePoints": 45, "awayId": 166, "awayTeam": "New Mexico State", "awayPoints": 24, "neutral": false },
+    { "week": 1, "seasonType": "regular", "date": "2001-08-25", "homeId": 158, "homeTeam": "Nebraska", "homePoints": 21, "awayId": 2628, "awayTeam": "TCU", "awayPoints": 7, "neutral": false },
+    { "week": 1, "seasonType": "regular", "date": "2001-08-25", "homeId": 201, "homeTeam": "Oklahoma", "homePoints": 10, "awayId": 153, "awayTeam": "North Carolina", "awayPoints": 0, "neutral": false },
+    { "week": 1, "seasonType": "regular", "date": "2001-08-25", "homeId": 252, "homeTeam": "BYU", "homePoints": 70, "awayId": 2655, "awayTeam": "Tulane", "awayPoints": 35, "neutral": false },
+    { "week": 1, "seasonType": "regular", "date": "2001-08-25", "homeId": 275, "homeTeam": "Wisconsin", "homePoints": 26, "awayId": 258, "awayTeam": "Virginia", "awayPoints": 17, "neutral": false },
+    { "week": 1, "seasonType": "regular", "date": "2001-08-26", "homeId": 183, "homeTeam": "Syracuse", "homePoints": 7, "awayId": 59, "awayTeam": "Georgia Tech", "awayPoints": 13, "neutral": false },
+    { "week": 1, "seasonType": "regular", "date": "2001-08-27", "homeId": 38, "homeTeam": "Colorado", "homePoints": 22, "awayId": 278, "awayTeam": "Fresno State", "awayPoints": 24, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "2001-08-30", "homeId": 8, "homeTeam": "Arkansas", "homePoints": 14, "awayId": 2439, "awayTeam": "UNLV", "awayPoints": 10, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "2001-08-30", "homeId": 2649, "homeTeam": "Toledo", "homePoints": 38, "awayId": 135, "awayTeam": "Minnesota", "awayPoints": 7, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "2001-08-31", "homeId": 265, "homeTeam": "Washington State", "homePoints": 36, "awayId": 70, "awayTeam": "Idaho", "awayPoints": 7, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "2001-09-01", "homeId": 2, "homeTeam": "Auburn", "homePoints": 30, "awayId": 2050, "awayTeam": "Ball State", "awayPoints": 0, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "2001-09-01", "homeId": 25, "homeTeam": "California", "homePoints": 17, "awayId": 356, "awayTeam": "Illinois", "awayPoints": 44, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "2001-09-01", "homeId": 36, "homeTeam": "Colorado State", "homePoints": 14, "awayId": 38, "awayTeam": "Colorado", "awayPoints": 41, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "2001-09-01", "homeId": 57, "homeTeam": "Florida", "homePoints": 49, "awayId": 276, "awayTeam": "Marshall", "awayPoints": 14, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "2001-09-01", "homeId": 59, "homeTeam": "Georgia Tech", "homePoints": 35, "awayId": 2643, "awayTeam": "The Citadel", "awayPoints": 7, "neutral": false, "awayDivision": "fcs" },
+    { "week": 2, "seasonType": "regular", "date": "2001-09-01", "homeId": 61, "homeTeam": "Georgia", "homePoints": 45, "awayId": 2032, "awayTeam": "Arkansas State", "awayPoints": 17, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "2001-09-01", "homeId": 96, "homeTeam": "Kentucky", "homePoints": 10, "awayId": 97, "awayTeam": "Louisville", "awayPoints": 36, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "2001-09-01", "homeId": 103, "homeTeam": "Boston College", "homePoints": 34, "awayId": 277, "awayTeam": "West Virginia", "awayPoints": 10, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "2001-09-01", "homeId": 120, "homeTeam": "Maryland", "homePoints": 23, "awayId": 153, "awayTeam": "North Carolina", "awayPoints": 7, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "2001-09-01", "homeId": 130, "homeTeam": "Michigan", "homePoints": 31, "awayId": 193, "awayTeam": "Miami (OH)", "awayPoints": 13, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "2001-09-01", "homeId": 150, "homeTeam": "Duke", "homePoints": 13, "awayId": 52, "awayTeam": "Florida State", "awayPoints": 55, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "2001-09-01", "homeId": 158, "homeTeam": "Nebraska", "homePoints": 42, "awayId": 2653, "awayTeam": "Troy", "awayPoints": 14, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "2001-09-01", "homeId": 228, "homeTeam": "Clemson", "homePoints": 21, "awayId": 2116, "awayTeam": "UCF", "awayPoints": 13, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "2001-09-01", "homeId": 245, "homeTeam": "Texas A&M", "homePoints": 38, "awayId": 2377, "awayTeam": "McNeese", "awayPoints": 24, "neutral": false, "awayDivision": "fcs" },
+    { "week": 2, "seasonType": "regular", "date": "2001-09-01", "homeId": 251, "homeTeam": "Texas", "homePoints": 41, "awayId": 166, "awayTeam": "New Mexico State", "awayPoints": 7, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "2001-09-01", "homeId": 259, "homeTeam": "Virginia Tech", "homePoints": 52, "awayId": 41, "awayTeam": "UConn", "awayPoints": 10, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "2001-09-01", "homeId": 333, "homeTeam": "Alabama", "homePoints": 17, "awayId": 26, "awayTeam": "UCLA", "awayPoints": 20, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "2001-09-01", "homeId": 2005, "homeTeam": "Air Force", "homePoints": 3, "awayId": 201, "awayTeam": "Oklahoma", "awayPoints": 44, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "2001-09-01", "homeId": 2579, "homeTeam": "South Carolina", "homePoints": 32, "awayId": 68, "awayTeam": "Boise State", "awayPoints": 13, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "2001-09-01", "homeId": 2633, "homeTeam": "Tennessee", "homePoints": 33, "awayId": 183, "awayTeam": "Syracuse", "awayPoints": 9, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "2001-09-02", "homeId": 99, "homeTeam": "LSU", "homePoints": 48, "awayId": 2655, "awayTeam": "Tulane", "awayPoints": 17, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "2001-09-02", "homeId": 213, "homeTeam": "Penn State", "homePoints": 7, "awayId": 2390, "awayTeam": "Miami", "awayPoints": 33, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "2001-09-02", "homeId": 252, "homeTeam": "BYU", "homePoints": 52, "awayId": 2440, "awayTeam": "Nevada", "awayPoints": 7, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "2001-09-02", "homeId": 2132, "homeTeam": "Cincinnati", "homePoints": 14, "awayId": 2509, "awayTeam": "Purdue", "awayPoints": 19, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "2001-09-02", "homeId": 2483, "homeTeam": "Oregon", "homePoints": 31, "awayId": 275, "awayTeam": "Wisconsin", "awayPoints": 28, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "2001-09-03", "homeId": 278, "homeTeam": "Fresno State", "homePoints": 44, "awayId": 204, "awayTeam": "Oregon State", "awayPoints": 24, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "2001-09-03", "homeId": 344, "homeTeam": "Mississippi State", "homePoints": 30, "awayId": 235, "awayTeam": "Memphis", "awayPoints": 10, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "2001-09-07", "homeId": 2751, "homeTeam": "Wyoming", "homePoints": 20, "awayId": 245, "awayTeam": "Texas A&M", "awayPoints": 28, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "2001-09-08", "homeId": 2, "homeTeam": "Auburn", "homePoints": 27, "awayId": 145, "awayTeam": "Ole Miss", "awayPoints": 21, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "2001-09-08", "homeId": 25, "homeTeam": "California", "homePoints": 16, "awayId": 252, "awayTeam": "BYU", "awayPoints": 44, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "2001-09-08", "homeId": 30, "homeTeam": "USC", "homePoints": 6, "awayId": 2306, "awayTeam": "Kansas State", "awayPoints": 10, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "2001-09-08", "homeId": 36, "homeTeam": "Colorado State", "homePoints": 35, "awayId": 2440, "awayTeam": "Nevada", "awayPoints": 18, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "2001-09-08", "homeId": 38, "homeTeam": "Colorado", "homePoints": 51, "awayId": 23, "awayTeam": "San José State", "awayPoints": 15, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "2001-09-08", "homeId": 52, "homeTeam": "Florida State", "homePoints": 29, "awayId": 5, "awayTeam": "UAB", "awayPoints": 7, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "2001-09-08", "homeId": 57, "homeTeam": "Florida", "homePoints": 55, "awayId": 2433, "awayTeam": "UL Monroe", "awayPoints": 6, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "2001-09-08", "homeId": 61, "homeTeam": "Georgia", "homePoints": 9, "awayId": 2579, "awayTeam": "South Carolina", "awayPoints": 14, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "2001-09-08", "homeId": 97, "homeTeam": "Louisville", "homePoints": 31, "awayId": 2717, "awayTeam": "Western Carolina", "awayPoints": 7, "neutral": false, "awayDivision": "fcs" },
+    { "week": 3, "seasonType": "regular", "date": "2001-09-08", "homeId": 120, "homeTeam": "Maryland", "homePoints": 50, "awayId": 2199, "awayTeam": "Eastern Michigan", "awayPoints": 3, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "2001-09-08", "homeId": 127, "homeTeam": "Michigan State", "homePoints": 35, "awayId": 2117, "awayTeam": "Central Michigan", "awayPoints": 21, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "2001-09-08", "homeId": 183, "homeTeam": "Syracuse", "homePoints": 21, "awayId": 2116, "awayTeam": "UCF", "awayPoints": 10, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "2001-09-08", "homeId": 194, "homeTeam": "Ohio State", "homePoints": 28, "awayId": 2006, "awayTeam": "Akron", "awayPoints": 14, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "2001-09-08", "homeId": 201, "homeTeam": "Oklahoma", "homePoints": 37, "awayId": 249, "awayTeam": "North Texas", "awayPoints": 10, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "2001-09-08", "homeId": 218, "homeTeam": "Temple", "homePoints": 7, "awayId": 2649, "awayTeam": "Toledo", "awayPoints": 33, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "2001-09-08", "homeId": 228, "homeTeam": "Clemson", "homePoints": 38, "awayId": 2747, "awayTeam": "Wofford", "awayPoints": 14, "neutral": false, "awayDivision": "fcs" },
+    { "week": 3, "seasonType": "regular", "date": "2001-09-08", "homeId": 238, "homeTeam": "Vanderbilt", "homePoints": 9, "awayId": 333, "awayTeam": "Alabama", "awayPoints": 12, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "2001-09-08", "homeId": 251, "homeTeam": "Texas", "homePoints": 44, "awayId": 153, "awayTeam": "North Carolina", "awayPoints": 14, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "2001-09-08", "homeId": 259, "homeTeam": "Virginia Tech", "homePoints": 31, "awayId": 2711, "awayTeam": "Western Michigan", "awayPoints": 0, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "2001-09-08", "homeId": 264, "homeTeam": "Washington", "homePoints": 23, "awayId": 130, "awayTeam": "Michigan", "awayPoints": 18, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "2001-09-08", "homeId": 275, "homeTeam": "Wisconsin", "homePoints": 20, "awayId": 278, "awayTeam": "Fresno State", "awayPoints": 32, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "2001-09-08", "homeId": 276, "homeTeam": "Marshall", "homePoints": 49, "awayId": 113, "awayTeam": "Massachusetts", "awayPoints": 20, "neutral": false, "awayDivision": "fcs" },
+    { "week": 3, "seasonType": "regular", "date": "2001-09-08", "homeId": 356, "homeTeam": "Illinois", "homePoints": 17, "awayId": 2459, "awayTeam": "Northern Illinois", "awayPoints": 12, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "2001-09-08", "homeId": 2305, "homeTeam": "Kansas", "homePoints": 17, "awayId": 26, "awayTeam": "UCLA", "awayPoints": 41, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "2001-09-08", "homeId": 2390, "homeTeam": "Miami", "homePoints": 61, "awayId": 164, "awayTeam": "Rutgers", "awayPoints": 0, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "2001-09-08", "homeId": 2426, "homeTeam": "Navy", "homePoints": 7, "awayId": 59, "awayTeam": "Georgia Tech", "awayPoints": 70, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "2001-09-08", "homeId": 2439, "homeTeam": "UNLV", "homePoints": 28, "awayId": 77, "awayTeam": "Northwestern", "awayPoints": 37, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "2001-09-08", "homeId": 2483, "homeTeam": "Oregon", "homePoints": 24, "awayId": 254, "awayTeam": "Utah", "awayPoints": 10, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "2001-09-09", "homeId": 8, "homeTeam": "Arkansas", "homePoints": 3, "awayId": 2633, "awayTeam": "Tennessee", "awayPoints": 13, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "2001-09-09", "homeId": 24, "homeTeam": "Stanford", "homePoints": 38, "awayId": 103, "awayTeam": "Boston College", "awayPoints": 22, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "2001-09-09", "homeId": 68, "homeTeam": "Boise State", "homePoints": 20, "awayId": 265, "awayTeam": "Washington State", "awayPoints": 41, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "2001-09-09", "homeId": 99, "homeTeam": "LSU", "homePoints": 31, "awayId": 328, "awayTeam": "Utah State", "awayPoints": 14, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "2001-09-09", "homeId": 158, "homeTeam": "Nebraska", "homePoints": 27, "awayId": 87, "awayTeam": "Notre Dame", "awayPoints": 10, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "2001-09-09", "homeId": 166, "homeTeam": "New Mexico State", "homePoints": 22, "awayId": 204, "awayTeam": "Oregon State", "awayPoints": 27, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "2001-09-20", "homeId": 344, "homeTeam": "Mississippi State", "homePoints": 14, "awayId": 2579, "awayTeam": "South Carolina", "awayPoints": 16, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "2001-09-21", "homeId": 158, "homeTeam": "Nebraska", "homePoints": 48, "awayId": 242, "awayTeam": "Rice", "awayPoints": 3, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "2001-09-22", "homeId": 26, "homeTeam": "UCLA", "homePoints": 13, "awayId": 194, "awayTeam": "Ohio State", "awayPoints": 6, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "2001-09-22", "homeId": 36, "homeTeam": "Colorado State", "homePoints": 7, "awayId": 21, "awayTeam": "San Diego State", "awayPoints": 14, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "2001-09-22", "homeId": 38, "homeTeam": "Colorado", "homePoints": 27, "awayId": 2305, "awayTeam": "Kansas", "awayPoints": 16, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "2001-09-22", "homeId": 87, "homeTeam": "Notre Dame", "homePoints": 10, "awayId": 127, "awayTeam": "Michigan State", "awayPoints": 17, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "2001-09-22", "homeId": 96, "homeTeam": "Kentucky", "homePoints": 10, "awayId": 57, "awayTeam": "Florida", "awayPoints": 44, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "2001-09-22", "homeId": 130, "homeTeam": "Michigan", "homePoints": 38, "awayId": 2711, "awayTeam": "Western Michigan", "awayPoints": 21, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "2001-09-22", "homeId": 150, "homeTeam": "Duke", "homePoints": 7, "awayId": 77, "awayTeam": "Northwestern", "awayPoints": 44, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "2001-09-22", "homeId": 153, "homeTeam": "North Carolina", "homePoints": 41, "awayId": 52, "awayTeam": "Florida State", "awayPoints": 9, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "2001-09-22", "homeId": 154, "homeTeam": "Wake Forest", "homePoints": 20, "awayId": 120, "awayTeam": "Maryland", "awayPoints": 27, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "2001-09-22", "homeId": 164, "homeTeam": "Rutgers", "homePoints": 0, "awayId": 259, "awayTeam": "Virginia Tech", "awayPoints": 50, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "2001-09-22", "homeId": 183, "homeTeam": "Syracuse", "homePoints": 31, "awayId": 2, "awayTeam": "Auburn", "awayPoints": 14, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "2001-09-22", "homeId": 202, "homeTeam": "Tulsa", "homePoints": 18, "awayId": 278, "awayTeam": "Fresno State", "awayPoints": 37, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "2001-09-22", "homeId": 213, "homeTeam": "Penn State", "homePoints": 6, "awayId": 275, "awayTeam": "Wisconsin", "awayPoints": 18, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "2001-09-22", "homeId": 228, "homeTeam": "Clemson", "homePoints": 24, "awayId": 258, "awayTeam": "Virginia", "awayPoints": 26, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "2001-09-22", "homeId": 245, "homeTeam": "Texas A&M", "homePoints": 21, "awayId": 197, "awayTeam": "Oklahoma State", "awayPoints": 7, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "2001-09-22", "homeId": 264, "homeTeam": "Washington", "homePoints": 53, "awayId": 70, "awayTeam": "Idaho", "awayPoints": 3, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "2001-09-22", "homeId": 265, "homeTeam": "Washington State", "homePoints": 51, "awayId": 25, "awayTeam": "California", "awayPoints": 20, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "2001-09-22", "homeId": 333, "homeTeam": "Alabama", "homePoints": 31, "awayId": 8, "awayTeam": "Arkansas", "awayPoints": 10, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "2001-09-22", "homeId": 356, "homeTeam": "Illinois", "homePoints": 34, "awayId": 97, "awayTeam": "Louisville", "awayPoints": 10, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "2001-09-22", "homeId": 2117, "homeTeam": "Central Michigan", "homePoints": 28, "awayId": 2649, "awayTeam": "Toledo", "awayPoints": 52, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "2001-09-22", "homeId": 2306, "homeTeam": "Kansas State", "homePoints": 64, "awayId": 166, "awayTeam": "New Mexico State", "awayPoints": 0, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "2001-09-22", "homeId": 2426, "homeTeam": "Navy", "homePoints": 21, "awayId": 103, "awayTeam": "Boston College", "awayPoints": 38, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "2001-09-22", "homeId": 2509, "homeTeam": "Purdue", "homePoints": 33, "awayId": 2006, "awayTeam": "Akron", "awayPoints": 14, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "2001-09-23", "homeId": 24, "homeTeam": "Stanford", "homePoints": 51, "awayId": 9, "awayTeam": "Arizona State", "awayPoints": 28, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "2001-09-23", "homeId": 248, "homeTeam": "Houston", "homePoints": 26, "awayId": 251, "awayTeam": "Texas", "awayPoints": 53, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "2001-09-23", "homeId": 2483, "homeTeam": "Oregon", "homePoints": 24, "awayId": 30, "awayTeam": "USC", "awayPoints": 22, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "2001-09-27", "homeId": 221, "homeTeam": "Pittsburgh", "homePoints": 21, "awayId": 2390, "awayTeam": "Miami", "awayPoints": 43, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "2001-09-29", "homeId": 25, "homeTeam": "California", "homePoints": 28, "awayId": 264, "awayTeam": "Washington", "awayPoints": 31, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "2001-09-29", "homeId": 30, "homeTeam": "USC", "homePoints": 16, "awayId": 24, "awayTeam": "Stanford", "awayPoints": 21, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "2001-09-29", "homeId": 52, "homeTeam": "Florida State", "homePoints": 48, "awayId": 154, "awayTeam": "Wake Forest", "awayPoints": 24, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "2001-09-29", "homeId": 57, "homeTeam": "Florida", "homePoints": 52, "awayId": 344, "awayTeam": "Mississippi State", "awayPoints": 0, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "2001-09-29", "homeId": 59, "homeTeam": "Georgia Tech", "homePoints": 44, "awayId": 228, "awayTeam": "Clemson", "awayPoints": 47, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "2001-09-29", "homeId": 61, "homeTeam": "Georgia", "homePoints": 34, "awayId": 8, "awayTeam": "Arkansas", "awayPoints": 23, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "2001-09-29", "homeId": 77, "homeTeam": "Northwestern", "homePoints": 27, "awayId": 127, "awayTeam": "Michigan State", "awayPoints": 26, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "2001-09-29", "homeId": 84, "homeTeam": "Indiana", "homePoints": 14, "awayId": 194, "awayTeam": "Ohio State", "awayPoints": 27, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "2001-09-29", "homeId": 97, "homeTeam": "Louisville", "homePoints": 38, "awayId": 235, "awayTeam": "Memphis", "awayPoints": 21, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "2001-09-29", "homeId": 103, "homeTeam": "Boston College", "homePoints": 31, "awayId": 349, "awayTeam": "Army", "awayPoints": 10, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "2001-09-29", "homeId": 120, "homeTeam": "Maryland", "homePoints": 32, "awayId": 277, "awayTeam": "West Virginia", "awayPoints": 20, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "2001-09-29", "homeId": 130, "homeTeam": "Michigan", "homePoints": 45, "awayId": 356, "awayTeam": "Illinois", "awayPoints": 20, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "2001-09-29", "homeId": 135, "homeTeam": "Minnesota", "homePoints": 28, "awayId": 2509, "awayTeam": "Purdue", "awayPoints": 35, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "2001-09-29", "homeId": 142, "homeTeam": "Missouri", "homePoints": 3, "awayId": 158, "awayTeam": "Nebraska", "awayPoints": 36, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "2001-09-29", "homeId": 152, "homeTeam": "NC State", "homePoints": 9, "awayId": 153, "awayTeam": "North Carolina", "awayPoints": 17, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "2001-09-29", "homeId": 183, "homeTeam": "Syracuse", "homePoints": 44, "awayId": 151, "awayTeam": "East Carolina", "awayPoints": 30, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "2001-09-29", "homeId": 201, "homeTeam": "Oklahoma", "homePoints": 38, "awayId": 2306, "awayTeam": "Kansas State", "awayPoints": 37, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "2001-09-29", "homeId": 204, "homeTeam": "Oregon State", "homePoints": 7, "awayId": 26, "awayTeam": "UCLA", "awayPoints": 38, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "2001-09-29", "homeId": 238, "homeTeam": "Vanderbilt", "homePoints": 21, "awayId": 2, "awayTeam": "Auburn", "awayPoints": 24, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "2001-09-29", "homeId": 245, "homeTeam": "Texas A&M", "homePoints": 24, "awayId": 87, "awayTeam": "Notre Dame", "awayPoints": 3, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "2001-09-29", "homeId": 251, "homeTeam": "Texas", "homePoints": 42, "awayId": 2641, "awayTeam": "Texas Tech", "awayPoints": 7, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "2001-09-29", "homeId": 259, "homeTeam": "Virginia Tech", "homePoints": 46, "awayId": 2116, "awayTeam": "UCF", "awayPoints": 14, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "2001-09-29", "homeId": 275, "homeTeam": "Wisconsin", "homePoints": 24, "awayId": 98, "awayTeam": "Western Kentucky", "awayPoints": 6, "neutral": false, "awayDivision": "fcs" },
+    { "week": 6, "seasonType": "regular", "date": "2001-09-29", "homeId": 276, "homeTeam": "Marshall", "homePoints": 37, "awayId": 189, "awayTeam": "Bowling Green", "awayPoints": 31, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "2001-09-29", "homeId": 2439, "homeTeam": "UNLV", "homePoints": 31, "awayId": 252, "awayTeam": "BYU", "awayPoints": 35, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "2001-09-29", "homeId": 2579, "homeTeam": "South Carolina", "homePoints": 37, "awayId": 333, "awayTeam": "Alabama", "awayPoints": 36, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "2001-09-29", "homeId": 2633, "homeTeam": "Tennessee", "homePoints": 26, "awayId": 99, "awayTeam": "LSU", "awayPoints": 18, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "2001-09-29", "homeId": 2649, "homeTeam": "Toledo", "homePoints": 41, "awayId": 2459, "awayTeam": "Northern Illinois", "awayPoints": 20, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "2001-09-29", "homeId": 2751, "homeTeam": "Wyoming", "homePoints": 14, "awayId": 36, "awayTeam": "Colorado State", "awayPoints": 42, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "2001-09-30", "homeId": 12, "homeTeam": "Arizona", "homePoints": 21, "awayId": 265, "awayTeam": "Washington State", "awayPoints": 48, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "2001-09-30", "homeId": 278, "homeTeam": "Fresno State", "homePoints": 38, "awayId": 2348, "awayTeam": "Louisiana Tech", "awayPoints": 28, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "2001-09-30", "homeId": 328, "homeTeam": "Utah State", "homePoints": 21, "awayId": 2483, "awayTeam": "Oregon", "awayPoints": 38, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "2001-10-04", "homeId": 97, "homeTeam": "Louisville", "homePoints": 7, "awayId": 36, "awayTeam": "Colorado State", "awayPoints": 2, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "2001-10-06", "homeId": 2, "homeTeam": "Auburn", "homePoints": 16, "awayId": 344, "awayTeam": "Mississippi State", "awayPoints": 14, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "2001-10-06", "homeId": 8, "homeTeam": "Arkansas", "homePoints": 42, "awayId": 2692, "awayTeam": "Weber State", "awayPoints": 19, "neutral": false, "awayDivision": "fcs" },
+    { "week": 7, "seasonType": "regular", "date": "2001-10-06", "homeId": 87, "homeTeam": "Notre Dame", "homePoints": 24, "awayId": 221, "awayTeam": "Pittsburgh", "awayPoints": 7, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "2001-10-06", "homeId": 99, "homeTeam": "LSU", "homePoints": 15, "awayId": 57, "awayTeam": "Florida", "awayPoints": 44, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "2001-10-06", "homeId": 103, "homeTeam": "Boston College", "homePoints": 33, "awayId": 218, "awayTeam": "Temple", "awayPoints": 10, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "2001-10-06", "homeId": 120, "homeTeam": "Maryland", "homePoints": 41, "awayId": 258, "awayTeam": "Virginia", "awayPoints": 21, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "2001-10-06", "homeId": 150, "homeTeam": "Duke", "homePoints": 10, "awayId": 59, "awayTeam": "Georgia Tech", "awayPoints": 37, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "2001-10-06", "homeId": 153, "homeTeam": "North Carolina", "homePoints": 24, "awayId": 151, "awayTeam": "East Carolina", "awayPoints": 21, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "2001-10-06", "homeId": 158, "homeTeam": "Nebraska", "homePoints": 48, "awayId": 66, "awayTeam": "Iowa State", "awayPoints": 14, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "2001-10-06", "homeId": 164, "homeTeam": "Rutgers", "homePoints": 17, "awayId": 183, "awayTeam": "Syracuse", "awayPoints": 24, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "2001-10-06", "homeId": 194, "homeTeam": "Ohio State", "homePoints": 38, "awayId": 77, "awayTeam": "Northwestern", "awayPoints": 20, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "2001-10-06", "homeId": 195, "homeTeam": "Ohio", "homePoints": 41, "awayId": 2649, "awayTeam": "Toledo", "awayPoints": 48, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "2001-10-06", "homeId": 213, "homeTeam": "Penn State", "homePoints": 0, "awayId": 130, "awayTeam": "Michigan", "awayPoints": 20, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "2001-10-06", "homeId": 245, "homeTeam": "Texas A&M", "homePoints": 16, "awayId": 239, "awayTeam": "Baylor", "awayPoints": 10, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "2001-10-06", "homeId": 251, "homeTeam": "Texas", "homePoints": 3, "awayId": 201, "awayTeam": "Oklahoma", "awayPoints": 14, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "2001-10-06", "homeId": 252, "homeTeam": "BYU", "homePoints": 54, "awayId": 328, "awayTeam": "Utah State", "awayPoints": 34, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "2001-10-06", "homeId": 264, "homeTeam": "Washington", "homePoints": 27, "awayId": 30, "awayTeam": "USC", "awayPoints": 24, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "2001-10-06", "homeId": 265, "homeTeam": "Washington State", "homePoints": 34, "awayId": 204, "awayTeam": "Oregon State", "awayPoints": 27, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "2001-10-06", "homeId": 275, "homeTeam": "Wisconsin", "homePoints": 32, "awayId": 84, "awayTeam": "Indiana", "awayPoints": 63, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "2001-10-06", "homeId": 277, "homeTeam": "West Virginia", "homePoints": 0, "awayId": 259, "awayTeam": "Virginia Tech", "awayPoints": 35, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "2001-10-06", "homeId": 333, "homeTeam": "Alabama", "homePoints": 56, "awayId": 2638, "awayTeam": "UTEP", "awayPoints": 7, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "2001-10-06", "homeId": 356, "homeTeam": "Illinois", "homePoints": 25, "awayId": 135, "awayTeam": "Minnesota", "awayPoints": 14, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "2001-10-06", "homeId": 2306, "homeTeam": "Kansas State", "homePoints": 6, "awayId": 38, "awayTeam": "Colorado", "awayPoints": 16, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "2001-10-06", "homeId": 2390, "homeTeam": "Miami", "homePoints": 38, "awayId": 2653, "awayTeam": "Troy", "awayPoints": 7, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "2001-10-06", "homeId": 2459, "homeTeam": "Northern Illinois", "homePoints": 15, "awayId": 276, "awayTeam": "Marshall", "awayPoints": 37, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "2001-10-06", "homeId": 2509, "homeTeam": "Purdue", "homePoints": 23, "awayId": 2294, "awayTeam": "Iowa", "awayPoints": 14, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "2001-10-06", "homeId": 2579, "homeTeam": "South Carolina", "homePoints": 42, "awayId": 96, "awayTeam": "Kentucky", "awayPoints": 6, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "2001-10-06", "homeId": 2633, "homeTeam": "Tennessee", "homePoints": 24, "awayId": 61, "awayTeam": "Georgia", "awayPoints": 26, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "2001-10-07", "homeId": 12, "homeTeam": "Arizona", "homePoints": 28, "awayId": 2483, "awayTeam": "Oregon", "awayPoints": 63, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "2001-10-11", "homeId": 59, "homeTeam": "Georgia Tech", "homePoints": 17, "awayId": 120, "awayTeam": "Maryland", "awayPoints": 20, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "2001-10-13", "homeId": 2, "homeTeam": "Auburn", "homePoints": 23, "awayId": 57, "awayTeam": "Florida", "awayPoints": 20, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "2001-10-13", "homeId": 8, "homeTeam": "Arkansas", "homePoints": 10, "awayId": 2579, "awayTeam": "South Carolina", "awayPoints": 7, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "2001-10-13", "homeId": 24, "homeTeam": "Stanford", "homePoints": 39, "awayId": 265, "awayTeam": "Washington State", "awayPoints": 45, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "2001-10-13", "homeId": 25, "homeTeam": "California", "homePoints": 7, "awayId": 2483, "awayTeam": "Oregon", "awayPoints": 48, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "2001-10-13", "homeId": 26, "homeTeam": "UCLA", "homePoints": 35, "awayId": 264, "awayTeam": "Washington", "awayPoints": 13, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "2001-10-13", "homeId": 38, "homeTeam": "Colorado", "homePoints": 31, "awayId": 245, "awayTeam": "Texas A&M", "awayPoints": 21, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "2001-10-13", "homeId": 52, "homeTeam": "Florida State", "homePoints": 27, "awayId": 2390, "awayTeam": "Miami", "awayPoints": 49, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "2001-10-13", "homeId": 77, "homeTeam": "Northwestern", "homePoints": 23, "awayId": 135, "awayTeam": "Minnesota", "awayPoints": 17, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "2001-10-13", "homeId": 84, "homeTeam": "Indiana", "homePoints": 14, "awayId": 356, "awayTeam": "Illinois", "awayPoints": 35, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "2001-10-13", "homeId": 87, "homeTeam": "Notre Dame", "homePoints": 34, "awayId": 277, "awayTeam": "West Virginia", "awayPoints": 24, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "2001-10-13", "homeId": 96, "homeTeam": "Kentucky", "homePoints": 25, "awayId": 99, "awayTeam": "LSU", "awayPoints": 29, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "2001-10-13", "homeId": 127, "homeTeam": "Michigan State", "homePoints": 31, "awayId": 2294, "awayTeam": "Iowa", "awayPoints": 28, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "2001-10-13", "homeId": 130, "homeTeam": "Michigan", "homePoints": 24, "awayId": 2509, "awayTeam": "Purdue", "awayPoints": 10, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "2001-10-13", "homeId": 145, "homeTeam": "Ole Miss", "homePoints": 27, "awayId": 333, "awayTeam": "Alabama", "awayPoints": 24, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "2001-10-13", "homeId": 152, "homeTeam": "NC State", "homePoints": 37, "awayId": 228, "awayTeam": "Clemson", "awayPoints": 45, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "2001-10-13", "homeId": 153, "homeTeam": "North Carolina", "homePoints": 30, "awayId": 258, "awayTeam": "Virginia", "awayPoints": 24, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "2001-10-13", "homeId": 167, "homeTeam": "New Mexico", "homePoints": 20, "awayId": 252, "awayTeam": "BYU", "awayPoints": 24, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "2001-10-13", "homeId": 194, "homeTeam": "Ohio State", "homePoints": 17, "awayId": 275, "awayTeam": "Wisconsin", "awayPoints": 20, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "2001-10-13", "homeId": 197, "homeTeam": "Oklahoma State", "homePoints": 17, "awayId": 251, "awayTeam": "Texas", "awayPoints": 45, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "2001-10-13", "homeId": 221, "homeTeam": "Pittsburgh", "homePoints": 10, "awayId": 183, "awayTeam": "Syracuse", "awayPoints": 42, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "2001-10-13", "homeId": 238, "homeTeam": "Vanderbilt", "homePoints": 14, "awayId": 61, "awayTeam": "Georgia", "awayPoints": 30, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "2001-10-13", "homeId": 239, "homeTeam": "Baylor", "homePoints": 7, "awayId": 158, "awayTeam": "Nebraska", "awayPoints": 48, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "2001-10-13", "homeId": 259, "homeTeam": "Virginia Tech", "homePoints": 34, "awayId": 103, "awayTeam": "Boston College", "awayPoints": 20, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "2001-10-13", "homeId": 344, "homeTeam": "Mississippi State", "homePoints": 9, "awayId": 2653, "awayTeam": "Troy", "awayPoints": 21, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "2001-10-13", "homeId": 2084, "homeTeam": "Buffalo", "homePoints": 14, "awayId": 276, "awayTeam": "Marshall", "awayPoints": 34, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "2001-10-13", "homeId": 2305, "homeTeam": "Kansas", "homePoints": 10, "awayId": 201, "awayTeam": "Oklahoma", "awayPoints": 38, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "2001-10-14", "homeId": 36, "homeTeam": "Colorado State", "homePoints": 22, "awayId": 278, "awayTeam": "Fresno State", "awayPoints": 25, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "2001-10-14", "homeId": 204, "homeTeam": "Oregon State", "homePoints": 38, "awayId": 12, "awayTeam": "Arizona", "awayPoints": 3, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "2001-10-14", "homeId": 2641, "homeTeam": "Texas Tech", "homePoints": 38, "awayId": 2306, "awayTeam": "Kansas State", "awayPoints": 19, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "2001-10-16", "homeId": 97, "homeTeam": "Louisville", "homePoints": 24, "awayId": 2572, "awayTeam": "Southern Miss", "awayPoints": 14, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "2001-10-18", "homeId": 265, "homeTeam": "Washington State", "homePoints": 53, "awayId": 147, "awayTeam": "Montana State", "awayPoints": 28, "neutral": false, "awayDivision": "fcs" },
+    { "week": 9, "seasonType": "regular", "date": "2001-10-19", "homeId": 278, "homeTeam": "Fresno State", "homePoints": 30, "awayId": 68, "awayTeam": "Boise State", "awayPoints": 35, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "2001-10-20", "homeId": 2, "homeTeam": "Auburn", "homePoints": 48, "awayId": 2348, "awayTeam": "Louisiana Tech", "awayPoints": 41, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "2001-10-20", "homeId": 9, "homeTeam": "Arizona State", "homePoints": 41, "awayId": 204, "awayTeam": "Oregon State", "awayPoints": 24, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "2001-10-20", "homeId": 26, "homeTeam": "UCLA", "homePoints": 56, "awayId": 25, "awayTeam": "California", "awayPoints": 17, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "2001-10-20", "homeId": 59, "homeTeam": "Georgia Tech", "homePoints": 27, "awayId": 152, "awayTeam": "NC State", "awayPoints": 17, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "2001-10-20", "homeId": 61, "homeTeam": "Georgia", "homePoints": 43, "awayId": 96, "awayTeam": "Kentucky", "awayPoints": 29, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "2001-10-20", "homeId": 77, "homeTeam": "Northwestern", "homePoints": 35, "awayId": 213, "awayTeam": "Penn State", "awayPoints": 38, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "2001-10-20", "homeId": 87, "homeTeam": "Notre Dame", "homePoints": 27, "awayId": 30, "awayTeam": "USC", "awayPoints": 16, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "2001-10-20", "homeId": 103, "homeTeam": "Boston College", "homePoints": 45, "awayId": 221, "awayTeam": "Pittsburgh", "awayPoints": 7, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "2001-10-20", "homeId": 120, "homeTeam": "Maryland", "homePoints": 59, "awayId": 150, "awayTeam": "Duke", "awayPoints": 17, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "2001-10-20", "homeId": 135, "homeTeam": "Minnesota", "homePoints": 28, "awayId": 127, "awayTeam": "Michigan State", "awayPoints": 19, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "2001-10-20", "homeId": 158, "homeTeam": "Nebraska", "homePoints": 41, "awayId": 2641, "awayTeam": "Texas Tech", "awayPoints": 31, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "2001-10-20", "homeId": 183, "homeTeam": "Syracuse", "homePoints": 45, "awayId": 218, "awayTeam": "Temple", "awayPoints": 3, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "2001-10-20", "homeId": 194, "homeTeam": "Ohio State", "homePoints": 27, "awayId": 21, "awayTeam": "San Diego State", "awayPoints": 12, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "2001-10-20", "homeId": 201, "homeTeam": "Oklahoma", "homePoints": 33, "awayId": 239, "awayTeam": "Baylor", "awayPoints": 17, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "2001-10-20", "homeId": 228, "homeTeam": "Clemson", "homePoints": 3, "awayId": 153, "awayTeam": "North Carolina", "awayPoints": 38, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "2001-10-20", "homeId": 251, "homeTeam": "Texas", "homePoints": 41, "awayId": 38, "awayTeam": "Colorado", "awayPoints": 7, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "2001-10-20", "homeId": 252, "homeTeam": "BYU", "homePoints": 63, "awayId": 2005, "awayTeam": "Air Force", "awayPoints": 33, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "2001-10-20", "homeId": 258, "homeTeam": "Virginia", "homePoints": 7, "awayId": 52, "awayTeam": "Florida State", "awayPoints": 43, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "2001-10-20", "homeId": 264, "homeTeam": "Washington", "homePoints": 31, "awayId": 12, "awayTeam": "Arizona", "awayPoints": 28, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "2001-10-20", "homeId": 276, "homeTeam": "Marshall", "homePoints": 42, "awayId": 2117, "awayTeam": "Central Michigan", "awayPoints": 21, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "2001-10-20", "homeId": 333, "homeTeam": "Alabama", "homePoints": 24, "awayId": 2633, "awayTeam": "Tennessee", "awayPoints": 35, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "2001-10-20", "homeId": 344, "homeTeam": "Mississippi State", "homePoints": 0, "awayId": 99, "awayTeam": "LSU", "awayPoints": 42, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "2001-10-20", "homeId": 356, "homeTeam": "Illinois", "homePoints": 42, "awayId": 275, "awayTeam": "Wisconsin", "awayPoints": 35, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "2001-10-20", "homeId": 2050, "homeTeam": "Ball State", "homePoints": 24, "awayId": 2649, "awayTeam": "Toledo", "awayPoints": 20, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "2001-10-20", "homeId": 2306, "homeTeam": "Kansas State", "homePoints": 24, "awayId": 245, "awayTeam": "Texas A&M", "awayPoints": 31, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "2001-10-20", "homeId": 2439, "homeTeam": "UNLV", "homePoints": 24, "awayId": 36, "awayTeam": "Colorado State", "awayPoints": 26, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "2001-10-20", "homeId": 2483, "homeTeam": "Oregon", "homePoints": 42, "awayId": 24, "awayTeam": "Stanford", "awayPoints": 49, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "2001-10-20", "homeId": 2579, "homeTeam": "South Carolina", "homePoints": 46, "awayId": 238, "awayTeam": "Vanderbilt", "awayPoints": 14, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "2001-10-25", "homeId": 2390, "homeTeam": "Miami", "homePoints": 45, "awayId": 277, "awayTeam": "West Virginia", "awayPoints": 3, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "2001-10-27", "homeId": 8, "homeTeam": "Arkansas", "homePoints": 42, "awayId": 2, "awayTeam": "Auburn", "awayPoints": 17, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "2001-10-27", "homeId": 24, "homeTeam": "Stanford", "homePoints": 38, "awayId": 26, "awayTeam": "UCLA", "awayPoints": 28, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "2001-10-27", "homeId": 36, "homeTeam": "Colorado State", "homePoints": 19, "awayId": 254, "awayTeam": "Utah", "awayPoints": 17, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "2001-10-27", "homeId": 52, "homeTeam": "Florida State", "homePoints": 52, "awayId": 120, "awayTeam": "Maryland", "awayPoints": 31, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "2001-10-27", "homeId": 57, "homeTeam": "Florida", "homePoints": 24, "awayId": 61, "awayTeam": "Georgia", "awayPoints": 10, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "2001-10-27", "homeId": 62, "homeTeam": "Hawai'i", "homePoints": 38, "awayId": 278, "awayTeam": "Fresno State", "awayPoints": 34, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "2001-10-27", "homeId": 103, "homeTeam": "Boston College", "homePoints": 21, "awayId": 87, "awayTeam": "Notre Dame", "awayPoints": 17, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "2001-10-27", "homeId": 142, "homeTeam": "Missouri", "homePoints": 16, "awayId": 251, "awayTeam": "Texas", "awayPoints": 35, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "2001-10-27", "homeId": 154, "homeTeam": "Wake Forest", "homePoints": 14, "awayId": 228, "awayTeam": "Clemson", "awayPoints": 21, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "2001-10-27", "homeId": 158, "homeTeam": "Nebraska", "homePoints": 20, "awayId": 201, "awayTeam": "Oklahoma", "awayPoints": 10, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "2001-10-27", "homeId": 197, "homeTeam": "Oklahoma State", "homePoints": 19, "awayId": 38, "awayTeam": "Colorado", "awayPoints": 22, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "2001-10-27", "homeId": 204, "homeTeam": "Oregon State", "homePoints": 19, "awayId": 25, "awayTeam": "California", "awayPoints": 10, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "2001-10-27", "homeId": 213, "homeTeam": "Penn State", "homePoints": 29, "awayId": 194, "awayTeam": "Ohio State", "awayPoints": 27, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "2001-10-27", "homeId": 245, "homeTeam": "Texas A&M", "homePoints": 24, "awayId": 66, "awayTeam": "Iowa State", "awayPoints": 21, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "2001-10-27", "homeId": 259, "homeTeam": "Virginia Tech", "homePoints": 14, "awayId": 183, "awayTeam": "Syracuse", "awayPoints": 22, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "2001-10-27", "homeId": 265, "homeTeam": "Washington State", "homePoints": 17, "awayId": 2483, "awayTeam": "Oregon", "awayPoints": 24, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "2001-10-27", "homeId": 275, "homeTeam": "Wisconsin", "homePoints": 28, "awayId": 127, "awayTeam": "Michigan State", "awayPoints": 42, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "2001-10-27", "homeId": 276, "homeTeam": "Marshall", "homePoints": 50, "awayId": 2006, "awayTeam": "Akron", "awayPoints": 33, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "2001-10-27", "homeId": 2132, "homeTeam": "Cincinnati", "homePoints": 13, "awayId": 97, "awayTeam": "Louisville", "awayPoints": 28, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "2001-10-27", "homeId": 2294, "homeTeam": "Iowa", "homePoints": 26, "awayId": 130, "awayTeam": "Michigan", "awayPoints": 32, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "2001-10-27", "homeId": 2306, "homeTeam": "Kansas State", "homePoints": 40, "awayId": 2305, "awayTeam": "Kansas", "awayPoints": 6, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "2001-10-27", "homeId": 2509, "homeTeam": "Purdue", "homePoints": 32, "awayId": 77, "awayTeam": "Northwestern", "awayPoints": 27, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "2001-10-27", "homeId": 2633, "homeTeam": "Tennessee", "homePoints": 17, "awayId": 2579, "awayTeam": "South Carolina", "awayPoints": 10, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "2001-10-27", "homeId": 2649, "homeTeam": "Toledo", "homePoints": 21, "awayId": 2426, "awayTeam": "Navy", "awayPoints": 20, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "2001-10-28", "homeId": 9, "homeTeam": "Arizona State", "homePoints": 31, "awayId": 264, "awayTeam": "Washington", "awayPoints": 33, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "2001-10-28", "homeId": 21, "homeTeam": "San Diego State", "homePoints": 21, "awayId": 252, "awayTeam": "BYU", "awayPoints": 59, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "2001-10-28", "homeId": 99, "homeTeam": "LSU", "homePoints": 24, "awayId": 145, "awayTeam": "Ole Miss", "awayPoints": 35, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "2001-11-02", "homeId": 59, "homeTeam": "Georgia Tech", "homePoints": 28, "awayId": 153, "awayTeam": "North Carolina", "awayPoints": 21, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "2001-11-02", "homeId": 252, "homeTeam": "BYU", "homePoints": 56, "awayId": 36, "awayTeam": "Colorado State", "awayPoints": 34, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "2001-11-03", "homeId": 30, "homeTeam": "USC", "homePoints": 16, "awayId": 204, "awayTeam": "Oregon State", "awayPoints": 13, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "2001-11-03", "homeId": 38, "homeTeam": "Colorado", "homePoints": 38, "awayId": 142, "awayTeam": "Missouri", "awayPoints": 24, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "2001-11-03", "homeId": 57, "homeTeam": "Florida", "homePoints": 71, "awayId": 238, "awayTeam": "Vanderbilt", "awayPoints": 13, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "2001-11-03", "homeId": 66, "homeTeam": "Iowa State", "homePoints": 3, "awayId": 2306, "awayTeam": "Kansas State", "awayPoints": 42, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "2001-11-03", "homeId": 84, "homeTeam": "Indiana", "homePoints": 56, "awayId": 77, "awayTeam": "Northwestern", "awayPoints": 21, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "2001-11-03", "homeId": 87, "homeTeam": "Notre Dame", "homePoints": 18, "awayId": 2633, "awayTeam": "Tennessee", "awayPoints": 28, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "2001-11-03", "homeId": 120, "homeTeam": "Maryland", "homePoints": 47, "awayId": 2653, "awayTeam": "Troy", "awayPoints": 14, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "2001-11-03", "homeId": 127, "homeTeam": "Michigan State", "homePoints": 26, "awayId": 130, "awayTeam": "Michigan", "awayPoints": 24, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "2001-11-03", "homeId": 201, "homeTeam": "Oklahoma", "homePoints": 58, "awayId": 202, "awayTeam": "Tulsa", "awayPoints": 0, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "2001-11-03", "homeId": 221, "homeTeam": "Pittsburgh", "homePoints": 38, "awayId": 259, "awayTeam": "Virginia Tech", "awayPoints": 7, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "2001-11-03", "homeId": 228, "homeTeam": "Clemson", "homePoints": 27, "awayId": 52, "awayTeam": "Florida State", "awayPoints": 41, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "2001-11-03", "homeId": 239, "homeTeam": "Baylor", "homePoints": 10, "awayId": 251, "awayTeam": "Texas", "awayPoints": 49, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "2001-11-03", "homeId": 264, "homeTeam": "Washington", "homePoints": 42, "awayId": 24, "awayTeam": "Stanford", "awayPoints": 28, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "2001-11-03", "homeId": 275, "homeTeam": "Wisconsin", "homePoints": 34, "awayId": 2294, "awayTeam": "Iowa", "awayPoints": 28, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "2001-11-03", "homeId": 333, "homeTeam": "Alabama", "homePoints": 21, "awayId": 99, "awayTeam": "LSU", "awayPoints": 35, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "2001-11-03", "homeId": 344, "homeTeam": "Mississippi State", "homePoints": 17, "awayId": 96, "awayTeam": "Kentucky", "awayPoints": 14, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "2001-11-03", "homeId": 2309, "homeTeam": "Kent State", "homePoints": 21, "awayId": 276, "awayTeam": "Marshall", "awayPoints": 42, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "2001-11-03", "homeId": 2390, "homeTeam": "Miami", "homePoints": 38, "awayId": 218, "awayTeam": "Temple", "awayPoints": 0, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "2001-11-03", "homeId": 2509, "homeTeam": "Purdue", "homePoints": 13, "awayId": 356, "awayTeam": "Illinois", "awayPoints": 38, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "2001-11-03", "homeId": 2579, "homeTeam": "South Carolina", "homePoints": 38, "awayId": 2747, "awayTeam": "Wofford", "awayPoints": 14, "neutral": false, "awayDivision": "fcs" },
+    { "week": 11, "seasonType": "regular", "date": "2001-11-03", "homeId": 2641, "homeTeam": "Texas Tech", "homePoints": 12, "awayId": 245, "awayTeam": "Texas A&M", "awayPoints": 0, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "2001-11-03", "homeId": 2655, "homeTeam": "Tulane", "homePoints": 7, "awayId": 97, "awayTeam": "Louisville", "awayPoints": 52, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "2001-11-04", "homeId": 135, "homeTeam": "Minnesota", "homePoints": 28, "awayId": 194, "awayTeam": "Ohio State", "awayPoints": 31, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "2001-11-04", "homeId": 145, "homeTeam": "Ole Miss", "homePoints": 56, "awayId": 8, "awayTeam": "Arkansas", "awayPoints": 58, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "2001-11-04", "homeId": 265, "homeTeam": "Washington State", "homePoints": 20, "awayId": 26, "awayTeam": "UCLA", "awayPoints": 14, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "2001-11-04", "homeId": 278, "homeTeam": "Fresno State", "homePoints": 52, "awayId": 242, "awayTeam": "Rice", "awayPoints": 24, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "2001-11-04", "homeId": 2305, "homeTeam": "Kansas", "homePoints": 7, "awayId": 158, "awayTeam": "Nebraska", "awayPoints": 51, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "2001-11-04", "homeId": 2483, "homeTeam": "Oregon", "homePoints": 42, "awayId": 9, "awayTeam": "Arizona State", "awayPoints": 24, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "2001-11-07", "homeId": 2649, "homeTeam": "Toledo", "homePoints": 41, "awayId": 2711, "awayTeam": "Western Michigan", "awayPoints": 35, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "2001-11-09", "homeId": 36, "homeTeam": "Colorado State", "homePoints": 28, "awayId": 2005, "awayTeam": "Air Force", "awayPoints": 21, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "2001-11-10", "homeId": 8, "homeTeam": "Arkansas", "homePoints": 27, "awayId": 2116, "awayTeam": "UCF", "awayPoints": 20, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "2001-11-10", "homeId": 9, "homeTeam": "Arizona State", "homePoints": 16, "awayId": 265, "awayTeam": "Washington State", "awayPoints": 28, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "2001-11-10", "homeId": 26, "homeTeam": "UCLA", "homePoints": 20, "awayId": 2483, "awayTeam": "Oregon", "awayPoints": 21, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "2001-11-10", "homeId": 52, "homeTeam": "Florida State", "homePoints": 28, "awayId": 152, "awayTeam": "NC State", "awayPoints": 34, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "2001-11-10", "homeId": 61, "homeTeam": "Georgia", "homePoints": 17, "awayId": 2, "awayTeam": "Auburn", "awayPoints": 24, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "2001-11-10", "homeId": 77, "homeTeam": "Northwestern", "homePoints": 16, "awayId": 2294, "awayTeam": "Iowa", "awayPoints": 59, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "2001-11-10", "homeId": 97, "homeTeam": "Louisville", "homePoints": 34, "awayId": 248, "awayTeam": "Houston", "awayPoints": 10, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "2001-11-10", "homeId": 103, "homeTeam": "Boston College", "homePoints": 7, "awayId": 2390, "awayTeam": "Miami", "awayPoints": 18, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "2001-11-10", "homeId": 127, "homeTeam": "Michigan State", "homePoints": 28, "awayId": 84, "awayTeam": "Indiana", "awayPoints": 37, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "2001-11-10", "homeId": 130, "homeTeam": "Michigan", "homePoints": 31, "awayId": 135, "awayTeam": "Minnesota", "awayPoints": 10, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "2001-11-10", "homeId": 153, "homeTeam": "North Carolina", "homePoints": 31, "awayId": 154, "awayTeam": "Wake Forest", "awayPoints": 32, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "2001-11-10", "homeId": 158, "homeTeam": "Nebraska", "homePoints": 31, "awayId": 2306, "awayTeam": "Kansas State", "awayPoints": 21, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "2001-11-10", "homeId": 183, "homeTeam": "Syracuse", "homePoints": 24, "awayId": 277, "awayTeam": "West Virginia", "awayPoints": 13, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "2001-11-10", "homeId": 193, "homeTeam": "Miami (OH)", "homePoints": 21, "awayId": 276, "awayTeam": "Marshall", "awayPoints": 27, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "2001-11-10", "homeId": 194, "homeTeam": "Ohio State", "homePoints": 35, "awayId": 2509, "awayTeam": "Purdue", "awayPoints": 9, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "2001-11-10", "homeId": 201, "homeTeam": "Oklahoma", "homePoints": 31, "awayId": 245, "awayTeam": "Texas A&M", "awayPoints": 10, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "2001-11-10", "homeId": 204, "homeTeam": "Oregon State", "homePoints": 49, "awayId": 264, "awayTeam": "Washington", "awayPoints": 24, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "2001-11-10", "homeId": 218, "homeTeam": "Temple", "homePoints": 0, "awayId": 259, "awayTeam": "Virginia Tech", "awayPoints": 35, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "2001-11-10", "homeId": 251, "homeTeam": "Texas", "homePoints": 59, "awayId": 2305, "awayTeam": "Kansas", "awayPoints": 0, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "2001-11-10", "homeId": 258, "homeTeam": "Virginia", "homePoints": 39, "awayId": 59, "awayTeam": "Georgia Tech", "awayPoints": 38, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "2001-11-10", "homeId": 333, "homeTeam": "Alabama", "homePoints": 24, "awayId": 344, "awayTeam": "Mississippi State", "awayPoints": 17, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "2001-11-10", "homeId": 356, "homeTeam": "Illinois", "homePoints": 33, "awayId": 213, "awayTeam": "Penn State", "awayPoints": 28, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "2001-11-10", "homeId": 2567, "homeTeam": "SMU", "homePoints": 13, "awayId": 278, "awayTeam": "Fresno State", "awayPoints": 38, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "2001-11-10", "homeId": 2633, "homeTeam": "Tennessee", "homePoints": 49, "awayId": 235, "awayTeam": "Memphis", "awayPoints": 28, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "2001-11-10", "homeId": 2751, "homeTeam": "Wyoming", "homePoints": 34, "awayId": 252, "awayTeam": "BYU", "awayPoints": 41, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "2001-11-11", "homeId": 12, "homeTeam": "Arizona", "homePoints": 37, "awayId": 24, "awayTeam": "Stanford", "awayPoints": 51, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "2001-11-11", "homeId": 66, "homeTeam": "Iowa State", "homePoints": 27, "awayId": 38, "awayTeam": "Colorado", "awayPoints": 40, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "2001-11-11", "homeId": 99, "homeTeam": "LSU", "homePoints": 30, "awayId": 2393, "awayTeam": "Middle Tennessee", "awayPoints": 14, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "2001-11-11", "homeId": 120, "homeTeam": "Maryland", "homePoints": 37, "awayId": 228, "awayTeam": "Clemson", "awayPoints": 20, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "2001-11-11", "homeId": 2579, "homeTeam": "South Carolina", "homePoints": 17, "awayId": 57, "awayTeam": "Florida", "awayPoints": 54, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "2001-11-16", "homeId": 151, "homeTeam": "East Carolina", "homePoints": 34, "awayId": 97, "awayTeam": "Louisville", "awayPoints": 39, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "2001-11-17", "homeId": 2, "homeTeam": "Auburn", "homePoints": 7, "awayId": 333, "awayTeam": "Alabama", "awayPoints": 31, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "2001-11-17", "homeId": 8, "homeTeam": "Arkansas", "homePoints": 24, "awayId": 344, "awayTeam": "Mississippi State", "awayPoints": 21, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "2001-11-17", "homeId": 24, "homeTeam": "Stanford", "homePoints": 35, "awayId": 25, "awayTeam": "California", "awayPoints": 28, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "2001-11-17", "homeId": 30, "homeTeam": "USC", "homePoints": 27, "awayId": 26, "awayTeam": "UCLA", "awayPoints": 0, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "2001-11-17", "homeId": 77, "homeTeam": "Northwestern", "homePoints": 42, "awayId": 189, "awayTeam": "Bowling Green", "awayPoints": 43, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "2001-11-17", "homeId": 87, "homeTeam": "Notre Dame", "homePoints": 34, "awayId": 2426, "awayTeam": "Navy", "awayPoints": 16, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "2001-11-17", "homeId": 96, "homeTeam": "Kentucky", "homePoints": 35, "awayId": 2633, "awayTeam": "Tennessee", "awayPoints": 38, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "2001-11-17", "homeId": 145, "homeTeam": "Ole Miss", "homePoints": 15, "awayId": 61, "awayTeam": "Georgia", "awayPoints": 35, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "2001-11-17", "homeId": 153, "homeTeam": "North Carolina", "homePoints": 52, "awayId": 150, "awayTeam": "Duke", "awayPoints": 17, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "2001-11-17", "homeId": 154, "homeTeam": "Wake Forest", "homePoints": 33, "awayId": 59, "awayTeam": "Georgia Tech", "awayPoints": 38, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "2001-11-17", "homeId": 164, "homeTeam": "Rutgers", "homePoints": 7, "awayId": 103, "awayTeam": "Boston College", "awayPoints": 38, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "2001-11-17", "homeId": 167, "homeTeam": "New Mexico", "homePoints": 17, "awayId": 36, "awayTeam": "Colorado State", "awayPoints": 24, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "2001-11-17", "homeId": 194, "homeTeam": "Ohio State", "homePoints": 22, "awayId": 356, "awayTeam": "Illinois", "awayPoints": 34, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "2001-11-17", "homeId": 204, "homeTeam": "Oregon State", "homePoints": 45, "awayId": 2464, "awayTeam": "Northern Arizona", "awayPoints": 10, "neutral": false, "awayDivision": "fcs" },
+    { "week": 13, "seasonType": "regular", "date": "2001-11-17", "homeId": 258, "homeTeam": "Virginia", "homePoints": 17, "awayId": 259, "awayTeam": "Virginia Tech", "awayPoints": 31, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "2001-11-17", "homeId": 264, "homeTeam": "Washington", "homePoints": 26, "awayId": 265, "awayTeam": "Washington State", "awayPoints": 14, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "2001-11-17", "homeId": 275, "homeTeam": "Wisconsin", "homePoints": 17, "awayId": 130, "awayTeam": "Michigan", "awayPoints": 20, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "2001-11-17", "homeId": 276, "homeTeam": "Marshall", "homePoints": 42, "awayId": 195, "awayTeam": "Ohio", "awayPoints": 18, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "2001-11-17", "homeId": 2306, "homeTeam": "Kansas State", "homePoints": 40, "awayId": 2348, "awayTeam": "Louisiana Tech", "awayPoints": 7, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "2001-11-17", "homeId": 2390, "homeTeam": "Miami", "homePoints": 59, "awayId": 183, "awayTeam": "Syracuse", "awayPoints": 0, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "2001-11-17", "homeId": 2440, "homeTeam": "Nevada", "homePoints": 14, "awayId": 278, "awayTeam": "Fresno State", "awayPoints": 61, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "2001-11-17", "homeId": 2509, "homeTeam": "Purdue", "homePoints": 24, "awayId": 127, "awayTeam": "Michigan State", "awayPoints": 14, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "2001-11-17", "homeId": 2579, "homeTeam": "South Carolina", "homePoints": 20, "awayId": 228, "awayTeam": "Clemson", "awayPoints": 15, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "2001-11-17", "homeId": 2641, "homeTeam": "Texas Tech", "homePoints": 13, "awayId": 201, "awayTeam": "Oklahoma", "awayPoints": 30, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "2001-11-18", "homeId": 57, "homeTeam": "Florida", "homePoints": 37, "awayId": 52, "awayTeam": "Florida State", "awayPoints": 13, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "2001-11-18", "homeId": 152, "homeTeam": "NC State", "homePoints": 19, "awayId": 120, "awayTeam": "Maryland", "awayPoints": 23, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "2001-11-18", "homeId": 252, "homeTeam": "BYU", "homePoints": 24, "awayId": 254, "awayTeam": "Utah", "awayPoints": 21, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "2001-11-18", "homeId": 2649, "homeTeam": "Toledo", "homePoints": 28, "awayId": 2199, "awayTeam": "Eastern Michigan", "awayPoints": 7, "neutral": false },
+    { "week": 14, "seasonType": "regular", "date": "2001-11-22", "homeId": 356, "homeTeam": "Illinois", "homePoints": 34, "awayId": 77, "awayTeam": "Northwestern", "awayPoints": 28, "neutral": false },
+    { "week": 14, "seasonType": "regular", "date": "2001-11-23", "homeId": 38, "homeTeam": "Colorado", "homePoints": 62, "awayId": 158, "awayTeam": "Nebraska", "awayPoints": 36, "neutral": false },
+    { "week": 14, "seasonType": "regular", "date": "2001-11-23", "homeId": 99, "homeTeam": "LSU", "homePoints": 41, "awayId": 8, "awayTeam": "Arkansas", "awayPoints": 38, "neutral": false },
+    { "week": 14, "seasonType": "regular", "date": "2001-11-23", "homeId": 245, "homeTeam": "Texas A&M", "homePoints": 7, "awayId": 251, "awayTeam": "Texas", "awayPoints": 21, "neutral": false },
+    { "week": 14, "seasonType": "regular", "date": "2001-11-23", "homeId": 278, "homeTeam": "Fresno State", "homePoints": 40, "awayId": 23, "awayTeam": "San José State", "awayPoints": 21, "neutral": false },
+    { "week": 14, "seasonType": "regular", "date": "2001-11-23", "homeId": 344, "homeTeam": "Mississippi State", "homePoints": 36, "awayId": 145, "awayTeam": "Ole Miss", "awayPoints": 28, "neutral": false },
+    { "week": 14, "seasonType": "regular", "date": "2001-11-23", "homeId": 2628, "homeTeam": "TCU", "homePoints": 37, "awayId": 97, "awayTeam": "Louisville", "awayPoints": 22, "neutral": false },
+    { "week": 14, "seasonType": "regular", "date": "2001-11-24", "homeId": 84, "homeTeam": "Indiana", "homePoints": 13, "awayId": 2509, "awayTeam": "Purdue", "awayPoints": 7, "neutral": false },
+    { "week": 14, "seasonType": "regular", "date": "2001-11-24", "homeId": 127, "homeTeam": "Michigan State", "homePoints": 37, "awayId": 213, "awayTeam": "Penn State", "awayPoints": 42, "neutral": false },
+    { "week": 14, "seasonType": "regular", "date": "2001-11-24", "homeId": 130, "homeTeam": "Michigan", "homePoints": 20, "awayId": 194, "awayTeam": "Ohio State", "awayPoints": 26, "neutral": false },
+    { "week": 14, "seasonType": "regular", "date": "2001-11-24", "homeId": 135, "homeTeam": "Minnesota", "homePoints": 42, "awayId": 275, "awayTeam": "Wisconsin", "awayPoints": 31, "neutral": false },
+    { "week": 14, "seasonType": "regular", "date": "2001-11-24", "homeId": 189, "homeTeam": "Bowling Green", "homePoints": 56, "awayId": 2649, "awayTeam": "Toledo", "awayPoints": 21, "neutral": false },
+    { "week": 14, "seasonType": "regular", "date": "2001-11-24", "homeId": 201, "homeTeam": "Oklahoma", "homePoints": 13, "awayId": 197, "awayTeam": "Oklahoma State", "awayPoints": 16, "neutral": false },
+    { "week": 14, "seasonType": "regular", "date": "2001-11-24", "homeId": 2306, "homeTeam": "Kansas State", "homePoints": 24, "awayId": 142, "awayTeam": "Missouri", "awayPoints": 3, "neutral": false },
+    { "week": 14, "seasonType": "regular", "date": "2001-11-24", "homeId": 2633, "homeTeam": "Tennessee", "homePoints": 38, "awayId": 238, "awayTeam": "Vanderbilt", "awayPoints": 0, "neutral": false },
+    { "week": 14, "seasonType": "regular", "date": "2001-11-25", "homeId": 24, "homeTeam": "Stanford", "homePoints": 17, "awayId": 87, "awayTeam": "Notre Dame", "awayPoints": 13, "neutral": false },
+    { "week": 14, "seasonType": "regular", "date": "2001-11-25", "homeId": 59, "homeTeam": "Georgia Tech", "homePoints": 17, "awayId": 61, "awayTeam": "Georgia", "awayPoints": 31, "neutral": false },
+    { "week": 14, "seasonType": "regular", "date": "2001-11-25", "homeId": 183, "homeTeam": "Syracuse", "homePoints": 39, "awayId": 103, "awayTeam": "Boston College", "awayPoints": 28, "neutral": false },
+    { "week": 14, "seasonType": "regular", "date": "2001-11-25", "homeId": 276, "homeTeam": "Marshall", "homePoints": 38, "awayId": 2754, "awayTeam": "Youngstown State", "awayPoints": 24, "neutral": false, "awayDivision": "fcs" },
+    { "week": 14, "seasonType": "regular", "date": "2001-11-25", "homeId": 2390, "homeTeam": "Miami", "homePoints": 65, "awayId": 264, "awayTeam": "Washington", "awayPoints": 7, "neutral": false },
+    { "week": 15, "seasonType": "regular", "date": "2001-11-30", "homeId": 333, "homeTeam": "Alabama", "homePoints": 28, "awayId": 2572, "awayTeam": "Southern Miss", "awayPoints": 15, "neutral": false },
+    { "week": 15, "seasonType": "regular", "date": "2001-12-01", "homeId": 23, "homeTeam": "San José State", "homePoints": 14, "awayId": 24, "awayTeam": "Stanford", "awayPoints": 41, "neutral": false },
+    { "week": 15, "seasonType": "regular", "date": "2001-12-01", "homeId": 26, "homeTeam": "UCLA", "homePoints": 52, "awayId": 9, "awayTeam": "Arizona State", "awayPoints": 42, "neutral": false },
+    { "week": 15, "seasonType": "regular", "date": "2001-12-01", "homeId": 52, "homeTeam": "Florida State", "homePoints": 28, "awayId": 59, "awayTeam": "Georgia Tech", "awayPoints": 17, "neutral": false },
+    { "week": 15, "seasonType": "regular", "date": "2001-12-01", "homeId": 57, "homeTeam": "Florida", "homePoints": 32, "awayId": 2633, "awayTeam": "Tennessee", "awayPoints": 34, "neutral": false },
+    { "week": 15, "seasonType": "regular", "date": "2001-12-01", "homeId": 61, "homeTeam": "Georgia", "homePoints": 35, "awayId": 248, "awayTeam": "Houston", "awayPoints": 7, "neutral": false },
+    { "week": 15, "seasonType": "regular", "date": "2001-12-01", "homeId": 127, "homeTeam": "Michigan State", "homePoints": 55, "awayId": 142, "awayTeam": "Missouri", "awayPoints": 7, "neutral": false },
+    { "week": 15, "seasonType": "regular", "date": "2001-12-01", "homeId": 153, "homeTeam": "North Carolina", "homePoints": 19, "awayId": 2567, "awayTeam": "SMU", "awayPoints": 10, "neutral": false },
+    { "week": 15, "seasonType": "regular", "date": "2001-12-01", "homeId": 228, "homeTeam": "Clemson", "homePoints": 59, "awayId": 150, "awayTeam": "Duke", "awayPoints": 31, "neutral": false },
+    { "week": 15, "seasonType": "regular", "date": "2001-12-01", "homeId": 259, "homeTeam": "Virginia Tech", "homePoints": 24, "awayId": 2390, "awayTeam": "Miami", "awayPoints": 26, "neutral": false },
+    { "week": 15, "seasonType": "regular", "date": "2001-12-01", "homeId": 278, "homeTeam": "Fresno State", "homePoints": 70, "awayId": 328, "awayTeam": "Utah State", "awayPoints": 21, "neutral": false },
+    { "week": 15, "seasonType": "regular", "date": "2001-12-01", "homeId": 2483, "homeTeam": "Oregon", "homePoints": 17, "awayId": 204, "awayTeam": "Oregon State", "awayPoints": 14, "neutral": false },
+    { "week": 15, "seasonType": "regular", "date": "2001-12-01", "homeId": 2509, "homeTeam": "Purdue", "homePoints": 18, "awayId": 87, "awayTeam": "Notre Dame", "awayPoints": 24, "neutral": false },
+    { "week": 15, "seasonType": "regular", "date": "2001-12-01", "homeId": 2649, "homeTeam": "Toledo", "homePoints": 41, "awayId": 276, "awayTeam": "Marshall", "awayPoints": 36, "neutral": false },
+    { "week": 15, "seasonType": "regular", "date": "2001-12-02", "homeId": 99, "homeTeam": "LSU", "homePoints": 27, "awayId": 2, "awayTeam": "Auburn", "awayPoints": 14, "neutral": false },
+    { "week": 15, "seasonType": "regular", "date": "2001-12-02", "homeId": 251, "homeTeam": "Texas", "homePoints": 37, "awayId": 38, "awayTeam": "Colorado", "awayPoints": 39, "neutral": false },
+    { "week": 15, "seasonType": "regular", "date": "2001-12-02", "homeId": 344, "homeTeam": "Mississippi State", "homePoints": 38, "awayId": 252, "awayTeam": "BYU", "awayPoints": 41, "neutral": false },
+    { "week": 16, "seasonType": "regular", "date": "2001-12-08", "homeId": 62, "homeTeam": "Hawai'i", "homePoints": 72, "awayId": 252, "awayTeam": "BYU", "awayPoints": 45, "neutral": false },
+    { "week": 16, "seasonType": "regular", "date": "2001-12-09", "homeId": 99, "homeTeam": "LSU", "homePoints": 31, "awayId": 2633, "awayTeam": "Tennessee", "awayPoints": 20, "neutral": false },
+    { "week": 1, "seasonType": "postseason", "date": "2001-12-19", "homeId": 36, "homeTeam": "Colorado State", "homePoints": 45, "awayId": 249, "awayTeam": "North Texas", "awayPoints": 20, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "2001-12-20", "homeId": 276, "homeTeam": "Marshall", "homePoints": 64, "awayId": 151, "awayTeam": "East Carolina", "awayPoints": 61, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "2001-12-27", "homeId": 24, "homeTeam": "Stanford", "homePoints": 14, "awayId": 59, "awayTeam": "Georgia Tech", "awayPoints": 24, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "2001-12-28", "homeId": 61, "homeTeam": "Georgia", "homePoints": 16, "awayId": 103, "awayTeam": "Boston College", "awayPoints": 20, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "2001-12-28", "homeId": 66, "homeTeam": "Iowa State", "homePoints": 13, "awayId": 333, "awayTeam": "Alabama", "awayPoints": 14, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "2001-12-28", "homeId": 245, "homeTeam": "Texas A&M", "homePoints": 28, "awayId": 2628, "awayTeam": "TCU", "awayPoints": 9, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "2001-12-29", "homeId": 251, "homeTeam": "Texas", "homePoints": 47, "awayId": 264, "awayTeam": "Washington", "awayPoints": 43, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "2001-12-29", "homeId": 2306, "homeTeam": "Kansas State", "homePoints": 3, "awayId": 183, "awayTeam": "Syracuse", "awayPoints": 26, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "2001-12-29", "homeId": 2649, "homeTeam": "Toledo", "homePoints": 23, "awayId": 2132, "awayTeam": "Cincinnati", "awayPoints": 16, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "2001-12-31", "homeId": 252, "homeTeam": "BYU", "homePoints": 10, "awayId": 97, "awayTeam": "Louisville", "awayPoints": 28, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "2001-12-31", "homeId": 265, "homeTeam": "Washington State", "homePoints": 33, "awayId": 2509, "awayTeam": "Purdue", "awayPoints": 27, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "2001-12-31", "homeId": 278, "homeTeam": "Fresno State", "homePoints": 35, "awayId": 127, "awayTeam": "Michigan State", "awayPoints": 44, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "2001-12-31", "homeId": 2348, "homeTeam": "Louisiana Tech", "homePoints": 24, "awayId": 228, "awayTeam": "Clemson", "awayPoints": 49, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "2002-01-01", "homeId": 2, "homeTeam": "Auburn", "homePoints": 10, "awayId": 153, "awayTeam": "North Carolina", "awayPoints": 16, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "2002-01-01", "homeId": 201, "homeTeam": "Oklahoma", "homePoints": 10, "awayId": 8, "awayTeam": "Arkansas", "awayPoints": 3, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "2002-01-01", "homeId": 259, "homeTeam": "Virginia Tech", "homePoints": 17, "awayId": 52, "awayTeam": "Florida State", "awayPoints": 30, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "2002-01-01", "homeId": 2483, "homeTeam": "Oregon", "homePoints": 38, "awayId": 38, "awayTeam": "Colorado", "awayPoints": 16, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "2002-01-01", "homeId": 2579, "homeTeam": "South Carolina", "homePoints": 31, "awayId": 194, "awayTeam": "Ohio State", "awayPoints": 28, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "2002-01-01", "homeId": 2633, "homeTeam": "Tennessee", "homePoints": 45, "awayId": 130, "awayTeam": "Michigan", "awayPoints": 17, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "2002-01-02", "homeId": 356, "homeTeam": "Illinois", "homePoints": 34, "awayId": 99, "awayTeam": "LSU", "awayPoints": 47, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "2002-01-03", "homeId": 57, "homeTeam": "Florida", "homePoints": 56, "awayId": 120, "awayTeam": "Maryland", "awayPoints": 23, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "2002-01-04", "homeId": 2390, "homeTeam": "Miami", "homePoints": 37, "awayId": 158, "awayTeam": "Nebraska", "awayPoints": 14, "neutral": true, "event": "Bowl game" }
+  ]
 }

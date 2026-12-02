@@ -2,8 +2,9 @@
 # JSON in public/data, and redeploys the site. Needs the CFBD_API_KEY repo secret.
 #
 # Polls come out Sunday (AP, Coaches) and Tuesday night (CFP), so this runs
-# Monday and Wednesday mornings, August through January. Each run uses 2 CFBD
-# calls (/rankings for the season, /teams). Run it by hand from the Actions tab.
+# Monday and Wednesday mornings, August through January. Each run uses 3 CFBD
+# calls (/rankings and /games for the season, /teams). Run it by hand from the
+# Actions tab.
 name: Refresh poll data
 
 on:

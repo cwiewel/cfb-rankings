@@ -1,5 +1,6 @@
 import { useMemo } from 'react';
 import type { HistorySeason } from '../data/types';
+import { historyRecord } from './HistoryTooltip';
 import { historyNotes, type HistoryNoteItem, type HistoryNoteKey } from '../lib/historyNotes';
 
 interface Props {
@@ -72,6 +73,7 @@ export function HistoryNotes({ seasons, start, end, teamName, onPickTeam, onOpen
           {rankText(item.from)} → {rankText(item.to)}
         </span>
       )}
+      {item.year != null && <SeasonRecord seasons={seasons} year={item.year} teamId={item.teamId} />}
       {item.year != null && (
         <button
           type="button"
@@ -122,4 +124,11 @@ export function HistoryNotes({ seasons, start, end, teamName, onPickTeam, onOpen
       })}
     </section>
   );
+}
+
+/** The team's record that season ("13–2"), or nothing without game data. */
+function SeasonRecord({ seasons, year, teamId }: { seasons: HistorySeason[]; year: number; teamId: string }) {
+  const entry = seasons.find((s) => s.year === year)?.ranks.find((e) => String(e.teamId) === teamId);
+  const record = historyRecord(entry);
+  return record ? <span className="mover-game">{record}</span> : null;
 }

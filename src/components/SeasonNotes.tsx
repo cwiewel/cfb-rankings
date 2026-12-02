@@ -1,8 +1,11 @@
 import { useMemo } from 'react';
-import type { Poll, RankEntry } from '../data/types';
+import type { Poll, RankEntry, Season } from '../data/types';
+import { GamesSince } from './WeekMovers';
 import { seasonNotes, type NoteKey, type NoteMove } from '../lib/seasonNotes';
 
 interface Props {
+  /** The season the poll belongs to, for its games. */
+  season: Season;
   poll: Poll;
   /** Selected range of releases; the notes cover only these. */
   start: number;
@@ -51,7 +54,7 @@ const SHOWS_CHANGE: NoteKey[] = ['biggest-rise', 'biggest-fall', 'span-gain', 's
  * moves, entries and exits, and the biggest changes from the first poll in
  * the range to the last. Click a team to highlight it, or a week to see who moved.
  */
-export function SeasonNotes({ poll, start, end, teamName, onPickTeam, onFocusWeek, onPreviewWeek }: Props) {
+export function SeasonNotes({ season, poll, start, end, teamName, onPickTeam, onFocusWeek, onPreviewWeek }: Props) {
   const notes = useMemo(() => seasonNotes(poll, start, end), [poll, start, end]);
   const first = poll.releases[start]?.label ?? '';
   const last = poll.releases[end]?.label ?? '';
@@ -72,6 +75,7 @@ export function SeasonNotes({ poll, start, end, teamName, onPickTeam, onFocusWee
       <span className="mover-detail">
         {rankText(m.from)} → {rankText(m.to)}
       </span>
+      {m.column != null && <GamesSince season={season} poll={poll} column={m.column} teamId={Number(m.teamId)} />}
       {m.column != null && (
         <button
           type="button"

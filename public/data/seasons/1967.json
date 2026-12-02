@@ -24,7 +24,8 @@
             { "teamId": 26, "rank": 8, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "AAWU" },
             { "teamId": 2633, "rank": 9, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "SEC" },
             { "teamId": 38, "rank": 10, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big 8" }
-          ]
+          ],
+          "gamesThrough": 1
         },
         {
           "index": 1,
@@ -45,7 +46,8 @@
             { "teamId": 2390, "rank": 8, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "FBS Independents" },
             { "teamId": 38, "rank": 9, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big 8" },
             { "teamId": 158, "rank": 10, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big 8" }
-          ]
+          ],
+          "gamesThrough": 2
         },
         {
           "index": 2,
@@ -66,7 +68,8 @@
             { "teamId": 251, "rank": 8, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Southwest" },
             { "teamId": 333, "rank": 9, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "SEC" },
             { "teamId": 2509, "rank": 10, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big Ten" }
-          ]
+          ],
+          "gamesThrough": 3
         },
         {
           "index": 3,
@@ -87,7 +90,8 @@
             { "teamId": 38, "rank": 8, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big 8" },
             { "teamId": 333, "rank": 9, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "SEC" },
             { "teamId": 2641, "rank": 10, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Southwest" }
-          ]
+          ],
+          "gamesThrough": 4
         },
         {
           "index": 4,
@@ -108,7 +112,8 @@
             { "teamId": 158, "rank": 8, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big 8" },
             { "teamId": 152, "rank": 9, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "ACC" },
             { "teamId": 248, "rank": 10, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "FBS Independents" }
-          ]
+          ],
+          "gamesThrough": 5
         },
         {
           "index": 5,
@@ -129,7 +134,8 @@
             { "teamId": 61, "rank": 8, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "SEC" },
             { "teamId": 248, "rank": 9, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "FBS Independents" },
             { "teamId": 2751, "rank": 10, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Western Athletic" }
-          ]
+          ],
+          "gamesThrough": 6
         },
         {
           "index": 6,
@@ -150,7 +156,8 @@
             { "teamId": 2751, "rank": 8, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Western Athletic" },
             { "teamId": 248, "rank": 9, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "FBS Independents" },
             { "teamId": 84, "rank": 10, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big Ten" }
-          ]
+          ],
+          "gamesThrough": 7
         },
         {
           "index": 7,
@@ -171,7 +178,8 @@
             { "teamId": 2751, "rank": 8, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Western Athletic" },
             { "teamId": 38, "rank": 9, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big 8" },
             { "teamId": 87, "rank": 10, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "FBS Independents" }
-          ]
+          ],
+          "gamesThrough": 8
         },
         {
           "index": 8,
@@ -192,7 +200,8 @@
             { "teamId": 201, "rank": 8, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big 8" },
             { "teamId": 87, "rank": 9, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "FBS Independents" },
             { "teamId": 248, "rank": 10, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "FBS Independents" }
-          ]
+          ],
+          "gamesThrough": 9
         },
         {
           "index": 9,
@@ -213,7 +222,8 @@
             { "teamId": 204, "rank": 8, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "AAWU" },
             { "teamId": 87, "rank": 9, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "FBS Independents" },
             { "teamId": 152, "rank": 10, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "ACC" }
-          ]
+          ],
+          "gamesThrough": 10
         },
         {
           "index": 10,
@@ -234,7 +244,8 @@
             { "teamId": 204, "rank": 8, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "AAWU" },
             { "teamId": 333, "rank": 9, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "SEC" },
             { "teamId": 248, "rank": 10, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "FBS Independents" }
-          ]
+          ],
+          "gamesThrough": 11
         },
         {
           "index": 11,
@@ -255,9 +266,194 @@
             { "teamId": 333, "rank": 8, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "SEC" },
             { "teamId": 2509, "rank": 9, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big Ten" },
             { "teamId": 213, "rank": 10, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "FBS Independents" }
-          ]
+          ],
+          "gamesThrough": 99
         }
-      ]
+      ],
+      "gameWeekOffset": 0
     }
-  }
+  },
+  "games": [
+    { "week": 2, "seasonType": "regular", "date": "1967-09-15", "homeId": 30, "homeTeam": "USC", "homePoints": 49, "awayId": 265, "awayTeam": "Washington State", "awayPoints": 0, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "1967-09-15", "homeId": 248, "homeTeam": "Houston", "homePoints": 33, "awayId": 52, "awayTeam": "Florida State", "awayPoints": 13, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "1967-09-16", "homeId": 12, "homeTeam": "Arizona", "homePoints": 17, "awayId": 2751, "awayTeam": "Wyoming", "awayPoints": 36, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "1967-09-16", "homeId": 26, "homeTeam": "UCLA", "homePoints": 20, "awayId": 2633, "awayTeam": "Tennessee", "awayPoints": 16, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "1967-09-16", "homeId": 38, "homeTeam": "Colorado", "homePoints": 27, "awayId": 239, "awayTeam": "Baylor", "awayPoints": 7, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "1967-09-16", "homeId": 152, "homeTeam": "NC State", "homePoints": 13, "awayId": 153, "awayTeam": "North Carolina", "awayPoints": 7, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "1967-09-16", "homeId": 204, "homeTeam": "Oregon State", "homePoints": 13, "awayId": 24, "awayTeam": "Stanford", "awayPoints": 7, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "1967-09-16", "homeId": 264, "homeTeam": "Washington", "homePoints": 7, "awayId": 158, "awayTeam": "Nebraska", "awayPoints": 17, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1967-09-23", "homeId": 9, "homeTeam": "Arizona State", "homePoints": 21, "awayId": 204, "awayTeam": "Oregon State", "awayPoints": 27, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1967-09-23", "homeId": 30, "homeTeam": "USC", "homePoints": 17, "awayId": 251, "awayTeam": "Texas", "awayPoints": 13, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1967-09-23", "homeId": 52, "homeTeam": "Florida State", "homePoints": 37, "awayId": 333, "awayTeam": "Alabama", "awayPoints": 37, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1967-09-23", "homeId": 61, "homeTeam": "Georgia", "homePoints": 30, "awayId": 344, "awayTeam": "Mississippi State", "awayPoints": 0, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1967-09-23", "homeId": 77, "homeTeam": "Northwestern", "homePoints": 12, "awayId": 2390, "awayTeam": "Miami", "awayPoints": 7, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1967-09-23", "homeId": 84, "homeTeam": "Indiana", "homePoints": 12, "awayId": 96, "awayTeam": "Kentucky", "awayPoints": 10, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1967-09-23", "homeId": 87, "homeTeam": "Notre Dame", "homePoints": 41, "awayId": 25, "awayTeam": "California", "awayPoints": 8, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1967-09-23", "homeId": 127, "homeTeam": "Michigan State", "homePoints": 7, "awayId": 248, "awayTeam": "Houston", "awayPoints": 37, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1967-09-23", "homeId": 152, "homeTeam": "NC State", "homePoints": 24, "awayId": 2084, "awayTeam": "Buffalo", "awayPoints": 6, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1967-09-23", "homeId": 201, "homeTeam": "Oklahoma", "homePoints": 21, "awayId": 265, "awayTeam": "Washington State", "awayPoints": 0, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1967-09-23", "homeId": 221, "homeTeam": "Pittsburgh", "homePoints": 8, "awayId": 26, "awayTeam": "UCLA", "awayPoints": 40, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1967-09-23", "homeId": 245, "homeTeam": "Texas A&M", "homePoints": 20, "awayId": 2509, "awayTeam": "Purdue", "awayPoints": 24, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1967-09-23", "homeId": 2426, "homeTeam": "Navy", "homePoints": 23, "awayId": 213, "awayTeam": "Penn State", "awayPoints": 22, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1967-09-23", "homeId": 2483, "homeTeam": "Oregon", "homePoints": 13, "awayId": 38, "awayTeam": "Colorado", "awayPoints": 17, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1967-09-23", "homeId": 2641, "homeTeam": "Texas Tech", "homePoints": 52, "awayId": 66, "awayTeam": "Iowa State", "awayPoints": 0, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1967-09-23", "homeId": 2751, "homeTeam": "Wyoming", "homePoints": 37, "awayId": 2005, "awayTeam": "Air Force", "awayPoints": 10, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "1967-09-29", "homeId": 248, "homeTeam": "Houston", "homePoints": 50, "awayId": 154, "awayTeam": "Wake Forest", "awayPoints": 6, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "1967-09-29", "homeId": 2390, "homeTeam": "Miami", "homePoints": 8, "awayId": 213, "awayTeam": "Penn State", "awayPoints": 17, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "1967-09-30", "homeId": 52, "homeTeam": "Florida State", "homePoints": 10, "awayId": 152, "awayTeam": "NC State", "awayPoints": 20, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "1967-09-30", "homeId": 84, "homeTeam": "Indiana", "homePoints": 18, "awayId": 2305, "awayTeam": "Kansas", "awayPoints": 15, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "1967-09-30", "homeId": 127, "homeTeam": "Michigan State", "homePoints": 17, "awayId": 30, "awayTeam": "USC", "awayPoints": 21, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "1967-09-30", "homeId": 158, "homeTeam": "Nebraska", "homePoints": 7, "awayId": 135, "awayTeam": "Minnesota", "awayPoints": 0, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "1967-09-30", "homeId": 201, "homeTeam": "Oklahoma", "homePoints": 35, "awayId": 120, "awayTeam": "Maryland", "awayPoints": 0, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "1967-09-30", "homeId": 228, "homeTeam": "Clemson", "homePoints": 17, "awayId": 61, "awayTeam": "Georgia", "awayPoints": 24, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "1967-09-30", "homeId": 251, "homeTeam": "Texas", "homePoints": 13, "awayId": 2641, "awayTeam": "Texas Tech", "awayPoints": 19, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "1967-09-30", "homeId": 265, "homeTeam": "Washington State", "homePoints": 23, "awayId": 26, "awayTeam": "UCLA", "awayPoints": 51, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "1967-09-30", "homeId": 333, "homeTeam": "Alabama", "homePoints": 25, "awayId": 2572, "awayTeam": "Southern Miss", "awayPoints": 3, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "1967-09-30", "homeId": 2294, "homeTeam": "Iowa", "homePoints": 18, "awayId": 204, "awayTeam": "Oregon State", "awayPoints": 38, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "1967-09-30", "homeId": 2509, "homeTeam": "Purdue", "homePoints": 28, "awayId": 87, "awayTeam": "Notre Dame", "awayPoints": 21, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "1967-09-30", "homeId": 2633, "homeTeam": "Tennessee", "homePoints": 27, "awayId": 2, "awayTeam": "Auburn", "awayPoints": 13, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "1967-09-30", "homeId": 2751, "homeTeam": "Wyoming", "homePoints": 13, "awayId": 36, "awayTeam": "Colorado State", "awayPoints": 10, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "1967-10-06", "homeId": 2390, "homeTeam": "Miami", "homePoints": 34, "awayId": 2655, "awayTeam": "Tulane", "awayPoints": 14, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "1967-10-07", "homeId": 30, "homeTeam": "USC", "homePoints": 30, "awayId": 24, "awayTeam": "Stanford", "awayPoints": 0, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "1967-10-07", "homeId": 38, "homeTeam": "Colorado", "homePoints": 34, "awayId": 66, "awayTeam": "Iowa State", "awayPoints": 0, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "1967-10-07", "homeId": 61, "homeTeam": "Georgia", "homePoints": 21, "awayId": 2579, "awayTeam": "South Carolina", "awayPoints": 0, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "1967-10-07", "homeId": 87, "homeTeam": "Notre Dame", "homePoints": 56, "awayId": 2294, "awayTeam": "Iowa", "awayPoints": 6, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "1967-10-07", "homeId": 127, "homeTeam": "Michigan State", "homePoints": 35, "awayId": 275, "awayTeam": "Wisconsin", "awayPoints": 7, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "1967-10-07", "homeId": 213, "homeTeam": "Penn State", "homePoints": 15, "awayId": 26, "awayTeam": "UCLA", "awayPoints": 17, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "1967-10-07", "homeId": 248, "homeTeam": "Houston", "homePoints": 6, "awayId": 152, "awayTeam": "NC State", "awayPoints": 16, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "1967-10-07", "homeId": 251, "homeTeam": "Texas", "homePoints": 19, "awayId": 197, "awayTeam": "Oklahoma State", "awayPoints": 0, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "1967-10-07", "homeId": 264, "homeTeam": "Washington", "homePoints": 13, "awayId": 204, "awayTeam": "Oregon State", "awayPoints": 6, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "1967-10-07", "homeId": 333, "homeTeam": "Alabama", "homePoints": 21, "awayId": 145, "awayTeam": "Ole Miss", "awayPoints": 7, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "1967-10-07", "homeId": 356, "homeTeam": "Illinois", "homePoints": 7, "awayId": 84, "awayTeam": "Indiana", "awayPoints": 20, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "1967-10-07", "homeId": 2306, "homeTeam": "Kansas State", "homePoints": 14, "awayId": 158, "awayTeam": "Nebraska", "awayPoints": 16, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "1967-10-07", "homeId": 2509, "homeTeam": "Purdue", "homePoints": 25, "awayId": 77, "awayTeam": "Northwestern", "awayPoints": 16, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "1967-10-07", "homeId": 2641, "homeTeam": "Texas Tech", "homePoints": 3, "awayId": 344, "awayTeam": "Mississippi State", "awayPoints": 7, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "1967-10-07", "homeId": 2751, "homeTeam": "Wyoming", "homePoints": 26, "awayId": 252, "awayTeam": "BYU", "awayPoints": 10, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1967-10-12", "homeId": 2641, "homeTeam": "Texas Tech", "homePoints": 24, "awayId": 245, "awayTeam": "Texas A&M", "awayPoints": 28, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1967-10-14", "homeId": 26, "homeTeam": "UCLA", "homePoints": 37, "awayId": 25, "awayTeam": "California", "awayPoints": 14, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1967-10-14", "homeId": 38, "homeTeam": "Colorado", "homePoints": 23, "awayId": 142, "awayTeam": "Missouri", "awayPoints": 9, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1967-10-14", "homeId": 84, "homeTeam": "Indiana", "homePoints": 21, "awayId": 2294, "awayTeam": "Iowa", "awayPoints": 17, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1967-10-14", "homeId": 87, "homeTeam": "Notre Dame", "homePoints": 7, "awayId": 30, "awayTeam": "USC", "awayPoints": 24, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1967-10-14", "homeId": 99, "homeTeam": "LSU", "homePoints": 15, "awayId": 2390, "awayTeam": "Miami", "awayPoints": 17, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1967-10-14", "homeId": 103, "homeTeam": "Boston College", "homePoints": 28, "awayId": 213, "awayTeam": "Penn State", "awayPoints": 50, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1967-10-14", "homeId": 120, "homeTeam": "Maryland", "homePoints": 9, "awayId": 152, "awayTeam": "NC State", "awayPoints": 31, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1967-10-14", "homeId": 130, "homeTeam": "Michigan", "homePoints": 0, "awayId": 127, "awayTeam": "Michigan State", "awayPoints": 34, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1967-10-14", "homeId": 145, "homeTeam": "Ole Miss", "homePoints": 29, "awayId": 61, "awayTeam": "Georgia", "awayPoints": 20, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1967-10-14", "homeId": 194, "homeTeam": "Ohio State", "homePoints": 6, "awayId": 2509, "awayTeam": "Purdue", "awayPoints": 41, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1967-10-14", "homeId": 204, "homeTeam": "Oregon State", "homePoints": 13, "awayId": 252, "awayTeam": "BYU", "awayPoints": 31, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1967-10-14", "homeId": 238, "homeTeam": "Vanderbilt", "homePoints": 21, "awayId": 333, "awayTeam": "Alabama", "awayPoints": 35, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1967-10-14", "homeId": 251, "homeTeam": "Texas", "homePoints": 9, "awayId": 201, "awayTeam": "Oklahoma", "awayPoints": 7, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1967-10-14", "homeId": 254, "homeTeam": "Utah", "homePoints": 0, "awayId": 2751, "awayTeam": "Wyoming", "awayPoints": 28, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1967-10-14", "homeId": 2305, "homeTeam": "Kansas", "homePoints": 10, "awayId": 158, "awayTeam": "Nebraska", "awayPoints": 0, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1967-10-14", "homeId": 2633, "homeTeam": "Tennessee", "homePoints": 24, "awayId": 59, "awayTeam": "Georgia Tech", "awayPoints": 13, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1967-10-21", "homeId": 8, "homeTeam": "Arkansas", "homePoints": 12, "awayId": 251, "awayTeam": "Texas", "awayPoints": 21, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1967-10-21", "homeId": 24, "homeTeam": "Stanford", "homePoints": 16, "awayId": 26, "awayTeam": "UCLA", "awayPoints": 21, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1967-10-21", "homeId": 52, "homeTeam": "Florida State", "homePoints": 28, "awayId": 2641, "awayTeam": "Texas Tech", "awayPoints": 12, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1967-10-21", "homeId": 61, "homeTeam": "Georgia", "homePoints": 56, "awayId": 2678, "awayTeam": "VMI", "awayPoints": 6, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1967-10-21", "homeId": 130, "homeTeam": "Michigan", "homePoints": 20, "awayId": 84, "awayTeam": "Indiana", "awayPoints": 27, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1967-10-21", "homeId": 135, "homeTeam": "Minnesota", "homePoints": 21, "awayId": 127, "awayTeam": "Michigan State", "awayPoints": 0, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1967-10-21", "homeId": 152, "homeTeam": "NC State", "homePoints": 24, "awayId": 154, "awayTeam": "Wake Forest", "awayPoints": 7, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1967-10-21", "homeId": 158, "homeTeam": "Nebraska", "homePoints": 16, "awayId": 38, "awayTeam": "Colorado", "awayPoints": 21, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1967-10-21", "homeId": 213, "homeTeam": "Penn State", "homePoints": 21, "awayId": 277, "awayTeam": "West Virginia", "awayPoints": 14, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1967-10-21", "homeId": 221, "homeTeam": "Pittsburgh", "homePoints": 0, "awayId": 2390, "awayTeam": "Miami", "awayPoints": 58, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1967-10-21", "homeId": 264, "homeTeam": "Washington", "homePoints": 6, "awayId": 30, "awayTeam": "USC", "awayPoints": 23, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1967-10-21", "homeId": 333, "homeTeam": "Alabama", "homePoints": 13, "awayId": 2633, "awayTeam": "Tennessee", "awayPoints": 24, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1967-10-21", "homeId": 344, "homeTeam": "Mississippi State", "homePoints": 6, "awayId": 248, "awayTeam": "Houston", "awayPoints": 43, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1967-10-21", "homeId": 356, "homeTeam": "Illinois", "homePoints": 7, "awayId": 87, "awayTeam": "Notre Dame", "awayPoints": 47, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1967-10-21", "homeId": 2306, "homeTeam": "Kansas State", "homePoints": 7, "awayId": 201, "awayTeam": "Oklahoma", "awayPoints": 46, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1967-10-21", "homeId": 2509, "homeTeam": "Purdue", "homePoints": 14, "awayId": 204, "awayTeam": "Oregon State", "awayPoints": 22, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1967-10-21", "homeId": 2751, "homeTeam": "Wyoming", "homePoints": 30, "awayId": 1000063, "awayTeam": "Wichita State", "awayPoints": 7, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1967-10-27", "homeId": 2390, "homeTeam": "Miami", "homePoints": 7, "awayId": 2, "awayTeam": "Auburn", "awayPoints": 0, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1967-10-28", "homeId": 9, "homeTeam": "Arizona State", "homePoints": 13, "awayId": 2751, "awayTeam": "Wyoming", "awayPoints": 15, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1967-10-28", "homeId": 12, "homeTeam": "Arizona", "homePoints": 7, "awayId": 84, "awayTeam": "Indiana", "awayPoints": 42, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1967-10-28", "homeId": 30, "homeTeam": "USC", "homePoints": 28, "awayId": 2483, "awayTeam": "Oregon", "awayPoints": 6, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1967-10-28", "homeId": 38, "homeTeam": "Colorado", "homePoints": 7, "awayId": 197, "awayTeam": "Oklahoma State", "awayPoints": 10, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1967-10-28", "homeId": 87, "homeTeam": "Notre Dame", "homePoints": 24, "awayId": 127, "awayTeam": "Michigan State", "awayPoints": 12, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1967-10-28", "homeId": 96, "homeTeam": "Kentucky", "homePoints": 7, "awayId": 61, "awayTeam": "Georgia", "awayPoints": 31, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1967-10-28", "homeId": 142, "homeTeam": "Missouri", "homePoints": 0, "awayId": 201, "awayTeam": "Oklahoma", "awayPoints": 7, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1967-10-28", "homeId": 145, "homeTeam": "Ole Miss", "homePoints": 14, "awayId": 248, "awayTeam": "Houston", "awayPoints": 13, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1967-10-28", "homeId": 152, "homeTeam": "NC State", "homePoints": 28, "awayId": 150, "awayTeam": "Duke", "awayPoints": 7, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1967-10-28", "homeId": 183, "homeTeam": "Syracuse", "homePoints": 20, "awayId": 213, "awayTeam": "Penn State", "awayPoints": 29, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1967-10-28", "homeId": 204, "homeTeam": "Oregon State", "homePoints": 35, "awayId": 265, "awayTeam": "Washington State", "awayPoints": 7, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1967-10-28", "homeId": 228, "homeTeam": "Clemson", "homePoints": 10, "awayId": 333, "awayTeam": "Alabama", "awayPoints": 13, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1967-10-28", "homeId": 251, "homeTeam": "Texas", "homePoints": 28, "awayId": 242, "awayTeam": "Rice", "awayPoints": 6, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1967-10-28", "homeId": 2294, "homeTeam": "Iowa", "homePoints": 22, "awayId": 2509, "awayTeam": "Purdue", "awayPoints": 41, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1967-10-28", "homeId": 2567, "homeTeam": "SMU", "homePoints": 7, "awayId": 2641, "awayTeam": "Texas Tech", "awayPoints": 21, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1967-10-28", "homeId": 2628, "homeTeam": "TCU", "homePoints": 0, "awayId": 158, "awayTeam": "Nebraska", "awayPoints": 29, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1967-10-28", "homeId": 2633, "homeTeam": "Tennessee", "homePoints": 17, "awayId": 99, "awayTeam": "LSU", "awayPoints": 14, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1967-11-04", "homeId": 23, "homeTeam": "San José State", "homePoints": 7, "awayId": 2751, "awayTeam": "Wyoming", "awayPoints": 28, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1967-11-04", "homeId": 25, "homeTeam": "California", "homePoints": 12, "awayId": 30, "awayTeam": "USC", "awayPoints": 31, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1967-11-04", "homeId": 84, "homeTeam": "Indiana", "homePoints": 14, "awayId": 275, "awayTeam": "Wisconsin", "awayPoints": 9, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1967-11-04", "homeId": 87, "homeTeam": "Notre Dame", "homePoints": 43, "awayId": 2426, "awayTeam": "Navy", "awayPoints": 14, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1967-11-04", "homeId": 120, "homeTeam": "Maryland", "homePoints": 3, "awayId": 213, "awayTeam": "Penn State", "awayPoints": 38, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1967-11-04", "homeId": 127, "homeTeam": "Michigan State", "homePoints": 7, "awayId": 194, "awayTeam": "Ohio State", "awayPoints": 21, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1967-11-04", "homeId": 158, "homeTeam": "Nebraska", "homePoints": 12, "awayId": 66, "awayTeam": "Iowa State", "awayPoints": 0, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1967-11-04", "homeId": 201, "homeTeam": "Oklahoma", "homePoints": 23, "awayId": 38, "awayTeam": "Colorado", "awayPoints": 0, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1967-11-04", "homeId": 204, "homeTeam": "Oregon State", "homePoints": 16, "awayId": 26, "awayTeam": "UCLA", "awayPoints": 16, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1967-11-04", "homeId": 248, "homeTeam": "Houston", "homePoints": 15, "awayId": 61, "awayTeam": "Georgia", "awayPoints": 14, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1967-11-04", "homeId": 258, "homeTeam": "Virginia", "homePoints": 8, "awayId": 152, "awayTeam": "NC State", "awayPoints": 30, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1967-11-04", "homeId": 259, "homeTeam": "Virginia Tech", "homePoints": 7, "awayId": 2390, "awayTeam": "Miami", "awayPoints": 14, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1967-11-04", "homeId": 333, "homeTeam": "Alabama", "homePoints": 13, "awayId": 344, "awayTeam": "Mississippi State", "awayPoints": 0, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1967-11-04", "homeId": 356, "homeTeam": "Illinois", "homePoints": 9, "awayId": 2509, "awayTeam": "Purdue", "awayPoints": 42, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1967-11-04", "homeId": 2567, "homeTeam": "SMU", "homePoints": 28, "awayId": 251, "awayTeam": "Texas", "awayPoints": 35, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1967-11-04", "homeId": 2641, "homeTeam": "Texas Tech", "homePoints": 24, "awayId": 242, "awayTeam": "Rice", "awayPoints": 10, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1967-11-04", "homeId": 1000056, "homeTeam": "Tampa", "homePoints": 0, "awayId": 2633, "awayTeam": "Tennessee", "awayPoints": 38, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1967-11-10", "homeId": 2390, "homeTeam": "Miami", "homePoints": 49, "awayId": 59, "awayTeam": "Georgia Tech", "awayPoints": 7, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1967-11-11", "homeId": 26, "homeTeam": "UCLA", "homePoints": 48, "awayId": 264, "awayTeam": "Washington", "awayPoints": 0, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1967-11-11", "homeId": 38, "homeTeam": "Colorado", "homePoints": 12, "awayId": 2305, "awayTeam": "Kansas", "awayPoints": 8, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1967-11-11", "homeId": 57, "homeTeam": "Florida", "homePoints": 17, "awayId": 61, "awayTeam": "Georgia", "awayPoints": 16, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1967-11-11", "homeId": 66, "homeTeam": "Iowa State", "homePoints": 14, "awayId": 201, "awayTeam": "Oklahoma", "awayPoints": 52, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1967-11-11", "homeId": 99, "homeTeam": "LSU", "homePoints": 6, "awayId": 333, "awayTeam": "Alabama", "awayPoints": 7, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1967-11-11", "homeId": 127, "homeTeam": "Michigan State", "homePoints": 13, "awayId": 84, "awayTeam": "Indiana", "awayPoints": 14, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1967-11-11", "homeId": 158, "homeTeam": "Nebraska", "homePoints": 9, "awayId": 197, "awayTeam": "Oklahoma State", "awayPoints": 0, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1967-11-11", "homeId": 167, "homeTeam": "New Mexico", "homePoints": 6, "awayId": 2751, "awayTeam": "Wyoming", "awayPoints": 42, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1967-11-11", "homeId": 204, "homeTeam": "Oregon State", "homePoints": 3, "awayId": 30, "awayTeam": "USC", "awayPoints": 0, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1967-11-11", "homeId": 213, "homeTeam": "Penn State", "homePoints": 13, "awayId": 152, "awayTeam": "NC State", "awayPoints": 8, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1967-11-11", "homeId": 221, "homeTeam": "Pittsburgh", "homePoints": 0, "awayId": 87, "awayTeam": "Notre Dame", "awayPoints": 38, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1967-11-11", "homeId": 248, "homeTeam": "Houston", "homePoints": 35, "awayId": 235, "awayTeam": "Memphis", "awayPoints": 18, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1967-11-11", "homeId": 251, "homeTeam": "Texas", "homePoints": 24, "awayId": 239, "awayTeam": "Baylor", "awayPoints": 0, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1967-11-11", "homeId": 2509, "homeTeam": "Purdue", "homePoints": 41, "awayId": 135, "awayTeam": "Minnesota", "awayPoints": 12, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1967-11-11", "homeId": 2628, "homeTeam": "TCU", "homePoints": 16, "awayId": 2641, "awayTeam": "Texas Tech", "awayPoints": 0, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1967-11-11", "homeId": 2633, "homeTeam": "Tennessee", "homePoints": 35, "awayId": 2655, "awayTeam": "Tulane", "awayPoints": 14, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "1967-11-18", "homeId": 30, "homeTeam": "USC", "homePoints": 21, "awayId": 26, "awayTeam": "UCLA", "awayPoints": 20, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "1967-11-18", "homeId": 59, "homeTeam": "Georgia Tech", "homePoints": 3, "awayId": 87, "awayTeam": "Notre Dame", "awayPoints": 36, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "1967-11-18", "homeId": 61, "homeTeam": "Georgia", "homePoints": 17, "awayId": 2, "awayTeam": "Auburn", "awayPoints": 0, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "1967-11-18", "homeId": 135, "homeTeam": "Minnesota", "homePoints": 33, "awayId": 84, "awayTeam": "Indiana", "awayPoints": 7, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "1967-11-18", "homeId": 142, "homeTeam": "Missouri", "homePoints": 10, "awayId": 158, "awayTeam": "Nebraska", "awayPoints": 7, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "1967-11-18", "homeId": 201, "homeTeam": "Oklahoma", "homePoints": 14, "awayId": 2305, "awayTeam": "Kansas", "awayPoints": 10, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "1967-11-18", "homeId": 213, "homeTeam": "Penn State", "homePoints": 35, "awayId": 195, "awayTeam": "Ohio", "awayPoints": 14, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "1967-11-18", "homeId": 228, "homeTeam": "Clemson", "homePoints": 14, "awayId": 152, "awayTeam": "NC State", "awayPoints": 6, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "1967-11-18", "homeId": 248, "homeTeam": "Houston", "homePoints": 77, "awayId": 70, "awayTeam": "Idaho", "awayPoints": 6, "neutral": false, "awayDivision": "ii/iii" },
+    { "week": 11, "seasonType": "regular", "date": "1967-11-18", "homeId": 251, "homeTeam": "Texas", "homePoints": 17, "awayId": 2628, "awayTeam": "TCU", "awayPoints": 24, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "1967-11-18", "homeId": 333, "homeTeam": "Alabama", "homePoints": 17, "awayId": 2579, "awayTeam": "South Carolina", "awayPoints": 0, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "1967-11-18", "homeId": 2306, "homeTeam": "Kansas State", "homePoints": 6, "awayId": 38, "awayTeam": "Colorado", "awayPoints": 40, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "1967-11-18", "homeId": 2483, "homeTeam": "Oregon", "homePoints": 10, "awayId": 204, "awayTeam": "Oregon State", "awayPoints": 14, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "1967-11-18", "homeId": 2509, "homeTeam": "Purdue", "homePoints": 21, "awayId": 127, "awayTeam": "Michigan State", "awayPoints": 7, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "1967-11-18", "homeId": 2633, "homeTeam": "Tennessee", "homePoints": 20, "awayId": 145, "awayTeam": "Ole Miss", "awayPoints": 7, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "1967-11-18", "homeId": 2638, "homeTeam": "UTEP", "homePoints": 19, "awayId": 2751, "awayTeam": "Wyoming", "awayPoints": 21, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "1967-11-18", "homeId": 2641, "homeTeam": "Texas Tech", "homePoints": 31, "awayId": 239, "awayTeam": "Baylor", "awayPoints": 29, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "1967-11-23", "homeId": 245, "homeTeam": "Texas A&M", "homePoints": 10, "awayId": 251, "awayTeam": "Texas", "awayPoints": 7, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "1967-11-24", "homeId": 2390, "homeTeam": "Miami", "homePoints": 22, "awayId": 87, "awayTeam": "Notre Dame", "awayPoints": 24, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "1967-11-25", "homeId": 8, "homeTeam": "Arkansas", "homePoints": 27, "awayId": 2641, "awayTeam": "Texas Tech", "awayPoints": 31, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "1967-11-25", "homeId": 26, "homeTeam": "UCLA", "homePoints": 14, "awayId": 183, "awayTeam": "Syracuse", "awayPoints": 32, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "1967-11-25", "homeId": 59, "homeTeam": "Georgia Tech", "homePoints": 14, "awayId": 61, "awayTeam": "Georgia", "awayPoints": 21, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "1967-11-25", "homeId": 84, "homeTeam": "Indiana", "homePoints": 19, "awayId": 2509, "awayTeam": "Purdue", "awayPoints": 14, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "1967-11-25", "homeId": 96, "homeTeam": "Kentucky", "homePoints": 7, "awayId": 2633, "awayTeam": "Tennessee", "awayPoints": 17, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "1967-11-25", "homeId": 127, "homeTeam": "Michigan State", "homePoints": 41, "awayId": 77, "awayTeam": "Northwestern", "awayPoints": 27, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "1967-11-25", "homeId": 158, "homeTeam": "Nebraska", "homePoints": 14, "awayId": 201, "awayTeam": "Oklahoma", "awayPoints": 21, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "1967-11-25", "homeId": 202, "homeTeam": "Tulsa", "homePoints": 22, "awayId": 248, "awayTeam": "Houston", "awayPoints": 13, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "1967-11-25", "homeId": 213, "homeTeam": "Penn State", "homePoints": 42, "awayId": 221, "awayTeam": "Pittsburgh", "awayPoints": 6, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "1967-11-25", "homeId": 2005, "homeTeam": "Air Force", "homePoints": 0, "awayId": 38, "awayTeam": "Colorado", "awayPoints": 33, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "1967-12-02", "homeId": 201, "homeTeam": "Oklahoma", "homePoints": 38, "awayId": 197, "awayTeam": "Oklahoma State", "awayPoints": 14, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "1967-12-02", "homeId": 333, "homeTeam": "Alabama", "homePoints": 7, "awayId": 2, "awayTeam": "Auburn", "awayPoints": 3, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "1967-12-02", "homeId": 2633, "homeTeam": "Tennessee", "homePoints": 41, "awayId": 238, "awayTeam": "Vanderbilt", "awayPoints": 14, "neutral": false },
+    { "week": 14, "seasonType": "regular", "date": "1967-12-09", "homeId": 2390, "homeTeam": "Miami", "homePoints": 20, "awayId": 57, "awayTeam": "Florida", "awayPoints": 13, "neutral": false },
+    { "week": 1, "seasonType": "postseason", "date": "1967-12-16", "homeId": 152, "homeTeam": "NC State", "homePoints": 14, "awayId": 61, "awayTeam": "Georgia", "awayPoints": 7, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "1967-12-23", "homeId": 38, "homeTeam": "Colorado", "homePoints": 31, "awayId": 2390, "awayTeam": "Miami", "awayPoints": 21, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "1967-12-30", "homeId": 213, "homeTeam": "Penn State", "homePoints": 17, "awayId": 52, "awayTeam": "Florida State", "awayPoints": 17, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "1968-01-01", "homeId": 30, "homeTeam": "USC", "homePoints": 14, "awayId": 84, "awayTeam": "Indiana", "awayPoints": 3, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "1968-01-01", "homeId": 99, "homeTeam": "LSU", "homePoints": 20, "awayId": 2751, "awayTeam": "Wyoming", "awayPoints": 13, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "1968-01-01", "homeId": 201, "homeTeam": "Oklahoma", "homePoints": 26, "awayId": 2633, "awayTeam": "Tennessee", "awayPoints": 24, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "1968-01-01", "homeId": 245, "homeTeam": "Texas A&M", "homePoints": 20, "awayId": 333, "awayTeam": "Alabama", "awayPoints": 16, "neutral": true, "event": "Bowl game" }
+  ]
 }

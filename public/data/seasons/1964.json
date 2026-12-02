@@ -24,7 +24,8 @@
             { "teamId": 2, "rank": 8, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "SEC" },
             { "teamId": 183, "rank": 9, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "FBS Independents" },
             { "teamId": 2426, "rank": 10, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "FBS Independents" }
-          ]
+          ],
+          "gamesThrough": 2
         },
         {
           "index": 1,
@@ -45,7 +46,8 @@
             { "teamId": 130, "rank": 8, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big Ten" },
             { "teamId": 87, "rank": 9, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "FBS Independents" },
             { "teamId": 264, "rank": 10, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "AAWU" }
-          ]
+          ],
+          "gamesThrough": 3
         },
         {
           "index": 2,
@@ -66,7 +68,8 @@
             { "teamId": 158, "rank": 8, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big 8" },
             { "teamId": 8, "rank": 9, "tied": true, "points": null, "firstPlaceVotes": null, "conference": "Southwest" },
             { "teamId": 127, "rank": 9, "tied": true, "points": null, "firstPlaceVotes": null, "conference": "Big Ten" }
-          ]
+          ],
+          "gamesThrough": 4
         },
         {
           "index": 3,
@@ -87,7 +90,8 @@
             { "teamId": 8, "rank": 8, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Southwest" },
             { "teamId": 99, "rank": 9, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "SEC" },
             { "teamId": 52, "rank": 10, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "FBS Independents" }
-          ]
+          ],
+          "gamesThrough": 5
         },
         {
           "index": 4,
@@ -108,7 +112,8 @@
             { "teamId": 183, "rank": 8, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "FBS Independents" },
             { "teamId": 57, "rank": 9, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "SEC" },
             { "teamId": 52, "rank": 10, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "FBS Independents" }
-          ]
+          ],
+          "gamesThrough": 6
         },
         {
           "index": 5,
@@ -129,7 +134,8 @@
             { "teamId": 59, "rank": 8, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "FBS Independents" },
             { "teamId": 99, "rank": 9, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "SEC" },
             { "teamId": 57, "rank": 10, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "SEC" }
-          ]
+          ],
+          "gamesThrough": 7
         },
         {
           "index": 6,
@@ -150,7 +156,8 @@
             { "teamId": 99, "rank": 8, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "SEC" },
             { "teamId": 57, "rank": 9, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "SEC" },
             { "teamId": 2509, "rank": 10, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big Ten" }
-          ]
+          ],
+          "gamesThrough": 8
         },
         {
           "index": 7,
@@ -171,7 +178,8 @@
             { "teamId": 204, "rank": 8, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "AAWU" },
             { "teamId": 99, "rank": 9, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "SEC" },
             { "teamId": 59, "rank": 10, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "FBS Independents" }
-          ]
+          ],
+          "gamesThrough": 9
         },
         {
           "index": 8,
@@ -192,7 +200,8 @@
             { "teamId": 99, "rank": 8, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "SEC" },
             { "teamId": 183, "rank": 9, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "FBS Independents" },
             { "teamId": 2483, "rank": 10, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "AAWU" }
-          ]
+          ],
+          "gamesThrough": 10
         },
         {
           "index": 9,
@@ -213,7 +222,8 @@
             { "teamId": 204, "rank": 8, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "AAWU" },
             { "teamId": 194, "rank": 9, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big Ten" },
             { "teamId": 52, "rank": 10, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "FBS Independents" }
-          ]
+          ],
+          "gamesThrough": 11
         },
         {
           "index": 10,
@@ -234,9 +244,215 @@
             { "teamId": 204, "rank": 8, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "AAWU" },
             { "teamId": 194, "rank": 9, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big Ten" },
             { "teamId": 30, "rank": 10, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "AAWU" }
-          ]
+          ],
+          "gamesThrough": 99
         }
-      ]
+      ],
+      "gameWeekOffset": -1
     }
-  }
+  },
+  "games": [
+    { "week": 2, "seasonType": "regular", "date": "1964-09-18", "homeId": 30, "homeTeam": "USC", "homePoints": 21, "awayId": 38, "awayTeam": "Colorado", "awayPoints": 0, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "1964-09-19", "homeId": 2, "homeTeam": "Auburn", "homePoints": 30, "awayId": 248, "awayTeam": "Houston", "awayPoints": 0, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "1964-09-19", "homeId": 8, "homeTeam": "Arkansas", "homePoints": 14, "awayId": 197, "awayTeam": "Oklahoma State", "awayPoints": 10, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "1964-09-19", "homeId": 57, "homeTeam": "Florida", "homePoints": 24, "awayId": 2567, "awayTeam": "SMU", "awayPoints": 8, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "1964-09-19", "homeId": 59, "homeTeam": "Georgia Tech", "homePoints": 14, "awayId": 238, "awayTeam": "Vanderbilt", "awayPoints": 2, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "1964-09-19", "homeId": 77, "homeTeam": "Northwestern", "homePoints": 7, "awayId": 204, "awayTeam": "Oregon State", "awayPoints": 3, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "1964-09-19", "homeId": 96, "homeTeam": "Kentucky", "homePoints": 13, "awayId": 1000019, "awayTeam": "Detroit Mercy", "awayPoints": 6, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "1964-09-19", "homeId": 99, "homeTeam": "LSU", "homePoints": 9, "awayId": 245, "awayTeam": "Texas A&M", "awayPoints": 6, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "1964-09-19", "homeId": 103, "homeTeam": "Boston College", "homePoints": 21, "awayId": 183, "awayTeam": "Syracuse", "awayPoints": 14, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "1964-09-19", "homeId": 120, "homeTeam": "Maryland", "homePoints": 3, "awayId": 201, "awayTeam": "Oklahoma", "awayPoints": 13, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "1964-09-19", "homeId": 145, "homeTeam": "Ole Miss", "homePoints": 30, "awayId": 235, "awayTeam": "Memphis", "awayPoints": 0, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "1964-09-19", "homeId": 158, "homeTeam": "Nebraska", "homePoints": 56, "awayId": 233, "awayTeam": "South Dakota", "awayPoints": 0, "neutral": false, "awayDivision": "ii/iii" },
+    { "week": 2, "seasonType": "regular", "date": "1964-09-19", "homeId": 213, "homeTeam": "Penn State", "homePoints": 8, "awayId": 2426, "awayTeam": "Navy", "awayPoints": 21, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "1964-09-19", "homeId": 251, "homeTeam": "Texas", "homePoints": 31, "awayId": 2655, "awayTeam": "Tulane", "awayPoints": 0, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "1964-09-19", "homeId": 264, "homeTeam": "Washington", "homePoints": 2, "awayId": 2005, "awayTeam": "Air Force", "awayPoints": 3, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "1964-09-19", "homeId": 333, "homeTeam": "Alabama", "homePoints": 31, "awayId": 61, "awayTeam": "Georgia", "awayPoints": 3, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "1964-09-19", "homeId": 2390, "homeTeam": "Miami", "homePoints": 0, "awayId": 52, "awayTeam": "Florida State", "awayPoints": 14, "neutral": false },
+    { "week": 2, "seasonType": "regular", "date": "1964-09-19", "homeId": 2483, "homeTeam": "Oregon", "homePoints": 20, "awayId": 252, "awayTeam": "BYU", "awayPoints": 13, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1964-09-24", "homeId": 264, "homeTeam": "Washington", "homePoints": 35, "awayId": 239, "awayTeam": "Baylor", "awayPoints": 14, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1964-09-26", "homeId": 2, "homeTeam": "Auburn", "homePoints": 3, "awayId": 2633, "awayTeam": "Tennessee", "awayPoints": 0, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1964-09-26", "homeId": 8, "homeTeam": "Arkansas", "homePoints": 31, "awayId": 202, "awayTeam": "Tulsa", "awayPoints": 22, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1964-09-26", "homeId": 25, "homeTeam": "California", "homePoints": 14, "awayId": 356, "awayTeam": "Illinois", "awayPoints": 20, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1964-09-26", "homeId": 38, "homeTeam": "Colorado", "homePoints": 7, "awayId": 204, "awayTeam": "Oregon State", "awayPoints": 14, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1964-09-26", "homeId": 59, "homeTeam": "Georgia Tech", "homePoints": 20, "awayId": 2390, "awayTeam": "Miami", "awayPoints": 0, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1964-09-26", "homeId": 130, "homeTeam": "Michigan", "homePoints": 24, "awayId": 2005, "awayTeam": "Air Force", "awayPoints": 7, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1964-09-26", "homeId": 135, "homeTeam": "Minnesota", "homePoints": 21, "awayId": 158, "awayTeam": "Nebraska", "awayPoints": 26, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1964-09-26", "homeId": 145, "homeTeam": "Ole Miss", "homePoints": 21, "awayId": 96, "awayTeam": "Kentucky", "awayPoints": 27, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1964-09-26", "homeId": 153, "homeTeam": "North Carolina", "homePoints": 21, "awayId": 127, "awayTeam": "Michigan State", "awayPoints": 15, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1964-09-26", "homeId": 183, "homeTeam": "Syracuse", "homePoints": 38, "awayId": 2305, "awayTeam": "Kansas", "awayPoints": 6, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1964-09-26", "homeId": 194, "homeTeam": "Ohio State", "homePoints": 27, "awayId": 2567, "awayTeam": "SMU", "awayPoints": 8, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1964-09-26", "homeId": 201, "homeTeam": "Oklahoma", "homePoints": 14, "awayId": 30, "awayTeam": "USC", "awayPoints": 40, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1964-09-26", "homeId": 242, "homeTeam": "Rice", "homePoints": 0, "awayId": 99, "awayTeam": "LSU", "awayPoints": 3, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1964-09-26", "homeId": 275, "homeTeam": "Wisconsin", "homePoints": 7, "awayId": 87, "awayTeam": "Notre Dame", "awayPoints": 31, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1964-09-26", "homeId": 333, "homeTeam": "Alabama", "homePoints": 36, "awayId": 2655, "awayTeam": "Tulane", "awayPoints": 6, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1964-09-26", "homeId": 344, "homeTeam": "Mississippi State", "homePoints": 13, "awayId": 57, "awayTeam": "Florida", "awayPoints": 16, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1964-09-26", "homeId": 2426, "homeTeam": "Navy", "homePoints": 35, "awayId": 2729, "awayTeam": "William & Mary", "awayPoints": 6, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1964-09-26", "homeId": 2483, "homeTeam": "Oregon", "homePoints": 22, "awayId": 221, "awayTeam": "Pittsburgh", "awayPoints": 13, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1964-09-26", "homeId": 2509, "homeTeam": "Purdue", "homePoints": 17, "awayId": 195, "awayTeam": "Ohio", "awayPoints": 0, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1964-09-26", "homeId": 2628, "homeTeam": "TCU", "homePoints": 0, "awayId": 52, "awayTeam": "Florida State", "awayPoints": 10, "neutral": false },
+    { "week": 3, "seasonType": "regular", "date": "1964-09-26", "homeId": 2641, "homeTeam": "Texas Tech", "homePoints": 0, "awayId": 251, "awayTeam": "Texas", "awayPoints": 23, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "1964-10-03", "homeId": 52, "homeTeam": "Florida State", "homePoints": 36, "awayId": 166, "awayTeam": "New Mexico State", "awayPoints": 0, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "1964-10-03", "homeId": 59, "homeTeam": "Georgia Tech", "homePoints": 14, "awayId": 228, "awayTeam": "Clemson", "awayPoints": 7, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "1964-10-03", "homeId": 66, "homeTeam": "Iowa State", "homePoints": 7, "awayId": 158, "awayTeam": "Nebraska", "awayPoints": 14, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "1964-10-03", "homeId": 77, "homeTeam": "Northwestern", "homePoints": 6, "awayId": 356, "awayTeam": "Illinois", "awayPoints": 17, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "1964-10-03", "homeId": 87, "homeTeam": "Notre Dame", "homePoints": 34, "awayId": 2509, "awayTeam": "Purdue", "awayPoints": 15, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "1964-10-03", "homeId": 96, "homeTeam": "Kentucky", "homePoints": 20, "awayId": 2, "awayTeam": "Auburn", "awayPoints": 0, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "1964-10-03", "homeId": 107, "homeTeam": "Holy Cross", "homePoints": 8, "awayId": 183, "awayTeam": "Syracuse", "awayPoints": 34, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "1964-10-03", "homeId": 127, "homeTeam": "Michigan State", "homePoints": 17, "awayId": 30, "awayTeam": "USC", "awayPoints": 7, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "1964-10-03", "homeId": 130, "homeTeam": "Michigan", "homePoints": 21, "awayId": 2426, "awayTeam": "Navy", "awayPoints": 0, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "1964-10-03", "homeId": 145, "homeTeam": "Ole Miss", "homePoints": 31, "awayId": 248, "awayTeam": "Houston", "awayPoints": 9, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "1964-10-03", "homeId": 194, "homeTeam": "Ohio State", "homePoints": 17, "awayId": 84, "awayTeam": "Indiana", "awayPoints": 9, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "1964-10-03", "homeId": 213, "homeTeam": "Penn State", "homePoints": 14, "awayId": 2483, "awayTeam": "Oregon", "awayPoints": 22, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "1964-10-03", "homeId": 239, "homeTeam": "Baylor", "homePoints": 6, "awayId": 204, "awayTeam": "Oregon State", "awayPoints": 13, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "1964-10-03", "homeId": 251, "homeTeam": "Texas", "homePoints": 17, "awayId": 349, "awayTeam": "Army", "awayPoints": 6, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "1964-10-03", "homeId": 333, "homeTeam": "Alabama", "homePoints": 24, "awayId": 238, "awayTeam": "Vanderbilt", "awayPoints": 0, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "1964-10-03", "homeId": 2294, "homeTeam": "Iowa", "homePoints": 28, "awayId": 264, "awayTeam": "Washington", "awayPoints": 18, "neutral": false },
+    { "week": 4, "seasonType": "regular", "date": "1964-10-03", "homeId": 2628, "homeTeam": "TCU", "homePoints": 6, "awayId": 8, "awayTeam": "Arkansas", "awayPoints": 29, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "1964-10-09", "homeId": 59, "homeTeam": "Georgia Tech", "homePoints": 17, "awayId": 2426, "awayTeam": "Navy", "awayPoints": 0, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "1964-10-10", "homeId": 2, "homeTeam": "Auburn", "homePoints": 33, "awayId": 236, "awayTeam": "Chattanooga", "awayPoints": 12, "neutral": false, "awayDivision": "ii/iii" },
+    { "week": 5, "seasonType": "regular", "date": "1964-10-10", "homeId": 8, "homeTeam": "Arkansas", "homePoints": 17, "awayId": 239, "awayTeam": "Baylor", "awayPoints": 6, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "1964-10-10", "homeId": 30, "homeTeam": "USC", "homePoints": 31, "awayId": 245, "awayTeam": "Texas A&M", "awayPoints": 7, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "1964-10-10", "homeId": 52, "homeTeam": "Florida State", "homePoints": 48, "awayId": 96, "awayTeam": "Kentucky", "awayPoints": 6, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "1964-10-10", "homeId": 57, "homeTeam": "Florida", "homePoints": 30, "awayId": 145, "awayTeam": "Ole Miss", "awayPoints": 14, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "1964-10-10", "homeId": 70, "homeTeam": "Idaho", "homePoints": 8, "awayId": 2483, "awayTeam": "Oregon", "awayPoints": 14, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "1964-10-10", "homeId": 99, "homeTeam": "LSU", "homePoints": 20, "awayId": 153, "awayTeam": "North Carolina", "awayPoints": 3, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "1964-10-10", "homeId": 127, "homeTeam": "Michigan State", "homePoints": 10, "awayId": 130, "awayTeam": "Michigan", "awayPoints": 17, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "1964-10-10", "homeId": 158, "homeTeam": "Nebraska", "homePoints": 28, "awayId": 2579, "awayTeam": "South Carolina", "awayPoints": 6, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "1964-10-10", "homeId": 183, "homeTeam": "Syracuse", "homePoints": 39, "awayId": 26, "awayTeam": "UCLA", "awayPoints": 0, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "1964-10-10", "homeId": 204, "homeTeam": "Oregon State", "homePoints": 9, "awayId": 264, "awayTeam": "Washington", "awayPoints": 7, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "1964-10-10", "homeId": 251, "homeTeam": "Texas", "homePoints": 28, "awayId": 201, "awayTeam": "Oklahoma", "awayPoints": 7, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "1964-10-10", "homeId": 333, "homeTeam": "Alabama", "homePoints": 21, "awayId": 152, "awayTeam": "NC State", "awayPoints": 0, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "1964-10-10", "homeId": 356, "homeTeam": "Illinois", "homePoints": 0, "awayId": 194, "awayTeam": "Ohio State", "awayPoints": 26, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "1964-10-10", "homeId": 2005, "homeTeam": "Air Force", "homePoints": 7, "awayId": 87, "awayTeam": "Notre Dame", "awayPoints": 34, "neutral": false },
+    { "week": 5, "seasonType": "regular", "date": "1964-10-10", "homeId": 2509, "homeTeam": "Purdue", "homePoints": 28, "awayId": 275, "awayTeam": "Wisconsin", "awayPoints": 7, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1964-10-17", "homeId": 2, "homeTeam": "Auburn", "homePoints": 3, "awayId": 59, "awayTeam": "Georgia Tech", "awayPoints": 7, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1964-10-17", "homeId": 24, "homeTeam": "Stanford", "homePoints": 0, "awayId": 264, "awayTeam": "Washington", "awayPoints": 6, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1964-10-17", "homeId": 25, "homeTeam": "California", "homePoints": 27, "awayId": 2426, "awayTeam": "Navy", "awayPoints": 13, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1964-10-17", "homeId": 57, "homeTeam": "Florida", "homePoints": 37, "awayId": 2579, "awayTeam": "South Carolina", "awayPoints": 0, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1964-10-17", "homeId": 61, "homeTeam": "Georgia", "homePoints": 14, "awayId": 52, "awayTeam": "Florida State", "awayPoints": 17, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1964-10-17", "homeId": 84, "homeTeam": "Indiana", "homePoints": 27, "awayId": 127, "awayTeam": "Michigan State", "awayPoints": 20, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1964-10-17", "homeId": 87, "homeTeam": "Notre Dame", "homePoints": 24, "awayId": 26, "awayTeam": "UCLA", "awayPoints": 0, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1964-10-17", "homeId": 96, "homeTeam": "Kentucky", "homePoints": 7, "awayId": 99, "awayTeam": "LSU", "awayPoints": 27, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1964-10-17", "homeId": 130, "homeTeam": "Michigan", "homePoints": 20, "awayId": 2509, "awayTeam": "Purdue", "awayPoints": 21, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1964-10-17", "homeId": 135, "homeTeam": "Minnesota", "homePoints": 0, "awayId": 356, "awayTeam": "Illinois", "awayPoints": 14, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1964-10-17", "homeId": 158, "homeTeam": "Nebraska", "homePoints": 47, "awayId": 2306, "awayTeam": "Kansas State", "awayPoints": 0, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1964-10-17", "homeId": 194, "homeTeam": "Ohio State", "homePoints": 17, "awayId": 30, "awayTeam": "USC", "awayPoints": 0, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1964-10-17", "homeId": 204, "homeTeam": "Oregon State", "homePoints": 10, "awayId": 70, "awayTeam": "Idaho", "awayPoints": 7, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1964-10-17", "homeId": 213, "homeTeam": "Penn State", "homePoints": 14, "awayId": 183, "awayTeam": "Syracuse", "awayPoints": 21, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1964-10-17", "homeId": 251, "homeTeam": "Texas", "homePoints": 13, "awayId": 8, "awayTeam": "Arkansas", "awayPoints": 14, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1964-10-17", "homeId": 2305, "homeTeam": "Kansas", "homePoints": 15, "awayId": 201, "awayTeam": "Oklahoma", "awayPoints": 14, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1964-10-17", "homeId": 2483, "homeTeam": "Oregon", "homePoints": 21, "awayId": 12, "awayTeam": "Arizona", "awayPoints": 0, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1964-10-17", "homeId": 2633, "homeTeam": "Tennessee", "homePoints": 8, "awayId": 333, "awayTeam": "Alabama", "awayPoints": 19, "neutral": false },
+    { "week": 6, "seasonType": "regular", "date": "1964-10-17", "homeId": 2655, "homeTeam": "Tulane", "homePoints": 9, "awayId": 145, "awayTeam": "Ole Miss", "awayPoints": 14, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1964-10-24", "homeId": 2, "homeTeam": "Auburn", "homePoints": 14, "awayId": 2572, "awayTeam": "Southern Miss", "awayPoints": 7, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1964-10-24", "homeId": 8, "homeTeam": "Arkansas", "homePoints": 17, "awayId": 1000063, "awayTeam": "Wichita State", "awayPoints": 0, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1964-10-24", "homeId": 30, "homeTeam": "USC", "homePoints": 26, "awayId": 25, "awayTeam": "California", "awayPoints": 21, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1964-10-24", "homeId": 38, "homeTeam": "Colorado", "homePoints": 3, "awayId": 158, "awayTeam": "Nebraska", "awayPoints": 21, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1964-10-24", "homeId": 59, "homeTeam": "Georgia Tech", "homePoints": 7, "awayId": 2655, "awayTeam": "Tulane", "awayPoints": 6, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1964-10-24", "homeId": 61, "homeTeam": "Georgia", "homePoints": 21, "awayId": 96, "awayTeam": "Kentucky", "awayPoints": 7, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1964-10-24", "homeId": 87, "homeTeam": "Notre Dame", "homePoints": 28, "awayId": 24, "awayTeam": "Stanford", "awayPoints": 6, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1964-10-24", "homeId": 127, "homeTeam": "Michigan State", "homePoints": 24, "awayId": 77, "awayTeam": "Northwestern", "awayPoints": 6, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1964-10-24", "homeId": 130, "homeTeam": "Michigan", "homePoints": 19, "awayId": 135, "awayTeam": "Minnesota", "awayPoints": 12, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1964-10-24", "homeId": 145, "homeTeam": "Ole Miss", "homePoints": 7, "awayId": 238, "awayTeam": "Vanderbilt", "awayPoints": 7, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1964-10-24", "homeId": 194, "homeTeam": "Ohio State", "homePoints": 28, "awayId": 275, "awayTeam": "Wisconsin", "awayPoints": 3, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1964-10-24", "homeId": 201, "homeTeam": "Oklahoma", "homePoints": 44, "awayId": 2306, "awayTeam": "Kansas State", "awayPoints": 0, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1964-10-24", "homeId": 204, "homeTeam": "Oregon State", "homePoints": 31, "awayId": 183, "awayTeam": "Syracuse", "awayPoints": 13, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1964-10-24", "homeId": 242, "homeTeam": "Rice", "homePoints": 3, "awayId": 251, "awayTeam": "Texas", "awayPoints": 6, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1964-10-24", "homeId": 259, "homeTeam": "Virginia Tech", "homePoints": 20, "awayId": 52, "awayTeam": "Florida State", "awayPoints": 11, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1964-10-24", "homeId": 264, "homeTeam": "Washington", "homePoints": 0, "awayId": 2483, "awayTeam": "Oregon", "awayPoints": 7, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1964-10-24", "homeId": 333, "homeTeam": "Alabama", "homePoints": 17, "awayId": 57, "awayTeam": "Florida", "awayPoints": 14, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1964-10-24", "homeId": 356, "homeTeam": "Illinois", "homePoints": 26, "awayId": 26, "awayTeam": "UCLA", "awayPoints": 7, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1964-10-24", "homeId": 2294, "homeTeam": "Iowa", "homePoints": 14, "awayId": 2509, "awayTeam": "Purdue", "awayPoints": 19, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1964-10-24", "homeId": 2426, "homeTeam": "Navy", "homePoints": 14, "awayId": 221, "awayTeam": "Pittsburgh", "awayPoints": 14, "neutral": false },
+    { "week": 7, "seasonType": "regular", "date": "1964-10-24", "homeId": 2633, "homeTeam": "Tennessee", "homePoints": 3, "awayId": 99, "awayTeam": "LSU", "awayPoints": 3, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1964-10-31", "homeId": 30, "homeTeam": "USC", "homePoints": 13, "awayId": 264, "awayTeam": "Washington", "awayPoints": 14, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1964-10-31", "homeId": 38, "homeTeam": "Colorado", "homePoints": 11, "awayId": 201, "awayTeam": "Oklahoma", "awayPoints": 14, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1964-10-31", "homeId": 52, "homeTeam": "Florida State", "homePoints": 34, "awayId": 2572, "awayTeam": "Southern Miss", "awayPoints": 0, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1964-10-31", "homeId": 57, "homeTeam": "Florida", "homePoints": 14, "awayId": 2, "awayTeam": "Auburn", "awayPoints": 0, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1964-10-31", "homeId": 87, "homeTeam": "Notre Dame", "homePoints": 40, "awayId": 2426, "awayTeam": "Navy", "awayPoints": 0, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1964-10-31", "homeId": 99, "homeTeam": "LSU", "homePoints": 11, "awayId": 145, "awayTeam": "Ole Miss", "awayPoints": 10, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1964-10-31", "homeId": 130, "homeTeam": "Michigan", "homePoints": 35, "awayId": 77, "awayTeam": "Northwestern", "awayPoints": 0, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1964-10-31", "homeId": 150, "homeTeam": "Duke", "homePoints": 8, "awayId": 59, "awayTeam": "Georgia Tech", "awayPoints": 21, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1964-10-31", "homeId": 158, "homeTeam": "Nebraska", "homePoints": 9, "awayId": 142, "awayTeam": "Missouri", "awayPoints": 0, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1964-10-31", "homeId": 183, "homeTeam": "Syracuse", "homePoints": 21, "awayId": 221, "awayTeam": "Pittsburgh", "awayPoints": 6, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1964-10-31", "homeId": 245, "homeTeam": "Texas A&M", "homePoints": 0, "awayId": 8, "awayTeam": "Arkansas", "awayPoints": 17, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1964-10-31", "homeId": 251, "homeTeam": "Texas", "homePoints": 7, "awayId": 2567, "awayTeam": "SMU", "awayPoints": 0, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1964-10-31", "homeId": 265, "homeTeam": "Washington State", "homePoints": 7, "awayId": 204, "awayTeam": "Oregon State", "awayPoints": 24, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1964-10-31", "homeId": 275, "homeTeam": "Wisconsin", "homePoints": 6, "awayId": 127, "awayTeam": "Michigan State", "awayPoints": 22, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1964-10-31", "homeId": 277, "homeTeam": "West Virginia", "homePoints": 26, "awayId": 96, "awayTeam": "Kentucky", "awayPoints": 21, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1964-10-31", "homeId": 344, "homeTeam": "Mississippi State", "homePoints": 6, "awayId": 333, "awayTeam": "Alabama", "awayPoints": 23, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1964-10-31", "homeId": 2294, "homeTeam": "Iowa", "homePoints": 19, "awayId": 194, "awayTeam": "Ohio State", "awayPoints": 21, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1964-10-31", "homeId": 2483, "homeTeam": "Oregon", "homePoints": 8, "awayId": 24, "awayTeam": "Stanford", "awayPoints": 10, "neutral": false },
+    { "week": 8, "seasonType": "regular", "date": "1964-10-31", "homeId": 2509, "homeTeam": "Purdue", "homePoints": 26, "awayId": 356, "awayTeam": "Illinois", "awayPoints": 14, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1964-11-07", "homeId": 2, "homeTeam": "Auburn", "homePoints": 12, "awayId": 344, "awayTeam": "Mississippi State", "awayPoints": 3, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1964-11-07", "homeId": 8, "homeTeam": "Arkansas", "homePoints": 21, "awayId": 242, "awayTeam": "Rice", "awayPoints": 0, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1964-11-07", "homeId": 24, "homeTeam": "Stanford", "homePoints": 10, "awayId": 30, "awayTeam": "USC", "awayPoints": 15, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1964-11-07", "homeId": 52, "homeTeam": "Florida State", "homePoints": 13, "awayId": 248, "awayTeam": "Houston", "awayPoints": 13, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1964-11-07", "homeId": 59, "homeTeam": "Georgia Tech", "homePoints": 14, "awayId": 2633, "awayTeam": "Tennessee", "awayPoints": 22, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1964-11-07", "homeId": 61, "homeTeam": "Georgia", "homePoints": 14, "awayId": 57, "awayTeam": "Florida", "awayPoints": 7, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1964-11-07", "homeId": 96, "homeTeam": "Kentucky", "homePoints": 22, "awayId": 238, "awayTeam": "Vanderbilt", "awayPoints": 21, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1964-11-07", "homeId": 120, "homeTeam": "Maryland", "homePoints": 27, "awayId": 2426, "awayTeam": "Navy", "awayPoints": 22, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1964-11-07", "homeId": 127, "homeTeam": "Michigan State", "homePoints": 21, "awayId": 2509, "awayTeam": "Purdue", "awayPoints": 7, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1964-11-07", "homeId": 130, "homeTeam": "Michigan", "homePoints": 21, "awayId": 356, "awayTeam": "Illinois", "awayPoints": 6, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1964-11-07", "homeId": 145, "homeTeam": "Ole Miss", "homePoints": 36, "awayId": 1000056, "awayTeam": "Tampa", "awayPoints": 0, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1964-11-07", "homeId": 194, "homeTeam": "Ohio State", "homePoints": 0, "awayId": 213, "awayTeam": "Penn State", "awayPoints": 27, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1964-11-07", "homeId": 201, "homeTeam": "Oklahoma", "homePoints": 30, "awayId": 66, "awayTeam": "Iowa State", "awayPoints": 0, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1964-11-07", "homeId": 204, "homeTeam": "Oregon State", "homePoints": 24, "awayId": 84, "awayTeam": "Indiana", "awayPoints": 14, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1964-11-07", "homeId": 221, "homeTeam": "Pittsburgh", "homePoints": 15, "awayId": 87, "awayTeam": "Notre Dame", "awayPoints": 17, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1964-11-07", "homeId": 239, "homeTeam": "Baylor", "homePoints": 14, "awayId": 251, "awayTeam": "Texas", "awayPoints": 20, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1964-11-07", "homeId": 264, "homeTeam": "Washington", "homePoints": 21, "awayId": 25, "awayTeam": "California", "awayPoints": 16, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1964-11-07", "homeId": 265, "homeTeam": "Washington State", "homePoints": 21, "awayId": 2483, "awayTeam": "Oregon", "awayPoints": 21, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1964-11-07", "homeId": 333, "homeTeam": "Alabama", "homePoints": 17, "awayId": 99, "awayTeam": "LSU", "awayPoints": 9, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1964-11-07", "homeId": 349, "homeTeam": "Army", "homePoints": 15, "awayId": 183, "awayTeam": "Syracuse", "awayPoints": 27, "neutral": false },
+    { "week": 9, "seasonType": "regular", "date": "1964-11-07", "homeId": 2305, "homeTeam": "Kansas", "homePoints": 7, "awayId": 158, "awayTeam": "Nebraska", "awayPoints": 14, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1964-11-14", "homeId": 2, "homeTeam": "Auburn", "homePoints": 14, "awayId": 61, "awayTeam": "Georgia", "awayPoints": 7, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1964-11-14", "homeId": 8, "homeTeam": "Arkansas", "homePoints": 44, "awayId": 2567, "awayTeam": "SMU", "awayPoints": 0, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1964-11-14", "homeId": 24, "homeTeam": "Stanford", "homePoints": 16, "awayId": 204, "awayTeam": "Oregon State", "awayPoints": 7, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1964-11-14", "homeId": 52, "homeTeam": "Florida State", "homePoints": 28, "awayId": 152, "awayTeam": "NC State", "awayPoints": 6, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1964-11-14", "homeId": 59, "homeTeam": "Georgia Tech", "homePoints": 7, "awayId": 333, "awayTeam": "Alabama", "awayPoints": 24, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1964-11-14", "homeId": 84, "homeTeam": "Indiana", "homePoints": 21, "awayId": 2483, "awayTeam": "Oregon", "awayPoints": 29, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1964-11-14", "homeId": 87, "homeTeam": "Notre Dame", "homePoints": 34, "awayId": 127, "awayTeam": "Michigan State", "awayPoints": 7, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1964-11-14", "homeId": 96, "homeTeam": "Kentucky", "homePoints": 15, "awayId": 239, "awayTeam": "Baylor", "awayPoints": 17, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1964-11-14", "homeId": 99, "homeTeam": "LSU", "homePoints": 14, "awayId": 344, "awayTeam": "Mississippi State", "awayPoints": 10, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1964-11-14", "homeId": 135, "homeTeam": "Minnesota", "homePoints": 14, "awayId": 2509, "awayTeam": "Purdue", "awayPoints": 7, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1964-11-14", "homeId": 142, "homeTeam": "Missouri", "homePoints": 14, "awayId": 201, "awayTeam": "Oklahoma", "awayPoints": 14, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1964-11-14", "homeId": 158, "homeTeam": "Nebraska", "homePoints": 27, "awayId": 197, "awayTeam": "Oklahoma State", "awayPoints": 14, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1964-11-14", "homeId": 183, "homeTeam": "Syracuse", "homePoints": 20, "awayId": 259, "awayTeam": "Virginia Tech", "awayPoints": 15, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1964-11-14", "homeId": 194, "homeTeam": "Ohio State", "homePoints": 10, "awayId": 77, "awayTeam": "Northwestern", "awayPoints": 0, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1964-11-14", "homeId": 264, "homeTeam": "Washington", "homePoints": 22, "awayId": 26, "awayTeam": "UCLA", "awayPoints": 20, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1964-11-14", "homeId": 356, "homeTeam": "Illinois", "homePoints": 29, "awayId": 275, "awayTeam": "Wisconsin", "awayPoints": 0, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1964-11-14", "homeId": 2294, "homeTeam": "Iowa", "homePoints": 20, "awayId": 130, "awayTeam": "Michigan", "awayPoints": 34, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1964-11-14", "homeId": 2426, "homeTeam": "Navy", "homePoints": 27, "awayId": 150, "awayTeam": "Duke", "awayPoints": 14, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1964-11-14", "homeId": 2628, "homeTeam": "TCU", "homePoints": 13, "awayId": 251, "awayTeam": "Texas", "awayPoints": 28, "neutral": false },
+    { "week": 10, "seasonType": "regular", "date": "1964-11-14", "homeId": 2633, "homeTeam": "Tennessee", "homePoints": 0, "awayId": 145, "awayTeam": "Ole Miss", "awayPoints": 30, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "1964-11-21", "homeId": 26, "homeTeam": "UCLA", "homePoints": 13, "awayId": 30, "awayTeam": "USC", "awayPoints": 34, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "1964-11-21", "homeId": 52, "homeTeam": "Florida State", "homePoints": 16, "awayId": 57, "awayTeam": "Florida", "awayPoints": 7, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "1964-11-21", "homeId": 87, "homeTeam": "Notre Dame", "homePoints": 28, "awayId": 2294, "awayTeam": "Iowa", "awayPoints": 0, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "1964-11-21", "homeId": 194, "homeTeam": "Ohio State", "homePoints": 0, "awayId": 130, "awayTeam": "Michigan", "awayPoints": 10, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "1964-11-21", "homeId": 201, "homeTeam": "Oklahoma", "homePoints": 17, "awayId": 158, "awayTeam": "Nebraska", "awayPoints": 7, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "1964-11-21", "homeId": 204, "homeTeam": "Oregon State", "homePoints": 7, "awayId": 2483, "awayTeam": "Oregon", "awayPoints": 6, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "1964-11-21", "homeId": 265, "homeTeam": "Washington State", "homePoints": 0, "awayId": 264, "awayTeam": "Washington", "awayPoints": 14, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "1964-11-21", "homeId": 277, "homeTeam": "West Virginia", "homePoints": 28, "awayId": 183, "awayTeam": "Syracuse", "awayPoints": 27, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "1964-11-21", "homeId": 356, "homeTeam": "Illinois", "homePoints": 16, "awayId": 127, "awayTeam": "Michigan State", "awayPoints": 0, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "1964-11-21", "homeId": 2509, "homeTeam": "Purdue", "homePoints": 28, "awayId": 84, "awayTeam": "Indiana", "awayPoints": 22, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "1964-11-21", "homeId": 2633, "homeTeam": "Tennessee", "homePoints": 7, "awayId": 96, "awayTeam": "Kentucky", "awayPoints": 12, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "1964-11-21", "homeId": 2641, "homeTeam": "Texas Tech", "homePoints": 0, "awayId": 8, "awayTeam": "Arkansas", "awayPoints": 17, "neutral": false },
+    { "week": 11, "seasonType": "regular", "date": "1964-11-21", "homeId": 2655, "homeTeam": "Tulane", "homePoints": 3, "awayId": 99, "awayTeam": "LSU", "awayPoints": 13, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "1964-11-26", "homeId": 251, "homeTeam": "Texas", "homePoints": 26, "awayId": 245, "awayTeam": "Texas A&M", "awayPoints": 7, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "1964-11-26", "homeId": 333, "homeTeam": "Alabama", "homePoints": 21, "awayId": 2, "awayTeam": "Auburn", "awayPoints": 14, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "1964-11-28", "homeId": 30, "homeTeam": "USC", "homePoints": 20, "awayId": 87, "awayTeam": "Notre Dame", "awayPoints": 17, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "1964-11-28", "homeId": 57, "homeTeam": "Florida", "homePoints": 12, "awayId": 2390, "awayTeam": "Miami", "awayPoints": 10, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "1964-11-28", "homeId": 61, "homeTeam": "Georgia", "homePoints": 7, "awayId": 59, "awayTeam": "Georgia Tech", "awayPoints": 0, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "1964-11-28", "homeId": 197, "homeTeam": "Oklahoma State", "homePoints": 16, "awayId": 201, "awayTeam": "Oklahoma", "awayPoints": 21, "neutral": false },
+    { "week": 12, "seasonType": "regular", "date": "1964-11-28", "homeId": 349, "homeTeam": "Army", "homePoints": 11, "awayId": 2426, "awayTeam": "Navy", "awayPoints": 8, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "1964-12-05", "homeId": 99, "homeTeam": "LSU", "homePoints": 6, "awayId": 57, "awayTeam": "Florida", "awayPoints": 20, "neutral": false },
+    { "week": 13, "seasonType": "regular", "date": "1964-12-05", "homeId": 145, "homeTeam": "Ole Miss", "homePoints": 17, "awayId": 344, "awayTeam": "Mississippi State", "awayPoints": 20, "neutral": false },
+    { "week": 1, "seasonType": "postseason", "date": "1964-12-19", "homeId": 202, "homeTeam": "Tulsa", "homePoints": 14, "awayId": 145, "awayTeam": "Ole Miss", "awayPoints": 7, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "1965-01-01", "homeId": 8, "homeTeam": "Arkansas", "homePoints": 10, "awayId": 158, "awayTeam": "Nebraska", "awayPoints": 7, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "1965-01-01", "homeId": 99, "homeTeam": "LSU", "homePoints": 13, "awayId": 183, "awayTeam": "Syracuse", "awayPoints": 10, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "1965-01-01", "homeId": 130, "homeTeam": "Michigan", "homePoints": 34, "awayId": 204, "awayTeam": "Oregon State", "awayPoints": 7, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "1965-01-01", "homeId": 251, "homeTeam": "Texas", "homePoints": 21, "awayId": 333, "awayTeam": "Alabama", "awayPoints": 17, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "1965-01-02", "homeId": 52, "homeTeam": "Florida State", "homePoints": 36, "awayId": 201, "awayTeam": "Oklahoma", "awayPoints": 19, "neutral": true, "event": "Bowl game" }
+  ]
 }

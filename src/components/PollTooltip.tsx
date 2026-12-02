@@ -1,8 +1,11 @@
 import type { BumpHover, BumpSeries } from '../chart/BumpChart';
-import type { Poll, RankEntry } from '../data/types';
+import type { Poll, RankEntry, Season } from '../data/types';
+import { describeGame, formatRecord, gamesSincePrevious, rankBefore, recordAt } from '../lib/games';
 
 interface Props {
   hover: BumpHover;
+  /** The season the poll belongs to, for its games. */
+  season: Season;
   poll: Poll;
   pollName: string;
   seriesById: Map<string, BumpSeries>;
@@ -35,7 +38,7 @@ function Change({ poll, index, teamId }: { poll: Poll; index: number; teamId: nu
   );
 }
 
-export function PollTooltip({ hover, poll, pollName, seriesById, highlightedIds, maxHighlights }: Props) {
+export function PollTooltip({ hover, season, poll, pollName, seriesById, highlightedIds, maxHighlights }: Props) {
   const index = hover.column;
   const release = poll.releases[index];
   const prev = poll.releases[index - 1];
@@ -62,8 +65,13 @@ export function PollTooltip({ hover, poll, pollName, seriesById, highlightedIds,
         const teamId = Number(id);
         const entry = release.ranks.find((e) => e.teamId === teamId);
         const prevEntry = prev?.ranks.find((e) => e.teamId === teamId);
+        // What the team played since the previous poll, and its record so far.
+        const games = index > 0 ? gamesSincePrevious(season, poll, index, teamId) : [];
+        const record = recordAt(season, poll, index, teamId);
+        const idle = index > 0 && record != null && games.length === 0;
         const details = entry
           ? [
+              record && record.wins + record.losses + record.ties > 0 ? formatRecord(record) : null,
               entry.conference,
               entry.points != null ? `${entry.points.toLocaleString()} pts` : null,
               entry.firstPlaceVotes ? `${entry.firstPlaceVotes} first-place vote${entry.firstPlaceVotes === 1 ? '' : 's'}` : null,
@@ -78,9 +86,16 @@ export function PollTooltip({ hover, poll, pollName, seriesById, highlightedIds,
               <span className="tooltip-name">{s?.name}</span>
               {entry && <Change poll={poll} index={index} teamId={teamId} />}
             </div>
+            {games.map((tg, i) => (
+              <div key={i} className="tooltip-detail">
+                {describeGame(tg, rankBefore(poll, index, tg.opponentId))}
+              </div>
+            ))}
+            {idle && <div className="tooltip-detail">Didn't play since {prev!.label}</div>}
             {hover.unranked && prevEntry && (
               <div className="tooltip-detail">
                 Was {rankLabel(prevEntry)} in {prev!.label}
+                {record ? ` · ${formatRecord(record)}` : ''}
               </div>
             )}
             {details.length > 0 && <div className="tooltip-detail">{details.join(' · ')}</div>}

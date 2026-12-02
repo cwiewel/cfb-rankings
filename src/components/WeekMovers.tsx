@@ -1,7 +1,10 @@
 import { moveKind, rankChange } from '../chart/BumpChart';
-import type { Poll, RankEntry } from '../data/types';
+import type { Poll, RankEntry, Season } from '../data/types';
+import { describeGame, gamesSincePrevious, rankBefore, shortGame } from '../lib/games';
 
 interface Props {
+  /** The season the poll belongs to, for its games. */
+  season: Season;
   poll: Poll;
   /** Release index being explained; compared with the release before it. */
   column: number;
@@ -26,7 +29,7 @@ const rankLabel = (e: RankEntry) => (e.tied ? `T-${e.rank}` : `#${e.rank}`);
  * The story of one week: biggest rises and falls, and who entered or left the
  * poll. Covers the whole poll, not just the teams the Top N filter shows.
  */
-export function WeekMovers({ poll, column, bounds, teamName, onStep, onPickTeam, onClose }: Props) {
+export function WeekMovers({ season, poll, column, bounds, teamName, onStep, onPickTeam, onClose }: Props) {
   const release = poll.releases[column];
   const prevRelease = poll.releases[column - 1];
   if (!release || !prevRelease) return null;
@@ -71,6 +74,7 @@ export function WeekMovers({ poll, column, bounds, teamName, onStep, onPickTeam,
       <span className="mover-detail">
         {rankOrNR(m.prev)} → {rankOrNR(m.now)}
       </span>
+      <GamesSince season={season} poll={poll} column={column} teamId={Number(m.id)} />
     </li>
   );
 
@@ -127,5 +131,20 @@ export function WeekMovers({ poll, column, bounds, teamName, onStep, onPickTeam,
         ))}
       </div>
     </section>
+  );
+}
+
+/**
+ * The team's games since the previous poll, in short form ("L 32–34 vs. App
+ * State"), with the full sentence on hover. Nothing without game data.
+ */
+export function GamesSince({ season, poll, column, teamId }: { season: Season; poll: Poll; column: number; teamId: number }) {
+  const games = gamesSincePrevious(season, poll, column, teamId);
+  if (!season.games || poll.releases[column]?.gamesThrough == null) return null;
+  if (!games.length) return <span className="mover-game">idle</span>;
+  return (
+    <span className="mover-game" title={games.map((tg) => describeGame(tg, rankBefore(poll, column, tg.opponentId))).join('\n')}>
+      {games.map(shortGame).join(', ')}
+    </span>
   );
 }

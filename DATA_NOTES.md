@@ -200,6 +200,12 @@ node scripts/fetch-rankings.mjs --offline    # no API calls; rebuild public/data
 - an AP/Coaches season with no poll for the CFP selection-day week
 - teams in a poll that aren't in `/teams` (the script refetches `/teams` once before warning)
 
-**Cost:** a full backfill is 92 calls. A `--current` run is 1 call locally, and 2 in CI (it also fetches `/teams`, since CI has no raw cache). Twice a week that's about 16 calls a month.
+**Cost:** a full backfill is 183 calls (91 seasons of `/rankings`, 91 of `/games`, plus `/teams`). A `--current` run is 2 calls locally, and 3 in CI (it also fetches `/teams`, since CI has no raw cache). Twice a week that's about 24 calls a month.
 
-**Output size:** 5.3 MB across 91 season files (the largest is 133 KB), plus a 39 KB `teams.json`. The app loads one season at a time.
+**Games.** `GET /games?year=YYYY&seasonType=both` (one call per season) returns every game, FCS and lower included. The script keeps only completed games involving a team ranked in some poll that season and stores them in the season file (`games`, oldest first). Each release gets `gamesThrough`, the last game week it reflects, on a scale where regular week w is w and postseason week w is 100 + w:
+- Regular-season poll "Week w" reflects games through game week w − `gameWeekOffset`. The offset is picked per season and poll: the one under which ranked teams that lost most often dropped in the next poll. It is 1 in modern seasons (poll Week 2 follows game week 1), 0 or 1 from the 1950s to the 1990s, and −3 to −6 in the 1930s and 1940s, when the AP poll started mid-season. Across all seasons, the median match is 97% (lowest: 2001, 82%, the season 9/11 postponed games).
+- A postseason ("Final") release reflects every game, bowls included, except the AP before 1968 (and not 1965), whose final poll came out before the bowls, and the CFP's selection-day ranking. Those reflect regular-season games only.
+- Postseason games carry `event`: the playoff round (e.g. "CFP Semifinal (Peach Bowl)") or just "Bowl game", since bowl names in the data include sponsors and vary by year. Lower-division opponents carry `homeDivision`/`awayDivision` (`fcs`, `ii`, `iii`, `ii/iii`).
+- `history.json` entries include the team's record (`wins`, `losses`, `ties`) through the season's last release.
+
+**Output size:** 11 MB across 91 season files with games (the largest is about 240 KB), plus a 39 KB `teams.json` and `history.json`. The app loads one season at a time.
