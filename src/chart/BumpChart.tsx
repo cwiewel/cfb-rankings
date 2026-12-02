@@ -630,7 +630,13 @@ export function BumpChart({
   };
 
   return (
-    <div className={`bump-chart${sticky ? ' has-sticky' : ''}`} ref={containerRef} onScroll={sticky ? syncScroll : undefined}>
+    <div
+      className={`bump-chart${sticky ? ' has-sticky' : ''}`}
+      ref={containerRef}
+      onScroll={sticky ? syncScroll : undefined}
+      // Not measured yet (it started in a hidden tab): stay invisible rather than draw squeezed.
+      style={containerWidth ? undefined : { visibility: 'hidden' }}
+    >
       {sticky && (
         <svg
           className={`sticky-names${scrolled ? ' scrolled' : ''}${atEnd ? ' away' : ''}`}
