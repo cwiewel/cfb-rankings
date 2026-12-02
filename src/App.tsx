@@ -7,6 +7,7 @@ import { FiltersDrawer } from './controls/FiltersDrawer';
 import { TeamSearch, type SelectedTeam, type TeamOption } from './controls/TeamSearch';
 import { KNOWN_ISSUES } from './data/knownIssues';
 import { PollTooltip } from './components/PollTooltip';
+import { SeasonNotes } from './components/SeasonNotes';
 import { WeekMovers } from './components/WeekMovers';
 import { useSeason, useStaticData } from './data/useData';
 import type { DataIndex, PollKey, Season, Teams } from './data/types';
@@ -139,6 +140,12 @@ function Explorer({ index, teams }: ExplorerProps) {
     setWeekFocus(null);
     setHighlighted((h) => (h.includes(id) ? h.filter((x) => x !== id) : h.length < MAX_HIGHLIGHTS ? [...h, id] : h));
   };
+  // Picking a team from the movers panel or the season notes only ever adds a highlight.
+  const pickTeam = (id: string) => {
+    setWeekFocus(null);
+    setHighlighted((h) => (h.includes(id) || h.length >= MAX_HIGHLIGHTS ? h : [...h, id]));
+  };
+  const teamName = (id: string) => teams[id]?.school ?? `Team ${id}`;
 
   // Keep the URL hash in step with the view. Season and poll changes add a
   // history entry (so Back returns to the previous season); smaller changes
@@ -340,16 +347,13 @@ function Explorer({ index, teams }: ExplorerProps) {
               poll={poll}
               column={focusedWeek}
               bounds={weekBounds}
-              teamName={(id) => teams[id]?.school ?? `Team ${id}`}
+              teamName={teamName}
               onStep={focusWeek}
-              onPickTeam={(id) => {
-                // Picking from the list only ever adds a highlight.
-                setWeekFocus(null);
-                setHighlighted((h) => (h.includes(id) || h.length >= MAX_HIGHLIGHTS ? h : [...h, id]));
-              }}
+              onPickTeam={pickTeam}
               onClose={() => focusWeek(null)}
             />
           )}
+          <SeasonNotes poll={poll} start={start} end={end} teamName={teamName} onPickTeam={pickTeam} onFocusWeek={focusWeek} />
         </div>
       )}
     </main>

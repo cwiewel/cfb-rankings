@@ -474,7 +474,8 @@ body {
   stroke-width: 2;
 }
 
-.week-movers {
+.week-movers,
+.season-notes {
   margin-top: 12px;
   padding: 12px 16px 14px;
   border: 1px solid var(--hairline);
@@ -491,10 +492,66 @@ body {
   margin-bottom: 10px;
 }
 
-.week-movers h2 {
+.week-movers h2,
+.season-notes h2 {
   margin: 0;
   font-size: 0.9375rem;
   font-weight: 600;
+}
+
+.season-notes h2 {
+  margin-bottom: 10px;
+}
+
+.note-section + .note-section {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid var(--hairline);
+}
+
+.note-section h3 {
+  margin: 0 0 8px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.season-notes .mover-group h4 {
+  margin: 0 0 4px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.season-notes .week-movers-groups {
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.season-notes li {
+  flex-wrap: wrap;
+  column-gap: 6px;
+  row-gap: 0;
+}
+
+/* The week a move happened in; opens that week's movers. */
+.note-week {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--text-muted);
+  font: inherit;
+  text-decoration: underline dotted;
+  text-underline-offset: 2px;
+  cursor: pointer;
+}
+
+.note-week:hover {
+  color: var(--text-primary);
+}
+
+.note-week:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
 }
 
 .week-movers-nav {
