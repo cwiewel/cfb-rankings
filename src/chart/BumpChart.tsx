@@ -77,6 +77,14 @@ export interface BumpChartProps {
   focusedColumn?: number | null;
   /** Column labels become clickable when this is set (the first column has nothing to compare to). */
   onFocusColumn?: (column: number | null) => void;
+  /** Narrowest a column may get before the chart scrolls sideways (default 64px). */
+  minColumnWidth?: number;
+  /**
+   * Which teams get the dashed lines into and along the unranked band: all of
+   * them (default), or only highlighted and hovered ones, for charts where
+   * teams drop in and out so often that the dashes would bury the ranked lines.
+   */
+  unrankedLines?: 'all' | 'active';
   ariaLabel: string;
 }
 
@@ -252,6 +260,8 @@ export function BumpChart({
   unrankedLabel = 'NR',
   focusedColumn = null,
   onFocusColumn,
+  minColumnWidth = MIN_COL,
+  unrankedLines = 'all',
   ariaLabel,
 }: BumpChartProps) {
   const [containerRef, containerWidth] = useElementWidth<HTMLDivElement>();
@@ -291,9 +301,9 @@ export function BumpChart({
   const stickyGutter = NAME_GAP + stickyNameMax + EDGE_PAD;
   const startGutter = useMemo(() => gutterFor(startLabels), [startLabels]);
   // Decided with the normal layout, so the (wider) pinned column never causes the overflow itself.
-  const sticky = span * MIN_COL + startGutter + right > containerWidth;
+  const sticky = span * minColumnWidth + startGutter + right > containerWidth;
   const targetLeft = sticky ? stickyGutter : startGutter;
-  const targetPlotW = Math.max(span * MIN_COL, containerWidth - targetLeft - right);
+  const targetPlotW = Math.max(span * minColumnWidth, containerWidth - targetLeft - right);
 
   // Everything positional tweens together, so lines slide rather than jump.
   const layout = useTweened(
@@ -554,6 +564,7 @@ export function BumpChart({
     [segments],
   );
   const activeSegments = orderedSegments.filter((seg) => isActive(seg.seriesId));
+  const baseSegments = unrankedLines === 'all' ? orderedSegments : orderedSegments.filter((seg) => seg.ranked);
 
   const ranks = Array.from({ length: Math.round(layout.maxRank) }, (_, i) => i + 1);
   const visibleCols = columns.map((_, i) => i).filter((i) => x(i) >= left - 1 && x(i) <= plotRight + 1);
@@ -567,9 +578,12 @@ export function BumpChart({
       const tx = x(liveHover.column);
       const flip = tx + TOOLTIP_FLIP_ROOM > width;
       return {
+        // Flipped tooltips are placed by their right edge with a transform, not
+        // with CSS `right`: in a sideways-scrolling chart `right` is measured
+        // from the visible edge, not the end of the chart.
         style: {
-          left: flip ? undefined : tx + TOOLTIP_OFFSET,
-          right: flip ? width - tx + TOOLTIP_OFFSET : undefined,
+          left: flip ? tx - TOOLTIP_OFFSET : tx + TOOLTIP_OFFSET,
+          transform: flip ? 'translateX(-100%)' : undefined,
           top: Math.max(0, Math.min(ty - 20, height - tooltipH)),
         },
         body: renderTooltip ? renderTooltip(liveHover) : defaultTooltip(seriesById, liveHover, columns),
@@ -755,7 +769,7 @@ export function BumpChart({
         <g clipPath={`url(#${clipId})`}>
           {/* Lines */}
           <g fill="none" strokeLinecap="round" strokeLinejoin="round">
-            {orderedSegments.map((seg) => (
+            {baseSegments.map((seg) => (
               <path key={seg.key} {...lineProps(seg)} />
             ))}
           </g>

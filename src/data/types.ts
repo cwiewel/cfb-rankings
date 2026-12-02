@@ -59,3 +59,29 @@ export interface DataIndex {
   polls: Record<PollKey, string>;
   seasons: SeasonSummary[];
 }
+
+/** One team in one season of history.json. */
+export interface HistoryEntry {
+  teamId: number;
+  /** Rank in the season's last release; null when only ranked in the first. */
+  rank: number | null;
+  tied: boolean;
+  /** Rank in the season's first release (Preseason, or Week 1 before 1950), or null. */
+  firstRank: number | null;
+}
+
+export interface HistorySeason {
+  year: number;
+  inProgress: boolean;
+  /** Size of the last release (10, 20, or 25). */
+  pollSize: number;
+  firstLabel: string;
+  /** "Final", or the latest week while the season is in progress. */
+  lastLabel: string;
+  ranks: HistoryEntry[];
+}
+
+/** history.json: final ranks by season, for the multi-season view. */
+export interface History {
+  polls: Record<PollKey, HistorySeason[]>;
+}

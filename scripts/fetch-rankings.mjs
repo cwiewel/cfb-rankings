@@ -5,7 +5,8 @@
  *
  * Two stages:
  *   1. fetch     -> data/raw/rankings/{year}.json, data/raw/teams.json (gitignored cache)
- *   2. normalize -> public/data/seasons/{year}.json, public/data/teams.json, public/data/index.json
+ *   2. normalize -> public/data/seasons/{year}.json, public/data/teams.json, public/data/index.json,
+ *                   public/data/history.json (final ranks by season, for the multi-season view)
  *
  * Usage:
  *   node scripts/fetch-rankings.mjs                    backfill FIRST_SEASON..current season
@@ -358,6 +359,40 @@ function buildIndex(seasonFiles, curSeason) {
   };
 }
 
+/**
+ * One small file for the multi-season view, so it doesn't need all ~90 season
+ * files: for each poll and season, every team ranked in the season's last
+ * release (the final poll, or the latest one while the season is in progress),
+ * plus teams ranked in the first release but not the last (rank null).
+ */
+function buildHistory(seasonFiles, index) {
+  const polls = {};
+  for (const key of POLL_ORDER) {
+    polls[key] = [];
+    for (const s of seasonFiles) {
+      const releases = s.polls[key]?.releases;
+      if (!releases?.length) continue;
+      const first = releases[0];
+      const last = releases.at(-1);
+      const firstRank = new Map(first.ranks.map((e) => [e.teamId, e.rank]));
+      const ranks = last.ranks.map((e) => ({ teamId: e.teamId, rank: e.rank, tied: e.tied, firstRank: firstRank.get(e.teamId) ?? null }));
+      const inLast = new Set(last.ranks.map((e) => e.teamId));
+      for (const e of first.ranks) {
+        if (!inLast.has(e.teamId)) ranks.push({ teamId: e.teamId, rank: null, tied: false, firstRank: e.rank });
+      }
+      polls[key].push({
+        year: s.year,
+        inProgress: index.seasons.find((x) => x.year === s.year)?.inProgress ?? false,
+        pollSize: last.pollSize,
+        firstLabel: first.label,
+        lastLabel: last.label,
+        ranks,
+      });
+    }
+  }
+  return { polls };
+}
+
 /** Flags seasons whose regular-season release count is well below nearby seasons. */
 function checkReleaseCounts(index, warn) {
   for (const key of POLL_ORDER) {
@@ -445,6 +480,7 @@ async function main() {
 
   const index = buildIndex(seasonFiles, cur);
   writeOutput(path.join(OUT_DIR, 'index.json'), index);
+  writeOutput(path.join(OUT_DIR, 'history.json'), buildHistory(seasonFiles, index));
   checkReleaseCounts(index, warn);
 
   if (fs.existsSync(RAW_TEAMS_PATH)) {

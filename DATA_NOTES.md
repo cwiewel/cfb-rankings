@@ -178,7 +178,7 @@ node scripts/fetch-rankings.mjs --offline    # no API calls; rebuild public/data
 
 **Stages**
 1. **Fetch.** Raw responses go to `data/raw/rankings/{year}.json` and `data/raw/teams.json`. This folder is gitignored. A season is skipped if it already has a raw cache or a public season file. The current season (Aug–Jul = that year) is always refetched. The script stops before a call if fewer than 100 calls remain, and retries 429 and 5xx errors with backoff.
-2. **Normalize.** The script writes `public/data/seasons/{year}.json` for every selected season that has a raw cache. It then rebuilds `index.json` and `teams.json` from **all** season files on disk, so a `--current` run in CI (with no raw cache for older seasons) still produces complete files. Output is deterministic, and a file is only rewritten when its content changes. That way the weekly job can commit only when something changed.
+2. **Normalize.** The script writes `public/data/seasons/{year}.json` for every selected season that has a raw cache. It then rebuilds `index.json`, `teams.json`, and `history.json` from **all** season files on disk, so a `--current` run in CI (with no raw cache for older seasons) still produces complete files. Output is deterministic, and a file is only rewritten when its content changes. That way the weekly job can commit only when something changed.
 
 **What normalization does**
 - Keeps only `ap`, `coaches`, and `cfp`. Releases are sorted regular season (by week) first, then postseason, and `index` counts from 0.

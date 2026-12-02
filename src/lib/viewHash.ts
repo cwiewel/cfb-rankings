@@ -108,3 +108,59 @@ export function formatHash(view: View, ctx: HashContext): string {
 export function releaseIndex(poll: Poll, slug: string | undefined): number {
   return slug ? poll.releases.findIndex((r) => slugify(r.label) === slug) : -1;
 }
+
+export type Tab = 'season' | 'history';
+
+/** Which tab a hash belongs to: "#history..." is the multi-season tab, anything else the season view. */
+export function tabOf(hash: string): Tab {
+  return /^#\/?history(?:[/?]|$)/.test(hash) ? 'history' : 'season';
+}
+
+/**
+ * The multi-season tab's view, stored as
+ *
+ *   #history/coaches?from=2001&to=2025&top=10&teams=michigan,ohio-state
+ *
+ * The poll is left out for AP, the seasons when they're the default range.
+ */
+export interface HistoryViewState {
+  poll: PollKey;
+  topN: number | null;
+  teams: string[];
+  /** First and last season shown; absent means the default range. */
+  from?: number;
+  to?: number;
+}
+
+export function parseHistoryHash(hash: string, ctx: HashContext): HistoryViewState {
+  const [path = '', query = ''] = hash.replace(/^#\/?/, '').split('?');
+  const pollPart = path.split('/')[1];
+  const params = new URLSearchParams(query);
+  const top = Number(params.get('top'));
+  const teams: string[] = [];
+  for (const token of (params.get('teams') ?? '').split(',')) {
+    const id = ctx.teamIdBySlug.get(token) ?? (ctx.teamSlugById.has(token) ? token : undefined);
+    if (id && !teams.includes(id) && teams.length < ctx.maxTeams) teams.push(id);
+  }
+  const year = (name: string) => {
+    const v = Number(params.get(name));
+    return Number.isInteger(v) && ctx.index.seasons.some((s) => s.year === v) ? v : undefined;
+  };
+  return {
+    poll: POLLS.includes(pollPart as PollKey) ? (pollPart as PollKey) : 'ap',
+    topN: ctx.topChoices.includes(top) ? top : null,
+    teams,
+    from: year('from'),
+    to: year('to'),
+  };
+}
+
+/** Writes the multi-season view as a hash, without the leading #. */
+export function formatHistoryHash(view: HistoryViewState, ctx: HashContext): string {
+  const params: string[] = [];
+  if (view.from != null) params.push(`from=${view.from}`);
+  if (view.to != null) params.push(`to=${view.to}`);
+  if (view.topN != null) params.push(`top=${view.topN}`);
+  if (view.teams.length) params.push(`teams=${view.teams.map((id) => ctx.teamSlugById.get(id) ?? id).join(',')}`);
+  return `history${view.poll === 'ap' ? '' : `/${view.poll}`}${params.length ? `?${params.join('&')}` : ''}`;
+}

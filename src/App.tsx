@@ -15,16 +15,19 @@ import { readableTeamColor } from './lib/color';
 import { bestRank, filterSeries } from './lib/filterSeries';
 import { maxPollSize, pollToSeries } from './lib/pollToSeries';
 import { THEMES, useThemeName } from './theme';
-import { formatHash, parseHash, releaseIndex, slugify, teamSlugMaps, type HashContext, type View } from './lib/viewHash';
-
-const POLL_ORDER: PollKey[] = ['ap', 'coaches', 'cfp'];
-const SHORT_POLL_NAMES: Record<PollKey, string> = { ap: 'AP', coaches: 'Coaches', cfp: 'CFP' };
-/** First season CFBD has each poll; used to explain disabled options. */
-const POLL_FIRST_SEASON: Record<PollKey, number> = { ap: 1936, coaches: 2001, cfp: 2014 };
-const TOP_N_CHOICES = [15, 10, 5];
-const MAX_HIGHLIGHTS = 3;
-/** Below this width the controls move into a drawer. */
-const NARROW_QUERY = '(max-width: 719px)';
+import { MAX_HIGHLIGHTS, NARROW_QUERY, POLL_FIRST_SEASON, POLL_ORDER, SHORT_POLL_NAMES, TOP_N_CHOICES } from './config';
+import { HistoryExplorer } from './HistoryExplorer';
+import {
+  formatHash,
+  parseHash,
+  releaseIndex,
+  slugify,
+  tabOf,
+  teamSlugMaps,
+  type HashContext,
+  type Tab,
+  type View,
+} from './lib/viewHash';
 
 const needsSeason = (view: View) => Boolean(view.from || view.to || view.week);
 
@@ -49,18 +52,91 @@ function Shell({ status }: { status: string }) {
   );
 }
 
+const TABS: { value: Tab; label: string }[] = [
+  { value: 'season', label: 'Season' },
+  { value: 'history', label: 'Across seasons' },
+];
+
 interface ExplorerProps {
   index: DataIndex;
   teams: Teams;
 }
 
+/**
+ * Two tabs: one season week by week, and final ranks across seasons. Both stay
+ * mounted once opened, so switching tabs keeps each one's settings; the URL
+ * hash says which tab is showing.
+ */
 function Explorer({ index, teams }: ExplorerProps) {
-  const theme = THEMES[useThemeName()];
-  const narrow = useMediaQuery(NARROW_QUERY);
   const hashContext: HashContext = useMemo(
     () => ({ index, ...teamSlugMaps(teams), topChoices: TOP_N_CHOICES, maxTeams: MAX_HIGHLIGHTS }),
     [index, teams],
   );
+  const [tab, setTab] = useState<Tab>(() => tabOf(window.location.hash));
+  /** The multi-season tab (and its data file) loads the first time it's opened. */
+  const [historyOpened, setHistoryOpened] = useState(tab === 'history');
+  /**
+   * Bumped when the URL changes from outside (Back/Forward, an edited hash).
+   * One listener here, not one per tab: React can re-render between separate
+   * listeners, and the tab being switched to would write its old settings
+   * before its own listener read the new URL.
+   */
+  const [urlVersion, setUrlVersion] = useState(0);
+  useEffect(() => {
+    const onHashChange = () => {
+      const next = tabOf(window.location.hash);
+      setTab(next);
+      if (next === 'history') setHistoryOpened(true);
+      setUrlVersion((v) => v + 1);
+    };
+    window.addEventListener('hashchange', onHashChange);
+    return () => window.removeEventListener('hashchange', onHashChange);
+  }, []);
+
+  return (
+    <main className="app">
+      <nav className="tabs" aria-label="View">
+        {TABS.map((t) => (
+          <button
+            key={t.value}
+            type="button"
+            className="tab"
+            aria-current={tab === t.value ? 'page' : undefined}
+            onClick={() => {
+              setTab(t.value);
+              if (t.value === 'history') setHistoryOpened(true);
+            }}
+          >
+            {t.label}
+          </button>
+        ))}
+      </nav>
+      <SeasonExplorer index={index} teams={teams} hashContext={hashContext} active={tab === 'season'} urlVersion={urlVersion} />
+      {historyOpened && (
+        <HistoryExplorer
+          index={index}
+          teams={teams}
+          hashContext={hashContext}
+          active={tab === 'history'}
+          urlVersion={urlVersion}
+        />
+      )}
+    </main>
+  );
+}
+
+interface SeasonExplorerProps extends ExplorerProps {
+  hashContext: HashContext;
+  /** Only the visible tab writes the URL. */
+  active: boolean;
+  /** Changes when the URL changes from outside; the tab then reads it. */
+  urlVersion: number;
+}
+
+/** The season tab: one season and poll, week by week. */
+function SeasonExplorer({ index, teams, hashContext, active, urlVersion }: SeasonExplorerProps) {
+  const theme = THEMES[useThemeName()];
+  const narrow = useMediaQuery(NARROW_QUERY);
   /** The view the page opened with, read from the URL hash. */
   const [initialView] = useState(() => parseHash(window.location.hash, hashContext));
   const [year, setYear] = useState(initialView.year);
@@ -81,6 +157,27 @@ function Explorer({ index, teams }: ExplorerProps) {
    * releases, which only the season file knows). URL writes pause meanwhile.
    */
   const [pending, setPending] = useState<View | null>(() => (needsSeason(initialView) ? initialView : null));
+
+  // Back/Forward, a pasted link, or an edited URL that lands on this tab: show
+  // that view. Done during render, so this tab never writes its old settings
+  // over the new URL first.
+  const [seenUrl, setSeenUrl] = useState(urlVersion);
+  /** Set when the view was just read from the URL: tidying that URL replaces it rather than adding a Back step. */
+  const fromUrl = useRef(false);
+  if (urlVersion !== seenUrl) {
+    setSeenUrl(urlVersion);
+    if (tabOf(window.location.hash) === 'season') {
+      fromUrl.current = true;
+      const view = parseHash(window.location.hash, hashContext);
+      setYear(view.year);
+      setWantedPoll(view.poll);
+      setTopN(view.topN);
+      setHighlighted(view.teams);
+      setRange(null);
+      setWeekFocus(null);
+      setPending(needsSeason(view) ? view : null);
+    }
+  }
 
   const { season, loading, error } = useSeason(year);
   const summary = index.seasons.find((s) => s.year === year);
@@ -169,34 +266,25 @@ function Explorer({ index, teams }: ExplorerProps) {
     },
     hashContext,
   );
-  const lastWritten = useRef({ year, poll: wantedPoll });
+  const lastWritten = useRef({ year, poll: wantedPoll, active });
   useEffect(() => {
+    if (!active) {
+      lastWritten.current.active = false;
+      return;
+    }
     if (pending) return;
     const next = hash ? `#${hash}` : '';
+    const was = lastWritten.current;
+    lastWritten.current = { year, poll: wantedPoll, active };
+    const adopted = fromUrl.current;
+    fromUrl.current = false;
     if (next === window.location.hash) return;
-    const big = lastWritten.current.year !== year || lastWritten.current.poll !== wantedPoll;
-    lastWritten.current = { year, poll: wantedPoll };
+    // Coming back to this tab also counts as a big change, so Back returns to the other tab.
+    const big = !adopted && (!was.active || was.year !== year || was.poll !== wantedPoll);
     const url = next || window.location.pathname + window.location.search;
     if (big) window.history.pushState(null, '', url);
     else window.history.replaceState(null, '', url);
-  }, [hash, pending, year, wantedPoll]);
-
-  // Back/Forward, or a hash typed into the address bar: show that view.
-  useEffect(() => {
-    const onHashChange = () => {
-      const view = parseHash(window.location.hash, hashContext);
-      lastWritten.current = { year: view.year, poll: view.poll };
-      setYear(view.year);
-      setWantedPoll(view.poll);
-      setTopN(view.topN);
-      setHighlighted(view.teams);
-      setRange(null);
-      setWeekFocus(null);
-      setPending(needsSeason(view) ? view : null);
-    };
-    window.addEventListener('hashchange', onHashChange);
-    return () => window.removeEventListener('hashchange', onHashChange);
-  }, [hashContext]);
+  }, [hash, pending, year, wantedPoll, active]);
 
   // Search covers every team ranked in the selected weeks, ignoring Top N.
   const searchOptions: TeamOption[] = useMemo(
@@ -292,7 +380,7 @@ function Explorer({ index, teams }: ExplorerProps) {
   );
 
   return (
-    <main className="app">
+    <div hidden={!active}>
       <header className="app-header">
         <h1>
           {shownYear} {pollName}
@@ -370,6 +458,6 @@ function Explorer({ index, teams }: ExplorerProps) {
           />
         </div>
       )}
-    </main>
+    </div>
   );
 }

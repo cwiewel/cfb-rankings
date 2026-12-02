@@ -57,6 +57,7 @@ scripts/fetch-rankings.mjs   (plain Node, no dependencies)
     writes public/data/seasons/{year}.json
     writes public/data/teams.json (ever-ranked teams only)
     writes public/data/index.json (available seasons + polls per season)
+    writes public/data/history.json (final ranks by season, for the multi-season tab)
 ```
 
 - Backfill is done: all 91 seasons (AP 1936–2026, Coaches 2001–2026, CFP 2014–2026) are committed in `public/data/`.
@@ -99,6 +100,12 @@ A poll key is left out when the season doesn't have that poll.
 `public/data/teams.json`
 ```json
 { "333": { "school": "Alabama", "abbreviation": "ALA", "color": "#9e1b32", "altColor": "#ffffff", "logo": "https://.../logos/128/333.png", "logoDark": "https://.../logos-dark/128/333.png" } }
+```
+
+`public/data/history.json` (one file for the multi-season tab, so it doesn't load every season; 317 KB, 20 KB gzipped). Per poll, per season: every team ranked in the last release (Final, or the latest week while in progress), plus teams ranked only in the first release (`rank: null`).
+```json
+{ "polls": { "ap": [ { "year": 2023, "inProgress": false, "pollSize": 25, "firstLabel": "Preseason", "lastLabel": "Final",
+  "ranks": [ { "teamId": 130, "rank": 1, "tied": false, "firstRank": 2 } ] } ] } }
 ```
 
 `public/data/index.json`
@@ -177,6 +184,7 @@ Notes:
 ### Stretch goals
 
 - **Multi-season tab:** a second tab at the top of the page. Pick a school (or several), x-axis is seasons, y-axis is final rank (or preseason vs. final as paired points). Example: one program's final AP rank 2000–2025.
+  - In progress on the `multi-season` branch: an "Across seasons" tab (`src/HistoryExplorer.tsx`). It shows every team's final rank per season as a bump chart, with highlights up to 3 teams, a seasons range (default: latest 25), Top N, and a poll picker. Dashed out-of-poll lines are drawn only for highlighted or hovered teams. URL: `#history/coaches?from=2001&to=2025&top=10&teams=michigan`.
 - ~~**Points mode:**~~ Dropped. There's no receiving-votes data, so unranked teams can't be placed, and AP only has points from 2014. A ranked-teams-only version would be possible for recent seasons if it ever seems worth it.
 - **Preseason vs. final scatter:** one dot per team, preseason rank vs. final rank, to surface the biggest overachievers and collapses.
 - **Explain big moves with the game behind them:** when hovering a large rise or drop, say why, e.g. "No. 5 Michigan lost 34–32 at home to unranked App State → dropped out" or "No. 22 [team] beat No. 3 [team] → up 11". It should also cover teams that move without playing, e.g. "Idle; moved up 2 after No. 1 and No. 2 lost". Pairs naturally with the v1.1 story annotations, and it would also supply the win–loss records missing from the tooltip.

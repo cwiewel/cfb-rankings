@@ -51,6 +51,42 @@ body {
   padding: 24px 16px 48px;
 }
 
+.tabs {
+  display: flex;
+  gap: 4px;
+  margin: -8px 0 16px;
+  border-bottom: 1px solid var(--hairline);
+}
+
+.tab {
+  margin-bottom: -1px;
+  padding: 8px 12px;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: none;
+  color: var(--text-secondary);
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.tab:hover {
+  color: var(--text-primary);
+}
+
+.tab[aria-current='page'] {
+  border-bottom-color: var(--text-primary);
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.tab:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: -2px;
+  border-radius: 4px;
+}
+
 .app-header h1 {
   margin: 0;
   font-size: 1.5rem;
@@ -687,6 +723,8 @@ body {
 .chart-tooltip {
   position: absolute;
   z-index: 2;
+  /* Sized by its content, not by the room left in the (scrolling) chart. */
+  width: max-content;
   min-width: 200px;
   max-width: 300px;
   padding: 10px 12px;

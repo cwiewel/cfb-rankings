@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
-import { loadIndex, loadSeason, loadTeams } from './load';
-import type { DataIndex, Season, Teams } from './types';
+import { loadHistory, loadIndex, loadSeason, loadTeams } from './load';
+import type { DataIndex, History, Season, Teams } from './types';
 
 /** Loads the season index and the teams table once. */
 export function useStaticData() {
@@ -50,5 +50,27 @@ export function useSeason(year: number | null): SeasonState {
     };
   }, [year]);
 
+  return state;
+}
+
+let historyPromise: Promise<History> | null = null;
+
+/** Loads history.json (final ranks by season) once, the first time the multi-season tab opens. */
+export function useHistory(): History | { error: string } | null {
+  const [state, setState] = useState<History | { error: string } | null>(null);
+  useEffect(() => {
+    let cancelled = false;
+    historyPromise ??= loadHistory();
+    historyPromise.then(
+      (history) => !cancelled && setState(history),
+      (err: Error) => {
+        historyPromise = null;
+        if (!cancelled) setState({ error: err.message });
+      },
+    );
+    return () => {
+      cancelled = true;
+    };
+  }, []);
   return state;
 }

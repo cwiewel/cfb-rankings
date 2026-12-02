@@ -1,4 +1,4 @@
-import type { CSSProperties } from 'react';
+import { useId, type CSSProperties } from 'react';
 
 interface Props {
   label: string;
@@ -14,6 +14,7 @@ interface Props {
  * least one step apart, which also keeps them from stacking on top of each other.
  */
 export function RangeSlider({ label, steps, value, onChange }: Props) {
+  const labelId = useId();
   const max = steps.length - 1;
   const [start, end] = value;
   const disabled = max < 1;
@@ -22,13 +23,13 @@ export function RangeSlider({ label, steps, value, onChange }: Props) {
 
   return (
     <div className="control range">
-      <div className="control-label" id="range-label">
+      <div className="control-label" id={labelId}>
         {label}
         <span className="range-value">
           {steps[start]} – {steps[end]}
         </span>
       </div>
-      <div className="range-slider" role="group" aria-labelledby="range-label">
+      <div className="range-slider" role="group" aria-labelledby={labelId}>
         <div className="range-track">
           <div className="range-fill" style={fill} />
         </div>
