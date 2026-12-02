@@ -12,6 +12,7 @@ import { WeekMovers } from './components/WeekMovers';
 import { useSeason, useStaticData } from './data/useData';
 import type { DataIndex, PollKey, Season, Teams } from './data/types';
 import { readableTeamColor } from './lib/color';
+import { withDistinctHighlights } from './lib/highlightColors';
 import { bestRank, filterSeries } from './lib/filterSeries';
 import { maxPollSize, pollToSeries } from './lib/pollToSeries';
 import { THEMES, useThemeName } from './theme';
@@ -211,8 +212,8 @@ function SeasonExplorer({ index, teams, hashContext, active, urlVersion }: Seaso
   const allSeries = useMemo(() => (poll ? pollToSeries(poll, teams, theme) : []), [poll, teams, theme]);
   const inRange = useMemo(() => filterSeries(allSeries, start, end, null), [allSeries, start, end]);
   const series = useMemo(
-    () => filterSeries(allSeries, start, end, activeTopN, new Set(highlighted)),
-    [allSeries, start, end, activeTopN, highlighted],
+    () => withDistinctHighlights(filterSeries(allSeries, start, end, activeTopN, new Set(highlighted)), highlighted, teams, theme),
+    [allSeries, start, end, activeTopN, highlighted, teams, theme],
   );
   const seriesById = useMemo(() => new Map(series.map((s) => [s.id, s])), [series]);
   /** Highlighted teams shown only because they're highlighted (they'd fail the Top N cut). */

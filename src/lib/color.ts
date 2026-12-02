@@ -108,3 +108,36 @@ export function readableTeamColor(
   }
   return fallback;
 }
+
+/** sRGB -> OKLab (×100), for perceptual color distance. */
+function toOklab([r, g, b]: Rgb): [number, number, number] {
+  const lin = (v: number) => {
+    const c = v / 255;
+    return c <= 0.04045 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4;
+  };
+  const [lr, lg, lb] = [lin(r), lin(g), lin(b)];
+  const l = Math.cbrt(0.4122214708 * lr + 0.5363325363 * lg + 0.0514459929 * lb);
+  const m = Math.cbrt(0.2119034982 * lr + 0.6806995451 * lg + 0.1073969566 * lb);
+  const s = Math.cbrt(0.0883024619 * lr + 0.2817188376 * lg + 0.6299787005 * lb);
+  return [
+    100 * (0.2104542553 * l + 0.793617785 * m - 0.0040720468 * s),
+    100 * (1.9779984951 * l - 2.428592205 * m + 0.4505937099 * s),
+    100 * (0.0259040371 * l + 0.7827717662 * m - 0.808675766 * s),
+  ];
+}
+
+/** Perceptual distance between two colors (OKLab ΔE ×100). Under ~15 is hard to tell apart. */
+export function colorDistance(a: string, b: string): number {
+  const pa = parseHex(a);
+  const pb = parseHex(b);
+  if (!pa || !pb) return Infinity;
+  const [la, aa, ba] = toOklab(pa);
+  const [lb, ab, bb] = toOklab(pb);
+  return Math.hypot(la - lb, aa - ab, ba - bb);
+}
+
+/** True for black, white, and grays, which read as "not highlighted" next to the grey lines. */
+export function isNeutral(color: string): boolean {
+  const rgb = parseHex(color);
+  return !rgb || chroma(rgb) < MIN_CHROMA;
+}

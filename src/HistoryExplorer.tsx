@@ -10,15 +10,20 @@ import { TeamSearch, type SelectedTeam, type TeamOption } from './controls/TeamS
 import { useHistory } from './data/useData';
 import type { DataIndex, PollKey, Teams } from './data/types';
 import { readableTeamColor } from './lib/color';
+import { withDistinctHighlights } from './lib/highlightColors';
 import { bestRank, filterSeries } from './lib/filterSeries';
-import { historyToSeries } from './lib/historyToSeries';
+import { featuredTeams, historyToSeries } from './lib/historyToSeries';
 import { formatHistoryHash, parseHistoryHash, tabOf, type HashContext } from './lib/viewHash';
 import { THEMES, useThemeName } from './theme';
 
-/** Seasons shown when the URL doesn't name a range: the latest 25. */
-const DEFAULT_SPAN = 25;
-/** Season columns only need room for a year, so they can be narrower than week columns. */
+/** Seasons shown when the URL doesn't name a range: the latest 10. Longer spans squeeze the columns into spiky lines. */
+const DEFAULT_SPAN = 10;
+/**
+ * Season columns only need room for a year, so they can be narrower than week
+ * columns. Phones scroll sideways anyway, so they get wider, gentler columns.
+ */
 const SEASON_COL = 40;
+const SEASON_COL_NARROW = 56;
 
 interface Props {
   index: DataIndex;
@@ -39,7 +44,8 @@ export function HistoryExplorer({ index, teams, hashContext, active, urlVersion 
   const [initialView] = useState(() => parseHistoryHash(window.location.hash, hashContext));
   const [pollKey, setPollKey] = useState<PollKey>(initialView.poll);
   const [topN, setTopN] = useState<number | null>(initialView.topN);
-  const [highlighted, setHighlighted] = useState<string[]>(initialView.teams);
+  /** Teams the user chose; null = still showing the featured teams. */
+  const [chosen, setChosen] = useState<string[] | null>(initialView.teams);
   /** First and last season, by year so the range carries across polls. null = the default range. */
   const [years, setYears] = useState<{ from?: number; to?: number } | null>(
     initialView.from != null || initialView.to != null ? { from: initialView.from, to: initialView.to } : null,
@@ -58,7 +64,7 @@ export function HistoryExplorer({ index, teams, hashContext, active, urlVersion 
       const view = parseHistoryHash(window.location.hash, hashContext);
       setPollKey(view.poll);
       setTopN(view.topN);
-      setHighlighted(view.teams);
+      setChosen(view.teams);
       setYears(view.from != null || view.to != null ? { from: view.from, to: view.to } : null);
     }
   }
@@ -79,17 +85,24 @@ export function HistoryExplorer({ index, teams, hashContext, active, urlVersion 
 
   const allSeries = useMemo(() => historyToSeries(seasons, teams, theme), [seasons, teams, theme]);
   const inRange = useMemo(() => filterSeries(allSeries, start, end, null), [allSeries, start, end]);
+  // Until the user picks teams, open with a story: the best average finishes in the range.
+  const featured = useMemo(() => featuredTeams(seasons, allSeries, start, end, MAX_HIGHLIGHTS), [seasons, allSeries, start, end]);
+  const highlighted = chosen ?? featured;
   const series = useMemo(
-    () => filterSeries(allSeries, start, end, activeTopN, new Set(highlighted)),
-    [allSeries, start, end, activeTopN, highlighted],
+    () => withDistinctHighlights(filterSeries(allSeries, start, end, activeTopN, new Set(highlighted)), highlighted, teams, theme),
+    [allSeries, start, end, activeTopN, highlighted, teams, theme],
   );
   const seriesById = useMemo(() => new Map(series.map((s) => [s.id, s])), [series]);
   /** Highlighted teams shown only because they're highlighted (they'd fail the Top N cut). */
   const extraHighlighted =
     activeTopN == null ? 0 : series.filter((s) => (bestRank(s.ranks.slice(start, end + 1)) ?? Infinity) > activeTopN).length;
 
+  // Changing a featured team makes the set the user's own.
   const toggleHighlight = (id: string) =>
-    setHighlighted((h) => (h.includes(id) ? h.filter((x) => x !== id) : h.length < MAX_HIGHLIGHTS ? [...h, id] : h));
+    setChosen((c) => {
+      const h = c ?? featured;
+      return h.includes(id) ? h.filter((x) => x !== id) : h.length < MAX_HIGHLIGHTS ? [...h, id] : h;
+    });
 
   // URL: written only while this tab is showing. Opening the tab or changing
   // the poll adds a history entry; other changes update it in place.
@@ -100,7 +113,7 @@ export function HistoryExplorer({ index, teams, hashContext, active, urlVersion 
     {
       poll: pollKey,
       topN,
-      teams: highlighted,
+      teams: chosen,
       from: seasons.length && !isDefaultRange ? firstYear : years?.from,
       to: seasons.length && !isDefaultRange ? lastYear : years?.to,
     },
@@ -152,7 +165,7 @@ export function HistoryExplorer({ index, teams, hashContext, active, urlVersion 
     SHORT_POLL_NAMES[pollKey],
     firstYear != null ? `${firstYear}–${lastYear}` : null,
     `Top ${activeTopN ?? pollSize}`,
-    highlighted.length ? `${highlighted.length} highlighted` : null,
+    chosen == null && highlighted.length ? 'featured teams' : highlighted.length ? `${highlighted.length} highlighted` : null,
   ]
     .filter(Boolean)
     .join(' · ');
@@ -180,7 +193,7 @@ export function HistoryExplorer({ index, teams, hashContext, active, urlVersion 
         max={MAX_HIGHLIGHTS}
         onAdd={toggleHighlight}
         onRemove={toggleHighlight}
-        onClear={() => setHighlighted([])}
+        onClear={() => setChosen([])}
       />
     </>
   );
@@ -198,7 +211,10 @@ export function HistoryExplorer({ index, teams, hashContext, active, urlVersion 
             {extraHighlighted > 0 ? ` (plus ${extraHighlighted} highlighted)` : ''}, {firstYear} to {lastYear}.
             Each point is a team's rank in that season's final {pollName}.
             {inProgress ? ` ${inProgress.year} is still in progress, so it shows the latest poll (${inProgress.lastLabel}).` : ''}
-            {smaller.length ? ` Some seasons here ranked only ${smaller.join(' or ')} teams.` : ''}{' '}
+            {smaller.length ? ` Some seasons here ranked only ${smaller.join(' or ')} teams.` : ''}
+            {chosen == null && featured.length
+              ? ` Highlighted: the ${featured.length === 1 ? 'best average finish' : `${featured.length} best average finishes`} over these seasons.`
+              : ''}{' '}
             {narrow
               ? `Tap a point for details; tap it again or tap a team name to highlight (up to ${MAX_HIGHLIGHTS} teams).`
               : `Hover for details; click a line, a team name, or search to highlight up to ${MAX_HIGHLIGHTS} teams.`}
@@ -220,7 +236,7 @@ export function HistoryExplorer({ index, teams, hashContext, active, urlVersion 
             series={series}
             highlightedIds={highlighted}
             onToggleHighlight={toggleHighlight}
-            minColumnWidth={SEASON_COL}
+            minColumnWidth={narrow ? SEASON_COL_NARROW : SEASON_COL}
             unrankedLines="active"
             renderTooltip={(hover) => (
               <HistoryTooltip

@@ -122,11 +122,13 @@ export function tabOf(hash: string): Tab {
  *   #history/coaches?from=2001&to=2025&top=10&teams=michigan,ohio-state
  *
  * The poll is left out for AP, the seasons when they're the default range.
+ * With no `teams`, the tab shows its featured teams; `teams=none` means none.
  */
 export interface HistoryViewState {
   poll: PollKey;
   topN: number | null;
-  teams: string[];
+  /** Highlighted team ids; null = the tab's featured teams (no `teams` in the URL). */
+  teams: string[] | null;
   /** First and last season shown; absent means the default range. */
   from?: number;
   to?: number;
@@ -137,10 +139,11 @@ export function parseHistoryHash(hash: string, ctx: HashContext): HistoryViewSta
   const pollPart = path.split('/')[1];
   const params = new URLSearchParams(query);
   const top = Number(params.get('top'));
-  const teams: string[] = [];
+  // "teams=none" (or any list with no known team) is an explicit empty choice.
+  const teams: string[] | null = params.has('teams') ? [] : null;
   for (const token of (params.get('teams') ?? '').split(',')) {
     const id = ctx.teamIdBySlug.get(token) ?? (ctx.teamSlugById.has(token) ? token : undefined);
-    if (id && !teams.includes(id) && teams.length < ctx.maxTeams) teams.push(id);
+    if (teams && id && !teams.includes(id) && teams.length < ctx.maxTeams) teams.push(id);
   }
   const year = (name: string) => {
     const v = Number(params.get(name));
@@ -161,6 +164,8 @@ export function formatHistoryHash(view: HistoryViewState, ctx: HashContext): str
   if (view.from != null) params.push(`from=${view.from}`);
   if (view.to != null) params.push(`to=${view.to}`);
   if (view.topN != null) params.push(`top=${view.topN}`);
-  if (view.teams.length) params.push(`teams=${view.teams.map((id) => ctx.teamSlugById.get(id) ?? id).join(',')}`);
+  if (view.teams) {
+    params.push(`teams=${view.teams.length ? view.teams.map((id) => ctx.teamSlugById.get(id) ?? id).join(',') : 'none'}`);
+  }
   return `history${view.poll === 'ap' ? '' : `/${view.poll}`}${params.length ? `?${params.join('&')}` : ''}`;
 }
