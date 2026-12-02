@@ -1169,6 +1169,42 @@
             { "teamId": 264, "rank": 24, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big Ten" },
             { "teamId": 158, "rank": 25, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big Ten" }
           ]
+        },
+        {
+          "index": 4,
+          "label": "Week 14",
+          "seasonType": "regular",
+          "week": 14,
+          "alignKey": "regular-14",
+          "isFinal": false,
+          "pollSize": 25,
+          "ranks": [
+            { "teamId": 61, "rank": 1, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "SEC" },
+            { "teamId": 254, "rank": 2, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big 12" },
+            { "teamId": 251, "rank": 3, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "SEC" },
+            { "teamId": 87, "rank": 4, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "FBS Independents" },
+            { "teamId": 2633, "rank": 5, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "SEC" },
+            { "teamId": 2390, "rank": 6, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "ACC" },
+            { "teamId": 154, "rank": 7, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "ACC" },
+            { "teamId": 252, "rank": 8, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big 12" },
+            { "teamId": 2641, "rank": 9, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big 12" },
+            { "teamId": 2294, "rank": 10, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big Ten" },
+            { "teamId": 84, "rank": 11, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big Ten" },
+            { "teamId": 30, "rank": 12, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big Ten" },
+            { "teamId": 333, "rank": 13, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "SEC" },
+            { "teamId": 26, "rank": 14, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big Ten" },
+            { "teamId": 201, "rank": 15, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "SEC" },
+            { "teamId": 12, "rank": 16, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big 12" },
+            { "teamId": 2483, "rank": 17, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big Ten" },
+            { "teamId": 248, "rank": 18, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big 12" },
+            { "teamId": 57, "rank": 19, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "SEC" },
+            { "teamId": 194, "rank": 20, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big Ten" },
+            { "teamId": 145, "rank": 21, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "SEC" },
+            { "teamId": 264, "rank": 22, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big Ten" },
+            { "teamId": 2, "rank": 23, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "SEC" },
+            { "teamId": 96, "rank": 24, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "SEC" },
+            { "teamId": 275, "rank": 25, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big Ten" }
+          ]
         }
       ]
     }

@@ -675,7 +675,7 @@
       "polls": {
         "ap": { "releaseCount": 14, "hasPoints": true, "hasFirstPlaceVotes": true },
         "coaches": { "releaseCount": 14, "hasPoints": true, "hasFirstPlaceVotes": true },
-        "cfp": { "releaseCount": 4, "hasPoints": false, "hasFirstPlaceVotes": false }
+        "cfp": { "releaseCount": 5, "hasPoints": false, "hasFirstPlaceVotes": false }
       }
     }
   ]
