@@ -93,7 +93,9 @@ export function moveKind(prev: number | null | undefined, now: number | null | u
 /**
  * How many spots a team fell (positive) or rose (negative). Unranked counts as
  * one spot below the bottom of the poll, so #5 to unranked in a Top 25 is a
- * 21-spot fall. This is the one definition of "biggest fall" for the app.
+ * 21-spot fall and unranked to #8 an 18-spot rise. Moves into or out of the
+ * poll are minimums (the team's real spot outside it is unknown), so they're
+ * shown as "21+". This is the one definition of biggest rise and fall for the app.
  */
 export function rankChange(prev: number | null | undefined, now: number | null | undefined, pollSize: number): number {
   const out = pollSize + 1;

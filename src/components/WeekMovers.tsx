@@ -41,10 +41,16 @@ export function WeekMovers({ poll, column, bounds, teamName, onStep, onPickTeam,
   const of = (kind: string) => moves.filter((m) => moveKind(m.prev?.rank, m.now?.rank) === kind);
   const change = (m: Move) => rankChange(m.prev?.rank, m.now?.rank, release.pollSize);
   const delta = (m: Move) => Math.abs(change(m));
+  /** Entering or leaving the poll is measured from just past the last spot, so it's a minimum ("21+"). */
+  const open = (m: Move) => !m.prev || !m.now;
 
-  const rises = of('up').sort((a, b) => delta(b) - delta(a) || a.now!.rank - b.now!.rank);
-  // Falling out of the poll counts as a fall, measured to just below the last spot.
-  const falls = [...of('down'), ...of('dropped')].sort((a, b) => change(b) - change(a) || a.prev!.rank - b.prev!.rank);
+  // Equal moves: an open-ended one ranks first (it's at least that big), then the higher-ranked team.
+  const rises = [...of('up'), ...of('new')].sort(
+    (a, b) => delta(b) - delta(a) || Number(open(b)) - Number(open(a)) || a.now!.rank - b.now!.rank,
+  );
+  const falls = [...of('down'), ...of('dropped')].sort(
+    (a, b) => delta(b) - delta(a) || Number(open(b)) - Number(open(a)) || a.prev!.rank - b.prev!.rank,
+  );
   const entered = of('new').sort((a, b) => a.now!.rank - b.now!.rank);
   const dropped = of('dropped').sort((a, b) => a.prev!.rank - b.prev!.rank);
 
@@ -53,35 +59,24 @@ export function WeekMovers({ poll, column, bounds, teamName, onStep, onPickTeam,
       {teamName(m.id)}
     </button>
   );
+  const rankOrNR = (e: RankEntry | undefined) => (e ? rankLabel(e) : 'NR');
+  const moveRow = (m: Move, dir: 'up' | 'down') => (
+    <li key={m.id}>
+      {team(m)}{' '}
+      <span className={`change ${dir}`}>
+        {dir === 'up' ? '▲' : '▼'}
+        {delta(m)}
+        {open(m) ? '+' : ''}
+      </span>{' '}
+      <span className="mover-detail">
+        {rankOrNR(m.prev)} → {rankOrNR(m.now)}
+      </span>
+    </li>
+  );
 
   const groups = [
-    {
-      title: 'Biggest rises',
-      kind: 'up',
-      items: rises.slice(0, SHOWN).map((m) => (
-        <li key={m.id}>
-          {team(m)} <span className="change up">▲{delta(m)}</span> <span className="mover-detail">to {rankLabel(m.now!)}</span>
-        </li>
-      )),
-    },
-    {
-      title: 'Biggest falls',
-      kind: 'down',
-      items: falls.slice(0, SHOWN).map((m) => (
-        <li key={m.id}>
-          {team(m)}{' '}
-          {m.now ? (
-            <>
-              <span className="change down">▼{delta(m)}</span> <span className="mover-detail">to {rankLabel(m.now)}</span>
-            </>
-          ) : (
-            <>
-              <span className="change down">▼ out</span> <span className="mover-detail">from {rankLabel(m.prev!)}</span>
-            </>
-          )}
-        </li>
-      )),
-    },
+    { title: 'Biggest rises', kind: 'up', items: rises.slice(0, SHOWN).map((m) => moveRow(m, 'up')) },
+    { title: 'Biggest falls', kind: 'down', items: falls.slice(0, SHOWN).map((m) => moveRow(m, 'down')) },
     {
       title: 'New in the poll',
       kind: 'new',

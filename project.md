@@ -166,13 +166,13 @@ Notes:
   - Later (small): a **Copy link** button. Right now you copy the URL from the address bar, which is fiddly on phones. It could use the Web Share sheet on mobile and copy to the clipboard on desktop.
 - **Story annotations:** small markers for notable moves (largest single-week drop/rise in the selected range).
 - **Season notes:** a short panel of superlatives for the selected season and poll. Clicking a note highlights that team, and the same calculations can drive the story-annotation markers. Everything comes from data already in `public/data`; no new API calls.
-  - Biggest one-week rise and biggest one-week fall, counting only teams ranked in both polls.
-  - Highest-ranked team to fall out of the poll, and best debut or re-entry. Moves into or out of the NR band have no rank change to measure, so they get their own notes.
+  - Biggest one-week rise and biggest one-week fall, using the same rule as the week movers panel (`rankChange`): entering or leaving the poll counts, measured from one spot past the bottom and shown as a minimum ("21+").
+  - Highest-ranked team to fall out of the poll, and best debut or re-entry.
   - Biggest gain and biggest drop from the first poll to the last, counting only teams ranked in both.
   - Best finish by a team unranked in the first poll, and best first-poll team unranked at the end. These are often the biggest stories, e.g. 2007 Missouri (unranked → #4) and 2025 Penn State (#2 → unranked).
   - Respect the range slider: "first poll" and "last poll" mean the ends of the selected range (Preseason and Final by default). Before 1950 there's no preseason poll, so label it "first poll", not "preseason".
   - Compare tied teams by their rank number. When several teams share a superlative, list them all.
-  - Sample output for 2007 AP: biggest rise South Florida #18 → #6 (Week 6); biggest fall Wisconsin #5 → #19 (Week 7); highest to fall out Michigan #5 (Week 2); Preseason → Final best Georgia #13 → #2, worst Wisconsin #7 → #24.
+  - Sample output for 2007 AP: biggest rise South Florida ▲12, #18 → #6 (Week 6); biggest fall Michigan ▼21+, #5 → NR (Week 2), then UCLA ▼15+ and Wisconsin ▼14; highest to fall out Michigan #5 (Week 2); Preseason → Final best Georgia #13 → #2, worst Wisconsin #7 → #24.
 
 ### Stretch goals
 
@@ -217,12 +217,7 @@ Notes:
 
 ## Before sharing publicly
 
-- [ ] **Rework how the week movers panel scores and words big moves.** Right now a team that drops out of the poll is counted as falling to one spot below the last rank (#5 to out in a Top 25 = 21 spots) and shown as "▼ out from #5". The number is hidden because the team didn't really land at #26, but "▼ out" with no number is confusing too. Decide:
-  - what value a drop-out (and a new entry) gets;
-  - the wording for both;
-  - whether new entries count as rises, to match.
-
-  The rule lives in `rankChange` in `src/chart/BumpChart.tsx` and the wording in `src/components/WeekMovers.tsx`. The future season stats should use the same definition.
+- [x] **Rework how the week movers panel scores and words big moves.** Done. Entering or leaving the poll counts as a rise or fall, measured from one spot past the bottom of the poll and shown as a minimum: Michigan #5 to out in a Top 25 is "▼21+ #5 → NR". Every row shows both ends of the move. On equal values the open-ended move is listed first. The rule lives in `rankChange` in `src/chart/BumpChart.tsx` and the wording in `src/components/WeekMovers.tsx`; season notes should use the same rule.
 
 ## Open questions
 
