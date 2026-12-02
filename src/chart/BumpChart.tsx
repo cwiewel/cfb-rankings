@@ -77,6 +77,13 @@ export interface BumpChartProps {
   focusedColumn?: number | null;
   /** Column labels become clickable when this is set (the first column has nothing to compare to). */
   onFocusColumn?: (column: number | null) => void;
+  /**
+   * Makes every column label a link that calls this (e.g. a season opening on
+   * the Season tab). Separate from week mode: nothing is focused on the chart.
+   */
+  onOpenColumn?: (column: number) => void;
+  /** Tooltip for a column label opened with `onOpenColumn`. */
+  openColumnTitle?: (column: number) => string;
   /** Narrowest a column may get before the chart scrolls sideways (default 64px). */
   minColumnWidth?: number;
   /**
@@ -260,6 +267,8 @@ export function BumpChart({
   unrankedLabel = 'NR',
   focusedColumn = null,
   onFocusColumn,
+  onOpenColumn,
+  openColumnTitle,
   minColumnWidth = MIN_COL,
   unrankedLines = 'all',
   ariaLabel,
@@ -711,7 +720,7 @@ export function BumpChart({
         )}
 
         {visibleCols.map((i) => {
-          const clickable = Boolean(onFocusColumn) && i > 0;
+          const clickable = Boolean(onOpenColumn) || (Boolean(onFocusColumn) && i > 0);
           return (
             <g key={i}>
               <line className="grid" x1={x(i)} x2={x(i)} y1={TOP - ROW / 2} y2={nrY + ROW / 2} />
@@ -724,11 +733,13 @@ export function BumpChart({
                   clickable
                     ? (e) => {
                         e.stopPropagation();
-                        onFocusColumn!(week === i ? null : i);
+                        if (onOpenColumn) onOpenColumn(i);
+                        else onFocusColumn!(week === i ? null : i);
                       }
                     : undefined
                 }
               >
+                {onOpenColumn && openColumnTitle && <title>{openColumnTitle(i)}</title>}
                 {columns[i]}
               </text>
             </g>

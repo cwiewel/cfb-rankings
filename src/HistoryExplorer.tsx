@@ -13,7 +13,7 @@ import { readableTeamColor } from './lib/color';
 import { withDistinctHighlights } from './lib/highlightColors';
 import { bestRank, filterSeries } from './lib/filterSeries';
 import { featuredTeams, historyToSeries } from './lib/historyToSeries';
-import { formatHistoryHash, parseHistoryHash, tabOf, type HashContext } from './lib/viewHash';
+import { formatHash, formatHistoryHash, parseHistoryHash, tabOf, type HashContext } from './lib/viewHash';
 import { THEMES, useThemeName } from './theme';
 
 /** Seasons shown when the URL doesn't name a range: the latest 10. Longer spans squeeze the columns into spiky lines. */
@@ -132,6 +132,15 @@ export function HistoryExplorer({ index, teams, hashContext, active, urlVersion 
     else window.history.replaceState(null, '', next);
   }, [hash, active, pollKey]);
 
+  // A season label opens that season on the Season tab, in the same poll, with
+  // the same teams highlighted. It goes through the URL, so Back returns here.
+  const openSeason = (column: number) => {
+    const year = seasons[column]?.year;
+    if (year == null) return;
+    const view = { year, poll: pollKey, topN: null, teams: highlighted };
+    window.location.hash = formatHash(view, hashContext) || `${year}/${pollKey}`;
+  };
+
   const searchOptions: TeamOption[] = useMemo(
     () => inRange.map((s) => ({ id: s.id, name: s.name, color: s.color, bestRank: bestRank(s.ranks.slice(start, end + 1)) ?? Infinity })),
     [inRange, start, end],
@@ -216,8 +225,8 @@ export function HistoryExplorer({ index, teams, hashContext, active, urlVersion 
               ? ` Highlighted: the ${featured.length === 1 ? 'best average finish' : `${featured.length} best average finishes`} over these seasons.`
               : ''}{' '}
             {narrow
-              ? `Tap a point for details; tap it again or tap a team name to highlight (up to ${MAX_HIGHLIGHTS} teams).`
-              : `Hover for details; click a line, a team name, or search to highlight up to ${MAX_HIGHLIGHTS} teams.`}
+              ? `Tap a point for details; tap it again or tap a team name to highlight (up to ${MAX_HIGHLIGHTS} teams). Tap a year to open that season.`
+              : `Hover for details; click a line, a team name, or search to highlight up to ${MAX_HIGHLIGHTS} teams. Click a year to open that season.`}
           </p>
         )}
       </header>
@@ -237,6 +246,8 @@ export function HistoryExplorer({ index, teams, hashContext, active, urlVersion 
             highlightedIds={highlighted}
             onToggleHighlight={toggleHighlight}
             minColumnWidth={narrow ? SEASON_COL_NARROW : SEASON_COL}
+            onOpenColumn={openSeason}
+            openColumnTitle={(i) => `Open the ${seasons[i]?.year} season`}
             unrankedLines="active"
             renderTooltip={(hover) => (
               <HistoryTooltip
