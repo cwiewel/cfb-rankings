@@ -8,8 +8,9 @@ name: Refresh poll data
 
 on:
   schedule:
-    # 12:00 UTC = 7am ET (8am during daylight time).
-    - cron: '0 12 * 1,8-12 1,3'
+    # 12:23 UTC = 7:23am ET (8:23am during daylight time). Off the top of the
+    # hour, when GitHub is busiest and most likely to delay or skip scheduled runs.
+    - cron: '23 12 * 1,8-12 1,3'
   workflow_dispatch:
 
 concurrency:
