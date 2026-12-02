@@ -89,7 +89,7 @@ export function SeasonNotes({ poll, start, end, teamName, onPickTeam, onFocusWee
   );
 
   return (
-    <section className="season-notes" aria-labelledby="season-notes-title">
+    <section className="season-notes notes-panel" aria-labelledby="season-notes-title">
       <h2 id="season-notes-title">
         Season notes{' '}
         <span className="mover-detail">all ranked teams, {first} to {last}</span>

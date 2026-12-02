@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { BumpChart } from './chart/BumpChart';
 import { useMediaQuery } from './chart/motion';
+import { HistoryNotes } from './components/HistoryNotes';
 import { HistoryTooltip } from './components/HistoryTooltip';
 import { MAX_HIGHLIGHTS, NARROW_QUERY, POLL_FIRST_SEASON, POLL_ORDER, SHORT_POLL_NAMES, TOP_N_CHOICES } from './config';
 import { FiltersDrawer } from './controls/FiltersDrawer';
@@ -134,12 +135,23 @@ export function HistoryExplorer({ index, teams, hashContext, active, urlVersion 
 
   // A season label opens that season on the Season tab, in the same poll, with
   // the same teams highlighted. It goes through the URL, so Back returns here.
-  const openSeason = (column: number) => {
-    const year = seasons[column]?.year;
-    if (year == null) return;
+  /** Team whose note is hovered; its line lights up on the chart. */
+  const [previewTeam, setPreviewTeam] = useState<string | null>(null);
+  const openSeasonYear = (year: number) => {
+    setPreviewTeam(null);
     const view = { year, poll: pollKey, topN: null, teams: highlighted };
     window.location.hash = formatHash(view, hashContext) || `${year}/${pollKey}`;
   };
+  const openSeason = (column: number) => {
+    const year = seasons[column]?.year;
+    if (year != null) openSeasonYear(year);
+  };
+  // Picking a team from the notes only ever adds a highlight.
+  const pickTeam = (id: string) =>
+    setChosen((c) => {
+      const h = c ?? featured;
+      return h.includes(id) || h.length >= MAX_HIGHLIGHTS ? h : [...h, id];
+    });
 
   const searchOptions: TeamOption[] = useMemo(
     () => inRange.map((s) => ({ id: s.id, name: s.name, color: s.color, bestRank: bestRank(s.ranks.slice(start, end + 1)) ?? Infinity })),
@@ -247,6 +259,7 @@ export function HistoryExplorer({ index, teams, hashContext, active, urlVersion 
             onToggleHighlight={toggleHighlight}
             minColumnWidth={narrow ? SEASON_COL_NARROW : SEASON_COL}
             onOpenColumn={openSeason}
+            previewIds={previewTeam ? [previewTeam] : undefined}
             openColumnTitle={(i) => `Open the ${seasons[i]?.year} season`}
             unrankedLines="active"
             renderTooltip={(hover) => (
@@ -260,6 +273,15 @@ export function HistoryExplorer({ index, teams, hashContext, active, urlVersion 
               />
             )}
             ariaLabel={`${SHORT_POLL_NAMES[pollKey]} final rankings, ${firstYear} to ${lastYear}, ${series.length} teams`}
+          />
+          <HistoryNotes
+            seasons={seasons}
+            start={start}
+            end={end}
+            teamName={(id) => teams[id]?.school ?? `Team ${id}`}
+            onPickTeam={pickTeam}
+            onOpenSeason={openSeasonYear}
+            onPreviewTeam={setPreviewTeam}
           />
         </div>
       )}

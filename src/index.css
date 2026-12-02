@@ -511,7 +511,7 @@ body {
 }
 
 .week-movers,
-.season-notes {
+.notes-panel {
   margin-top: 12px;
   padding: 12px 16px 14px;
   border: 1px solid var(--hairline);
@@ -529,13 +529,13 @@ body {
 }
 
 .week-movers h2,
-.season-notes h2 {
+.notes-panel h2 {
   margin: 0;
   font-size: 0.9375rem;
   font-weight: 600;
 }
 
-.season-notes h2 {
+.notes-panel h2 {
   margin-bottom: 10px;
 }
 
@@ -552,18 +552,18 @@ body {
   color: var(--text-primary);
 }
 
-.season-notes .mover-group h4 {
+.notes-panel .mover-group h4 {
   margin: 0 0 4px;
   font-size: 0.75rem;
   font-weight: 600;
   color: var(--text-secondary);
 }
 
-.season-notes .week-movers-groups {
+.notes-panel .week-movers-groups {
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
 }
 
-.season-notes li {
+.notes-panel li {
   flex-wrap: wrap;
   column-gap: 6px;
   row-gap: 0;

@@ -84,6 +84,8 @@ export interface BumpChartProps {
   onOpenColumn?: (column: number) => void;
   /** Tooltip for a column label opened with `onOpenColumn`. */
   openColumnTitle?: (column: number) => string;
+  /** Teams to light up as if hovered, from outside the chart (e.g. hovering a note about them). */
+  previewIds?: string[];
   /** Narrowest a column may get before the chart scrolls sideways (default 64px). */
   minColumnWidth?: number;
   /**
@@ -269,6 +271,7 @@ export function BumpChart({
   onFocusColumn,
   onOpenColumn,
   openColumnTitle,
+  previewIds,
   minColumnWidth = MIN_COL,
   unrankedLines = 'all',
   ariaLabel,
@@ -536,7 +539,9 @@ export function BumpChart({
   // Week mode replaces team highlighting rather than mixing two color systems.
   const week = focusedColumn != null && focusedColumn > 0 && focusedColumn >= start && focusedColumn <= end ? focusedColumn : null;
   const activeIds = new Set(
-    week != null ? [] : [...highlightedIds, ...(liveHover?.ids ?? []), ...(liveLabelHover ? [liveLabelHover] : [])],
+    week != null
+      ? []
+      : [...highlightedIds, ...(liveHover?.ids ?? []), ...(liveLabelHover ? [liveLabelHover] : []), ...(previewIds ?? [])],
   );
   const focusMode = week != null || activeIds.size > 0;
   /** Each drawn team's move into the focused week. */
