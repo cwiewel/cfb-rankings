@@ -11,6 +11,8 @@ interface Props {
   onPickTeam: (id: string) => void;
   /** Opens the week movers panel for a release. */
   onFocusWeek: (column: number) => void;
+  /** Shows a week on the chart (as if clicked) while its link is hovered; null when it isn't. */
+  onPreviewWeek: (column: number | null) => void;
 }
 
 /** Ties beyond this are summed up as "+N more". */
@@ -49,7 +51,7 @@ const SHOWS_CHANGE: NoteKey[] = ['biggest-rise', 'biggest-fall', 'span-gain', 's
  * moves, entries and exits, and the biggest changes from the first poll in
  * the range to the last. Click a team to highlight it, or a week to see who moved.
  */
-export function SeasonNotes({ poll, start, end, teamName, onPickTeam, onFocusWeek }: Props) {
+export function SeasonNotes({ poll, start, end, teamName, onPickTeam, onFocusWeek, onPreviewWeek }: Props) {
   const notes = useMemo(() => seasonNotes(poll, start, end), [poll, start, end]);
   const first = poll.releases[start]?.label ?? '';
   const last = poll.releases[end]?.label ?? '';
@@ -75,6 +77,9 @@ export function SeasonNotes({ poll, start, end, teamName, onPickTeam, onFocusWee
           type="button"
           className="note-week"
           onClick={() => onFocusWeek(m.column!)}
+          // Touch has no hover: a tap opens the week instead.
+          onPointerEnter={(e) => e.pointerType !== 'touch' && onPreviewWeek(m.column!)}
+          onPointerLeave={() => onPreviewWeek(null)}
           title={`See who moved in ${poll.releases[m.column]!.label}`}
         >
           {poll.releases[m.column]!.label}

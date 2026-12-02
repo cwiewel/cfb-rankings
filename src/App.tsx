@@ -130,6 +130,12 @@ function Explorer({ index, teams }: ExplorerProps) {
       ? poll.releases.findIndex((r) => r.alignKey === weekFocus.alignKey)
       : -1;
   const focusedWeek = weekColumn >= weekBounds[0] && weekColumn <= weekBounds[1] ? weekColumn : null;
+  /**
+   * Week shown on the chart while a season note's week link is hovered, without
+   * opening its movers. Tied to the season + poll it was set in.
+   */
+  const [previewWeek, setPreviewWeek] = useState<{ key: string; column: number } | null>(null);
+  const previewColumn = previewWeek && previewWeek.key === rangeKey ? previewWeek.column : null;
   const focusWeek = (column: number | null) => {
     const release = column == null ? undefined : poll?.releases[column];
     setWeekFocus(release && season ? { year: season.year, alignKey: release.alignKey } : null);
@@ -328,7 +334,7 @@ function Explorer({ index, teams }: ExplorerProps) {
             series={series}
             highlightedIds={highlighted}
             onToggleHighlight={toggleHighlight}
-            focusedColumn={focusedWeek}
+            focusedColumn={previewColumn ?? focusedWeek}
             onFocusColumn={focusWeek}
             renderTooltip={(hover) => (
               <PollTooltip
@@ -353,7 +359,15 @@ function Explorer({ index, teams }: ExplorerProps) {
               onClose={() => focusWeek(null)}
             />
           )}
-          <SeasonNotes poll={poll} start={start} end={end} teamName={teamName} onPickTeam={pickTeam} onFocusWeek={focusWeek} />
+          <SeasonNotes
+            poll={poll}
+            start={start}
+            end={end}
+            teamName={teamName}
+            onPickTeam={pickTeam}
+            onFocusWeek={focusWeek}
+            onPreviewWeek={(column) => setPreviewWeek(column == null ? null : { key: rangeKey, column })}
+          />
         </div>
       )}
     </main>
