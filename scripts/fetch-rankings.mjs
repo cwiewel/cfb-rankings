@@ -26,7 +26,7 @@
  * each season file with the game weeks each poll release reflects.
  *
  * Reads CFBD_API_KEY from the environment, or from .env at the repo root.
- * See DATA_NOTES.md for the API quirks handled here.
+ * See docs/DATA_NOTES.md for the API quirks handled here.
  */
 
 import fs from 'node:fs';

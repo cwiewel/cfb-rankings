@@ -1,4 +1,4 @@
-/** Shapes of the static JSON written by scripts/fetch-rankings.mjs. See project.md. */
+/** Shapes of the static JSON written by scripts/fetch-rankings.mjs. See docs/PLAN.md. */
 
 export type PollKey = 'ap' | 'coaches' | 'cfp';
 

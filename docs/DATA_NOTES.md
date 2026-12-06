@@ -88,7 +88,7 @@ The 2007 regular season stops at week 14, which is the Nov 25 poll with Missouri
 | `AFCA Division II Coaches Poll` | ignored | |
 | `AFCA Division III Coaches Poll` | ignored | |
 
-**Spec mismatch:** `project.md` expects Coaches data from 1950. CFBD only has it from **2001**. Before 2001, the Coaches option in the poll picker will be disabled.
+**Spec mismatch:** `PLAN.md` expects Coaches data from 1950. CFBD only has it from **2001**. Before 2001, the Coaches option in the poll picker will be disabled.
 
 ### Poll size changes over time
 

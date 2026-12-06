@@ -2,7 +2,7 @@ import type { PollKey } from './types';
 
 /**
  * Known gaps and errors in the CFBD source data, shown above the chart for the
- * affected season and poll. Details in DATA_NOTES.md ("Known data issues").
+ * affected season and poll. Details in docs/DATA_NOTES.md ("Known data issues").
  * We show a note rather than hand-patching the data.
  */
 const MISSING_2007 =

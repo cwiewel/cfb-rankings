@@ -2,6 +2,13 @@
   "name": "cfb-rankings",
   "private": true,
   "version": "0.1.0",
+  "description": "Interactive bump chart of college football poll rankings (AP, Coaches, CFP), 1936 to today",
+  "homepage": "https://cwiewel.github.io/cfb-rankings/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cwiewel/cfb-rankings.git"
+  },
+  "license": "MIT",
   "type": "module",
   "engines": {
     "node": ">=21.7"
