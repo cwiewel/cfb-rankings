@@ -144,7 +144,7 @@ export function GamesSince({ season, poll, column, teamId }: { season: Season; p
   if (!games.length) return <span className="mover-game">idle</span>;
   return (
     <span className="mover-game" title={games.map((tg) => describeGame(tg, rankBefore(poll, column, tg.opponentId))).join('\n')}>
-      {games.map(shortGame).join(', ')}
+      {games.map((tg) => shortGame(tg, rankBefore(poll, column, tg.opponentId))).join(', ')}
     </span>
   );
 }

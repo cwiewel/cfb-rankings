@@ -1,6 +1,6 @@
 import { useMemo } from 'react';
 import type { Poll, RankEntry, Season } from '../data/types';
-import { GamesSince } from './WeekMovers';
+import { formatRecord, gamesClause, recordAt, releasePhrase } from '../lib/games';
 import { seasonNotes, type NoteKey, type NoteMove } from '../lib/seasonNotes';
 
 interface Props {
@@ -60,35 +60,75 @@ export function SeasonNotes({ season, poll, start, end, teamName, onPickTeam, on
   const last = poll.releases[end]?.label ?? '';
   if (!notes.length) return null;
 
+  /** The week a move happened in, as a link: hover previews it on the chart, click opens its movers. */
+  const weekLink = (column: number) => (
+    <button
+      type="button"
+      className="note-week"
+      onClick={() => onFocusWeek(column)}
+      // Touch has no hover: a tap opens the week instead.
+      onPointerEnter={(e) => e.pointerType !== 'touch' && onPreviewWeek(column)}
+      onPointerLeave={() => onPreviewWeek(null)}
+      title={`See who moved in ${poll.releases[column]!.label}`}
+    >
+      {releasePhrase(poll.releases[column]!.label)}
+    </button>
+  );
+
+  /** What happened, in a sentence after the team's name: "climbed from #21 to #8 in Week 7, after beating ...". */
+  const sentence = (key: NoteKey, m: NoteMove) => {
+    const from = rankText(m.from);
+    const to = rankText(m.to);
+    if (m.column != null) {
+      const what =
+        key === 'biggest-rise'
+          ? m.from
+            ? `climbed from ${from} to ${to} in `
+            : `jumped into the poll at ${to} in `
+          : key === 'best-entry'
+            ? `entered the poll at ${to} in `
+            : m.to
+              ? `fell from ${from} to ${to} in `
+              : `dropped out of the poll from ${from} in `;
+      const why = gamesClause(season, poll, m.column, Number(m.teamId));
+      return (
+        <>
+          {what}
+          {weekLink(m.column)}
+          {why ? `, ${why}.` : '.'}
+        </>
+      );
+    }
+    // First poll to last: where the team started and ended, and its record if the range ends at the season's end.
+    const a = releasePhrase(first);
+    const b = releasePhrase(last);
+    const what =
+      key === 'span-gain'
+        ? `climbed from ${from} in ${a} to ${to} in ${b}`
+        : key === 'span-drop'
+          ? `fell from ${from} in ${a} to ${to} in ${b}`
+          : key === 'best-unranked-start'
+            ? `was unranked in ${a} and ${to} in ${b}`
+            : `was ${from} in ${a} and unranked in ${b}`;
+    // "Finishing" only when the range ends at a final poll; mid-season (or this season so far) it's the record then.
+    const record = recordAt(season, poll, end, Number(m.teamId));
+    const recordText = !record ? '' : poll.releases[end]?.isFinal ? `, finishing ${formatRecord(record)}` : `, with ${/^(8|11|18)(–|$)/.test(formatRecord(record)) ? 'an' : 'a'} ${formatRecord(record)} record`;
+    return `${what}${recordText}.`;
+  };
+
   const row = (key: NoteKey, m: NoteMove) => (
-    <li key={`${m.teamId}-${m.column ?? ''}`}>
-      <button type="button" className="mover-team" onClick={() => onPickTeam(m.teamId)} title={`Highlight ${teamName(m.teamId)}`}>
-        {teamName(m.teamId)}
-      </button>
+    <li key={`${m.teamId}-${m.column ?? ''}`} className="note-sentence">
       {SHOWS_CHANGE.includes(key) && (
         <span className={`change ${m.gain > 0 ? 'up' : 'down'}`}>
           {m.gain > 0 ? '▲' : '▼'}
           {Math.abs(m.gain)}
           {m.open ? '+' : ''}
         </span>
-      )}
-      <span className="mover-detail">
-        {rankText(m.from)} → {rankText(m.to)}
-      </span>
-      {m.column != null && <GamesSince season={season} poll={poll} column={m.column} teamId={Number(m.teamId)} />}
-      {m.column != null && (
-        <button
-          type="button"
-          className="note-week"
-          onClick={() => onFocusWeek(m.column!)}
-          // Touch has no hover: a tap opens the week instead.
-          onPointerEnter={(e) => e.pointerType !== 'touch' && onPreviewWeek(m.column!)}
-          onPointerLeave={() => onPreviewWeek(null)}
-          title={`See who moved in ${poll.releases[m.column]!.label}`}
-        >
-          {poll.releases[m.column]!.label}
-        </button>
-      )}
+      )}{' '}
+      <button type="button" className="mover-team" onClick={() => onPickTeam(m.teamId)} title={`Highlight ${teamName(m.teamId)}`}>
+        {teamName(m.teamId)}
+      </button>{' '}
+      {sentence(key, m)}
     </li>
   );
 

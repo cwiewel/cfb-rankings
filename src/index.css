@@ -563,6 +563,23 @@ body {
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
 }
 
+/* Season notes read as sentences, so they get wider columns. */
+.season-notes .week-movers-groups {
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+.mover-group li.note-sentence {
+  display: block;
+  padding: 3px 0;
+  line-height: 1.45;
+  color: var(--text-secondary);
+}
+
+.note-sentence .mover-team {
+  display: inline;
+  font-weight: 600;
+}
+
 .notes-panel li {
   flex-wrap: wrap;
   column-gap: 6px;

@@ -101,10 +101,52 @@ export function describeGame(tg: TeamGame, opponentRank: number | null): string 
   return `Tied ${opp} ${tg.us}–${tg.them}${where}`;
 }
 
-/** A game in a few characters, the team's score first: "L 32–34 vs. App State", "W 38–31 at Kansas". */
-export function shortGame(tg: TeamGame): string {
+/** A game in a few characters, the team's score first: "L 32–34 vs. App State", "W 52–28 vs. No. 9 Ole Miss". */
+export function shortGame(tg: TeamGame, opponentRank: number | null = null): string {
   const where = tg.site === 'away' ? 'at' : 'vs.';
-  return `${tg.result} ${tg.us}–${tg.them} ${where} ${tg.opponentName}`;
+  return `${tg.result} ${tg.us}–${tg.them} ${where} ${opponentRank != null ? `No. ${opponentRank} ` : ''}${tg.opponentName}`;
+}
+
+/** "a", "a and b", "a, b and c". */
+function listing(parts: string[]): string {
+  return parts.length < 2 ? (parts[0] ?? '') : `${parts.slice(0, -1).join(', ')} and ${parts.at(-1)}`;
+}
+
+/** One game as part of a sentence: "beating No. 9 Ole Miss 52–28 at home". */
+function gamePhrase(tg: TeamGame, opponentRank: number | null): string {
+  const opp = opponentText(tg, opponentRank);
+  const where = tg.game.event
+    ? tg.game.event === 'Bowl game'
+      ? ' in a bowl game'
+      : ` in the ${tg.game.event}`
+    : tg.site === 'home'
+      ? ' at home'
+      : tg.site === 'away'
+        ? ' on the road'
+        : ' at a neutral site';
+  if (tg.result === 'W') return `beating ${opp} ${tg.us}–${tg.them}${where}`;
+  if (tg.result === 'L') return `losing to ${opp} ${tg.them}–${tg.us}${where}`;
+  return `tying ${opp} ${tg.us}–${tg.them}${where}`;
+}
+
+/**
+ * What a team did between the previous release and this one, as the end of a
+ * sentence: "after beating No. 9 Ole Miss 52–28 at home", "after losing to App
+ * State (FCS) 34–32 at home", "without playing". Null without game data.
+ */
+export function gamesClause(season: Season, poll: Poll, index: number, teamId: number): string | null {
+  if (!season.games || poll.releases[index]?.gamesThrough == null || index < 1) return null;
+  const games = gamesSincePrevious(season, poll, index, teamId);
+  if (!games.length) return 'without playing';
+  return `after ${listing(games.map((tg) => gamePhrase(tg, rankBefore(poll, index, tg.opponentId))))}`;
+}
+
+/** A release label as it reads in a sentence: "Week 7", "the preseason poll", "the final poll". */
+export function releasePhrase(label: string): string {
+  if (label === 'Preseason') return 'the preseason poll';
+  if (label === 'Final') return 'the final poll';
+  if (label === 'CFP Final') return 'the final CFP ranking';
+  return label;
 }
 
 /** The opponent's rank in the release before `index` (its rank when the game was played), or null. */

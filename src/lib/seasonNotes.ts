@@ -83,13 +83,18 @@ export function seasonNotes(poll: Poll, start: number, end: number): SeasonNote[
   add('best-start-unranked-end', span.filter((m) => m.from && !m.to), (m) => -m.from!.rank, () => 0);
 
   // The highest-ranked drop-out is often also the biggest fall (and the best
-  // entry the biggest rise). Say it once: the fall's "#5 → NR" already shows it.
-  const same = (a: NoteKey, b: NoteKey) => {
-    const ids = (k: NoteKey) => notes.find((n) => n.key === k)?.moves.map((m) => `${m.teamId}@${m.column}`).sort().join();
-    return ids(a) != null && ids(a) === ids(b);
+  // entry the biggest rise). Say each move once: drop it from the drop-out (or
+  // entry) note when the fall (or rise) note already lists it, and drop the
+  // note if nothing is left.
+  const listed = (k: NoteKey) => new Set(notes.find((n) => n.key === k)?.moves.map((m) => `${m.teamId}@${m.column}`));
+  const covered: Partial<Record<NoteKey, Set<string>>> = {
+    'highest-drop-out': listed('biggest-fall'),
+    'best-entry': listed('biggest-rise'),
   };
-  const repeats = new Set<NoteKey>();
-  if (same('highest-drop-out', 'biggest-fall')) repeats.add('highest-drop-out');
-  if (same('best-entry', 'biggest-rise')) repeats.add('best-entry');
-  return notes.filter((n) => !repeats.has(n.key));
+  return notes.flatMap((n) => {
+    const seen = covered[n.key];
+    if (!seen) return [n];
+    const moves = n.moves.filter((m) => !seen.has(`${m.teamId}@${m.column}`));
+    return moves.length ? [{ ...n, moves }] : [];
+  });
 }
