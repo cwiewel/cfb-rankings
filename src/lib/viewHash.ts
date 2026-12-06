@@ -140,6 +140,8 @@ export interface HistoryViewState {
   /** First and last season shown; absent means the default range. */
   from?: number;
   to?: number;
+  /** Conference slug ("sec"); absent means every conference. */
+  conference?: string;
 }
 
 export function parseHistoryHash(hash: string, ctx: HashContext): HistoryViewState {
@@ -163,6 +165,7 @@ export function parseHistoryHash(hash: string, ctx: HashContext): HistoryViewSta
     teams,
     from: year('from'),
     to: year('to'),
+    conference: /^[a-z0-9-]+$/.test(params.get('conf') ?? '') ? params.get('conf')! : undefined,
   };
 }
 
@@ -172,6 +175,7 @@ export function formatHistoryHash(view: HistoryViewState, ctx: HashContext): str
   if (view.from != null) params.push(`from=${view.from}`);
   if (view.to != null) params.push(`to=${view.to}`);
   if (view.topN != null) params.push(`top=${view.topN}`);
+  if (view.conference) params.push(`conf=${view.conference}`);
   if (view.teams) {
     params.push(`teams=${view.teams.length ? view.teams.map((id) => ctx.teamSlugById.get(id) ?? id).join(',') : 'none'}`);
   }

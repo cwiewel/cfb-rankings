@@ -38,8 +38,12 @@ export interface BumpSeries {
   name: string;
   /** Line and dot color (already adjusted for the theme). */
   color: string;
-  /** One entry per column; null means unranked in that column. */
-  ranks: (number | null)[];
+  /**
+   * One entry per column: a rank, null for unranked (drawn in the NR band), or
+   * undefined for "not shown" (a gap in the line, e.g. a season the team was
+   * outside the selected conference).
+   */
+  ranks: (number | null | undefined)[];
   /** Optional per-column tie flags ("T-5"). */
   tied?: boolean[];
 }
@@ -417,8 +421,13 @@ export function BumpChart({
       const from = Math.max(0, firstRanked - 1);
       const to = Math.min(n - 1, lastRanked + 1);
       for (let i = from; i < to; i++) {
-        const a = s.ranks[i] ?? null;
-        const b = s.ranks[i + 1] ?? null;
+        const a = s.ranks[i];
+        const b = s.ranks[i + 1];
+        // A column that isn't shown breaks the line.
+        if (a === undefined || b === undefined) {
+          flush();
+          continue;
+        }
         const isRanked = a != null && b != null;
         if (runRanked !== isRanked) {
           flush();
@@ -442,7 +451,7 @@ export function BumpChart({
   /** The nearest ranked point (or the dropped-out teams, in the NR band) at column `col`, height `py`. */
   function pointAt(col: number, py: number, source: HoverSource): BumpHover | null {
     if (py >= nrTop) {
-      const ids = col > 0 ? series.filter((s) => s.ranks[col] == null && s.ranks[col - 1] != null).map((s) => s.id) : [];
+      const ids = col > 0 ? series.filter((s) => s.ranks[col] === null && s.ranks[col - 1] != null).map((s) => s.id) : [];
       return ids.length ? { column: col, ids, unranked: true, source } : null;
     }
     const target = (py - TOP) / ROW + 1;

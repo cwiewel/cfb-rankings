@@ -509,16 +509,20 @@ function buildHistory(seasonFiles, index) {
       const firstRank = new Map(first.ranks.map((e) => [e.teamId, e.rank]));
       // Record through the season's last release, when the season has games.
       const record = (teamId) => (s.games && last.gamesThrough != null ? recordThrough(s.games, teamId, last.gamesThrough) : {});
+      // Conference as listed in that release (teams change conferences between seasons).
       const ranks = last.ranks.map((e) => ({
         teamId: e.teamId,
         rank: e.rank,
         tied: e.tied,
         firstRank: firstRank.get(e.teamId) ?? null,
+        conference: e.conference ?? null,
         ...record(e.teamId),
       }));
       const inLast = new Set(last.ranks.map((e) => e.teamId));
       for (const e of first.ranks) {
-        if (!inLast.has(e.teamId)) ranks.push({ teamId: e.teamId, rank: null, tied: false, firstRank: e.rank, ...record(e.teamId) });
+        if (!inLast.has(e.teamId)) {
+          ranks.push({ teamId: e.teamId, rank: null, tied: false, firstRank: e.rank, conference: e.conference ?? null, ...record(e.teamId) });
+        }
       }
       polls[key].push({
         year: s.year,

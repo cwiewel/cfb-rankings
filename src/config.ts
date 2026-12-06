@@ -9,3 +9,6 @@ export const TOP_N_CHOICES = [15, 10, 5];
 export const MAX_HIGHLIGHTS = 3;
 /** Below this width the controls move into a drawer. */
 export const NARROW_QUERY = '(max-width: 719px)';
+
+/** A conference as shown in filters: "FBS Independents" reads as "Independents". */
+export const conferenceName = (c: string) => c.replace(/^FBS /, '');

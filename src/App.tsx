@@ -17,7 +17,7 @@ import { withDistinctHighlights } from './lib/highlightColors';
 import { bestRank, filterSeries } from './lib/filterSeries';
 import { maxPollSize, pollToSeries } from './lib/pollToSeries';
 import { THEMES, useThemeName } from './theme';
-import { MAX_HIGHLIGHTS, NARROW_QUERY, POLL_FIRST_SEASON, POLL_ORDER, SHORT_POLL_NAMES, TOP_N_CHOICES } from './config';
+import { conferenceName, MAX_HIGHLIGHTS, NARROW_QUERY, POLL_FIRST_SEASON, POLL_ORDER, SHORT_POLL_NAMES, TOP_N_CHOICES } from './config';
 import { HistoryExplorer } from './HistoryExplorer';
 import {
   formatHash,
@@ -32,9 +32,6 @@ import {
 } from './lib/viewHash';
 
 const needsSeason = (view: View) => Boolean(view.from || view.to || view.week);
-
-/** A conference as shown in the filter: "FBS Independents" reads as "Independents". */
-const conferenceName = (c: string) => c.replace(/^FBS /, '');
 
 /** The user's chosen poll if the season has it, else the first poll it does have. */
 function effectivePoll(season: Season, wanted: PollKey): PollKey | null {

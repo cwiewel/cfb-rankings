@@ -27,7 +27,7 @@ export function filterSeries(
 }
 
 /** The team's highest (lowest-numbered) rank, or null if never ranked. */
-export function bestRank(ranks: (number | null)[]): number | null {
+export function bestRank(ranks: (number | null | undefined)[]): number | null {
   let best: number | null = null;
   for (const r of ranks) if (r != null && (best === null || r < best)) best = r;
   return best;

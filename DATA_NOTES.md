@@ -206,6 +206,6 @@ node scripts/fetch-rankings.mjs --offline    # no API calls; rebuild public/data
 - Regular-season poll "Week w" reflects games through game week w − `gameWeekOffset`. The offset is picked per season and poll: the one under which ranked teams that lost most often dropped in the next poll. It is 1 in modern seasons (poll Week 2 follows game week 1), 0 or 1 from the 1950s to the 1990s, and −3 to −6 in the 1930s and 1940s, when the AP poll started mid-season. Across all seasons, the median match is 97% (lowest: 2001, 82%, the season 9/11 postponed games).
 - A postseason ("Final") release reflects every game, bowls included, except the AP before 1968 (and not 1965), whose final poll came out before the bowls, and the CFP's selection-day ranking. Those reflect regular-season games only.
 - Postseason games carry `event`: the playoff round (e.g. "CFP Semifinal (Peach Bowl)") or just "Bowl game", since bowl names in the data include sponsors and vary by year. Lower-division opponents carry `homeDivision`/`awayDivision` (`fcs`, `ii`, `iii`, `ii/iii`).
-- `history.json` entries include the team's record (`wins`, `losses`, `ties`) through the season's last release.
+- `history.json` entries include the team's record (`wins`, `losses`, `ties`) through the season's last release, and its `conference` as listed in that release (for the Across seasons conference filter).
 
 **Output size:** 11 MB across 91 season files with games (the largest is about 240 KB), plus a 39 KB `teams.json` and `history.json`. The app loads one season at a time.

@@ -99,6 +99,8 @@ export interface HistoryEntry {
   tied: boolean;
   /** Rank in the season's first release (Preseason, or Week 1 before 1950), or null. */
   firstRank: number | null;
+  /** The team's conference that season, as listed in the poll (null if not given). */
+  conference?: string | null;
   /** Record through the season's last release, when the season has game data. */
   wins?: number;
   losses?: number;

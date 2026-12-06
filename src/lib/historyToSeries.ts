@@ -3,17 +3,25 @@ import type { HistorySeason, Teams } from '../data/types';
 import type { Theme } from '../theme';
 import { readableTeamColor } from './color';
 
-/** One bump-chart series per team ranked in any season's final poll; columns are seasons. */
-export function historyToSeries(seasons: HistorySeason[], teams: Teams, theme: Theme): BumpSeries[] {
-  const bySeason = seasons.map((s) => new Map(s.ranks.filter((e) => e.rank != null).map((e) => [e.teamId, e])));
-  const teamIds = new Set(bySeason.flatMap((m) => [...m.keys()]));
+/**
+ * One bump-chart series per team ranked in any season's final poll; columns are
+ * seasons. With a conference, only seasons the team was listed in that
+ * conference are shown; the others are gaps (undefined), not "unranked".
+ */
+export function historyToSeries(seasons: HistorySeason[], teams: Teams, theme: Theme, conference: string | null = null): BumpSeries[] {
+  const bySeason = seasons.map((s) => new Map(s.ranks.map((e) => [e.teamId, e])));
+  const teamIds = new Set(seasons.flatMap((s) => s.ranks.filter((e) => e.rank != null && (!conference || e.conference === conference)).map((e) => e.teamId)));
   return [...teamIds].map((id) => {
     const team = teams[id];
     return {
       id: String(id),
       name: team?.school ?? `Team ${id}`,
       color: readableTeamColor(team?.color ?? null, team?.altColor ?? null, theme.surface, theme.textMuted),
-      ranks: bySeason.map((m) => m.get(id)?.rank ?? null),
+      ranks: bySeason.map((m) => {
+        const e = m.get(id);
+        if (!conference) return e?.rank ?? null;
+        return e && e.conference === conference ? e.rank : undefined;
+      }),
       tied: bySeason.map((m) => m.get(id)?.tied ?? false),
     };
   });

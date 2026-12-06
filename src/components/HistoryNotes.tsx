@@ -8,6 +8,8 @@ interface Props {
   seasons: HistorySeason[];
   /** The CFP's first ranking comes mid-season, so it's named differently. */
   isCfp: boolean;
+  /** True while the chart is filtered to a conference; the notes still cover every team. */
+  filtered?: boolean;
   /** Selected range of seasons; the notes cover only these. */
   start: number;
   end: number;
@@ -43,7 +45,7 @@ const SECTIONS: { title: string; detail: string; keys: HistoryNoteKey[] }[] = [
  * final poll to the next, the biggest swings within a season, and who finished
  * near the top most often. Click a team to highlight it, or a year to open it.
  */
-export function HistoryNotes({ seasons, isCfp, start, end, teamName, onPickTeam, onOpenSeason, onPreviewTeam }: Props) {
+export function HistoryNotes({ seasons, isCfp, filtered, start, end, teamName, onPickTeam, onOpenSeason, onPreviewTeam }: Props) {
   const result = useMemo(() => historyNotes(seasons, start, end), [seasons, start, end]);
   const { notes, skipped } = result;
   if (!notes.length || !result.seasons.length) return null;
@@ -140,6 +142,7 @@ export function HistoryNotes({ seasons, isCfp, start, end, teamName, onPickTeam,
       <h2 id="history-notes-title">
         Notes{' '}
         <span className="mover-detail">
+          {filtered ? 'all ranked teams, ' : ''}
           {first} to {last}
           {skipped ? `; ${skipped.year} is left out until its final poll` : ''}
         </span>
