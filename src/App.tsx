@@ -33,6 +33,9 @@ import {
 
 const needsSeason = (view: View) => Boolean(view.from || view.to || view.week);
 
+/** A conference as shown in the filter: "FBS Independents" reads as "Independents". */
+const conferenceName = (c: string) => c.replace(/^FBS /, '');
+
 /** The user's chosen poll if the season has it, else the first poll it does have. */
 function effectivePoll(season: Season, wanted: PollKey): PollKey | null {
   if (season.polls[wanted]) return wanted;
@@ -150,6 +153,10 @@ function SeasonExplorer({ index, teams, hashContext, active, urlVersion }: Seaso
   const [range, setRange] = useState<{ key: string; start: number; end: number } | null>(null);
   /** Highlighted team ids, kept across seasons and polls. */
   const [highlighted, setHighlighted] = useState<string[]>(initialView.teams);
+  /** Conference slug to show, kept across seasons; ignored in a season where no ranked team is in it. */
+  const [conference, setConference] = useState<string | null>(initialView.conference ?? null);
+  /** Overlay the other poll (CFP on AP/Coaches, AP on CFP) for highlighted teams. */
+  const [compare, setCompare] = useState(Boolean(initialView.compare));
   /**
    * Week whose movers are shown. Stored by season + alignKey rather than column,
    * so it carries across polls that have the same week (AP and Coaches).
@@ -176,6 +183,8 @@ function SeasonExplorer({ index, teams, hashContext, active, urlVersion }: Seaso
       setWantedPoll(view.poll);
       setTopN(view.topN);
       setHighlighted(view.teams);
+      setConference(view.conference ?? null);
+      setCompare(Boolean(view.compare));
       setRange(null);
       setWeekFocus(null);
       setPending(needsSeason(view) ? view : null);
@@ -211,16 +220,54 @@ function SeasonExplorer({ index, teams, hashContext, active, urlVersion }: Seaso
   const pollSize = poll ? maxPollSize(poll) : 25;
   const activeTopN = topN != null && topN < pollSize ? topN : null;
 
+  // Each ranked team's conference in the selected weeks (its latest listing), and
+  // the conferences on offer. Teams can change conference between seasons.
+  const conferenceByTeam = useMemo(() => {
+    const m = new Map<string, string>();
+    if (poll) for (let i = start; i <= end; i++) for (const e of poll.releases[i]?.ranks ?? []) if (e.conference) m.set(String(e.teamId), e.conference);
+    return m;
+  }, [poll, start, end]);
+  const conferenceOptions = useMemo(
+    () => [...new Set(conferenceByTeam.values())].sort((a, b) => conferenceName(a).localeCompare(conferenceName(b))),
+    [conferenceByTeam],
+  );
+  const activeConference = conference ? (conferenceOptions.find((c) => slugify(c) === conference) ?? null) : null;
+
   const allSeries = useMemo(() => (poll ? pollToSeries(poll, teams, theme) : []), [poll, teams, theme]);
   const inRange = useMemo(() => filterSeries(allSeries, start, end, null), [allSeries, start, end]);
-  const series = useMemo(
-    () => withDistinctHighlights(filterSeries(allSeries, start, end, activeTopN, new Set(highlighted)), highlighted, teams, theme),
-    [allSeries, start, end, activeTopN, highlighted, teams, theme],
-  );
+  const series = useMemo(() => {
+    const keep = new Set(highlighted);
+    const filtered = filterSeries(allSeries, start, end, activeTopN, keep).filter(
+      (s) => !activeConference || keep.has(s.id) || conferenceByTeam.get(s.id) === activeConference,
+    );
+    return withDistinctHighlights(filtered, highlighted, teams, theme);
+  }, [allSeries, start, end, activeTopN, activeConference, conferenceByTeam, highlighted, teams, theme]);
   const seriesById = useMemo(() => new Map(series.map((s) => [s.id, s])), [series]);
-  /** Highlighted teams shown only because they're highlighted (they'd fail the Top N cut). */
-  const extraHighlighted =
-    activeTopN == null ? 0 : series.filter((s) => (bestRank(s.ranks.slice(start, end + 1)) ?? Infinity) > activeTopN).length;
+
+  // Compare polls: the CFP over AP or Coaches, or AP over the CFP, for highlighted
+  // teams. Releases line up by alignKey (CFP "Week 10" and AP "Week 10" follow
+  // the same games).
+  const comparePollKey: PollKey = pollKey === 'cfp' ? 'ap' : 'cfp';
+  const comparePoll = season && pollKey ? season.polls[comparePollKey] : undefined;
+  const canCompare = Boolean(comparePoll) && pollKey !== comparePollKey;
+  const comparing = compare && canCompare;
+  const overlays = useMemo(() => {
+    if (!comparing || !poll || !comparePoll) return undefined;
+    const byAlign = new Map(comparePoll.releases.map((r) => [r.alignKey, r]));
+    return highlighted.map((id) => ({
+      id,
+      ranks: poll.releases.map((r) => {
+        const other = byAlign.get(r.alignKey);
+        return other ? (other.ranks.find((e) => String(e.teamId) === id)?.rank ?? null) : undefined;
+      }),
+    }));
+  }, [comparing, poll, comparePoll, highlighted]);
+  /** Highlighted teams shown only because they're highlighted (they'd fail the Top N or conference cut). */
+  const extraHighlighted = series.filter(
+    (s) =>
+      (activeTopN != null && (bestRank(s.ranks.slice(start, end + 1)) ?? Infinity) > activeTopN) ||
+      (activeConference != null && conferenceByTeam.get(s.id) !== activeConference),
+  ).length;
   const releases = poll ? poll.releases.slice(start, end + 1) : [];
 
   // The first visible week can still be explained (its previous week is just off-screen), but Preseason can't.
@@ -266,6 +313,8 @@ function SeasonExplorer({ index, teams, hashContext, active, urlVersion }: Seaso
       from: seasonReady && poll && start > 0 ? slugify(poll.releases[start]!.label) : undefined,
       to: seasonReady && poll && end < lastIndex ? slugify(poll.releases[end]!.label) : undefined,
       week: seasonReady && poll && focusedWeek != null ? slugify(poll.releases[focusedWeek]!.label) : undefined,
+      conference: conference ?? undefined,
+      compare: compare || undefined,
     },
     hashContext,
   );
@@ -328,6 +377,8 @@ function SeasonExplorer({ index, teams, hashContext, active, urlVersion }: Seaso
     year,
     pollKey ? SHORT_POLL_NAMES[pollKey] : null,
     `Top ${activeTopN ?? pollSize}`,
+    activeConference ? conferenceName(activeConference) : null,
+    comparing ? `vs. ${SHORT_POLL_NAMES[comparePollKey]}` : null,
     releases.length ? `${releases[0]!.label}–${releases.at(-1)!.label}` : null,
     highlighted.length ? `${highlighted.length} highlighted` : null,
   ]
@@ -371,6 +422,28 @@ function SeasonExplorer({ index, teams, hashContext, active, urlVersion }: Seaso
         onChange={(v) => setTopN(v === 'all' ? null : Number(v))}
       />
 
+      {canCompare && (
+        <label className="control toggle" title={`Dashed lines show highlighted teams in the ${index.polls[comparePollKey]}`}>
+          <span className="control-label">Compare</span>
+          <span className="toggle-row">
+            <input type="checkbox" checked={compare} onChange={(e) => setCompare(e.target.checked)} />
+            {SHORT_POLL_NAMES[comparePollKey]} lines
+          </span>
+        </label>
+      )}
+
+      <label className="control">
+        <span className="control-label">Conference</span>
+        <select value={activeConference ? slugify(activeConference) : ''} onChange={(e) => setConference(e.target.value || null)}>
+          <option value="">All conferences</option>
+          {conferenceOptions.map((c) => (
+            <option key={c} value={slugify(c)}>
+              {conferenceName(c)}
+            </option>
+          ))}
+        </select>
+      </label>
+
       <TeamSearch
         options={searchOptions}
         selected={selectedTeams}
@@ -390,9 +463,15 @@ function SeasonExplorer({ index, teams, hashContext, active, urlVersion }: Seaso
         </h1>
         {poll && (
           <p>
-            {series.length - extraHighlighted} teams{activeTopN ? ` that reached the top ${activeTopN}` : ''}
+            {series.length - extraHighlighted} {activeConference ? `${conferenceName(activeConference)} ` : ''}teams
+            {activeTopN ? ` that reached the top ${activeTopN}` : ''}
             {extraHighlighted > 0 ? ` (plus ${extraHighlighted} highlighted)` : ''}, {releases[0]?.label} to{' '}
             {releases.at(-1)?.label}. Faint dashed lines are teams outside the poll.{' '}
+            {comparing
+              ? highlighted.length
+                ? `Bold dashed lines with hollow points are the highlighted teams in the ${index.polls[comparePollKey]}. `
+                : `Highlight a team to compare its ${SHORT_POLL_NAMES[pollKey!]} and ${SHORT_POLL_NAMES[comparePollKey]} ranks. `
+              : ''}
             {narrow
               ? `Tap a point for details; tap it again or tap a team name to highlight (up to ${MAX_HIGHLIGHTS} teams). Tap a week to see who moved.`
               : `Hover for details; click a line, a team name, or search to highlight up to ${MAX_HIGHLIGHTS} teams. Click a week to see who moved.`}
@@ -425,6 +504,7 @@ function SeasonExplorer({ index, teams, hashContext, active, urlVersion }: Seaso
             series={series}
             highlightedIds={highlighted}
             onToggleHighlight={toggleHighlight}
+            overlays={overlays}
             focusedColumn={previewColumn ?? focusedWeek}
             onFocusColumn={focusWeek}
             renderTooltip={(hover) => (
@@ -432,6 +512,7 @@ function SeasonExplorer({ index, teams, hashContext, active, urlVersion }: Seaso
                 hover={hover}
                 season={season!}
                 poll={poll}
+                compare={comparing && comparePoll ? { name: SHORT_POLL_NAMES[comparePollKey], poll: comparePoll } : undefined}
                 pollName={pollName}
                 seriesById={seriesById}
                 highlightedIds={highlighted}

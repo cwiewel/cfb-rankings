@@ -3,7 +3,7 @@ import type { DataIndex, Poll, PollKey, Teams } from '../data/types';
 /**
  * The shareable part of the view, as stored in the URL hash:
  *
- *   #2007/ap?top=10&from=week-3&to=final&teams=michigan,lsu&week=week-2
+ *   #2007/ap?top=10&from=week-3&to=final&teams=michigan,lsu&week=week-2&conf=sec&compare=1
  *
  * Weeks and teams are readable slugs ("Week 3" -> week-3, "Texas A&M" ->
  * texas-am). Anything at its default is left out; the default view has no hash.
@@ -20,6 +20,10 @@ export interface View {
   to?: string;
   /** Release label slug of the week whose movers are shown. */
   week?: string;
+  /** Conference slug ("sec", "big-ten"); absent means every conference. */
+  conference?: string;
+  /** Overlay the other poll (CFP on AP/Coaches, AP on CFP) for highlighted teams. */
+  compare?: boolean;
 }
 
 export interface HashContext {
@@ -89,6 +93,8 @@ export function parseHash(hash: string, ctx: HashContext): View {
     from: slug('from'),
     to: slug('to'),
     week: slug('week'),
+    conference: slug('conf'),
+    compare: params.get('compare') === '1' || undefined,
   };
 }
 
@@ -100,6 +106,8 @@ export function formatHash(view: View, ctx: HashContext): string {
   if (view.to) params.push(`to=${view.to}`);
   if (view.teams.length) params.push(`teams=${view.teams.map((id) => ctx.teamSlugById.get(id) ?? id).join(',')}`);
   if (view.week) params.push(`week=${view.week}`);
+  if (view.conference) params.push(`conf=${view.conference}`);
+  if (view.compare) params.push('compare=1');
   if (view.year === ctx.index.defaultSeason && view.poll === 'ap' && params.length === 0) return '';
   return `${view.year}/${view.poll}${params.length ? `?${params.join('&')}` : ''}`;
 }

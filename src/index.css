@@ -492,6 +492,31 @@ body {
   font-weight: 600;
 }
 
+.control.toggle .toggle-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 32px;
+  font-size: 0.875rem;
+  cursor: pointer;
+}
+
+.control.toggle input {
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  accent-color: var(--focus);
+}
+
+/* A second poll's line for a highlighted team (e.g. CFP over AP). */
+.bump-chart .overlay {
+  pointer-events: none;
+}
+
+.bump-chart .overlay-dot {
+  fill: var(--surface);
+}
+
 .bump-chart .week-band {
   fill: var(--hairline);
   opacity: 0.6;
@@ -835,6 +860,10 @@ body {
   margin-left: 22px;
   color: var(--text-secondary);
   font-size: 0.75rem;
+}
+
+.tooltip-compare {
+  color: var(--text-primary);
 }
 
 .tooltip-hint {

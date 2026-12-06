@@ -7,6 +7,8 @@ interface Props {
   /** The season the poll belongs to, for its games. */
   season: Season;
   poll: Poll;
+  /** A second poll to report each team's rank in the same week (e.g. CFP on the AP chart). */
+  compare?: { name: string; poll: Poll };
   pollName: string;
   seriesById: Map<string, BumpSeries>;
   highlightedIds: string[];
@@ -14,6 +16,13 @@ interface Props {
 }
 
 const rankLabel = (e: RankEntry) => (e.tied ? `T-${e.rank}` : `#${e.rank}`);
+
+/** " (3 spots higher)" when the other poll ranks the team differently. */
+function gapText(here: number, there: number, otherName: string): string {
+  if (here === there) return ' (same)';
+  const d = Math.abs(here - there);
+  return ` (${d} spot${d === 1 ? '' : 's'} ${there < here ? 'higher' : 'lower'} in the ${otherName})`;
+}
 
 /** Movement since the previous release of the same poll (even if that release is outside the selected range). */
 function Change({ poll, index, teamId }: { poll: Poll; index: number; teamId: number }) {
@@ -38,7 +47,7 @@ function Change({ poll, index, teamId }: { poll: Poll; index: number; teamId: nu
   );
 }
 
-export function PollTooltip({ hover, season, poll, pollName, seriesById, highlightedIds, maxHighlights }: Props) {
+export function PollTooltip({ hover, season, poll, compare, pollName, seriesById, highlightedIds, maxHighlights }: Props) {
   const index = hover.column;
   const release = poll.releases[index];
   const prev = poll.releases[index - 1];
@@ -65,6 +74,12 @@ export function PollTooltip({ hover, season, poll, pollName, seriesById, highlig
         const teamId = Number(id);
         const entry = release.ranks.find((e) => e.teamId === teamId);
         const prevEntry = prev?.ranks.find((e) => e.teamId === teamId);
+        // The same team in the compared poll that week, if it released one.
+        const otherRelease = compare?.poll.releases.find((r) => r.alignKey === release.alignKey);
+        const otherEntry = otherRelease?.ranks.find((e) => e.teamId === teamId);
+        const otherText = otherRelease
+          ? `${compare!.name}: ${otherEntry ? rankLabel(otherEntry) : 'unranked'}${entry && otherEntry ? gapText(entry.rank, otherEntry.rank, compare!.name) : ''}`
+          : null;
         // What the team played since the previous poll, and its record so far.
         const games = index > 0 ? gamesSincePrevious(season, poll, index, teamId) : [];
         const record = recordAt(season, poll, index, teamId);
@@ -86,6 +101,7 @@ export function PollTooltip({ hover, season, poll, pollName, seriesById, highlig
               <span className="tooltip-name">{s?.name}</span>
               {entry && <Change poll={poll} index={index} teamId={teamId} />}
             </div>
+            {otherText && <div className="tooltip-detail tooltip-compare">{otherText}</div>}
             {games.map((tg, i) => (
               <div key={i} className="tooltip-detail">
                 {describeGame(tg, rankBefore(poll, index, tg.opponentId))}

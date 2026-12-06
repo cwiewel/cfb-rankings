@@ -84,6 +84,13 @@ export interface BumpChartProps {
   onOpenColumn?: (column: number) => void;
   /** Tooltip for a column label opened with `onOpenColumn`. */
   openColumnTitle?: (column: number) => string;
+  /**
+   * A second poll's ranks for some teams, drawn as dashed lines in the team's
+   * color when the team is highlighted (e.g. CFP over AP). One entry per
+   * column: a rank, null for unranked in that poll that week (the NR band), or
+   * undefined when that poll has no release that week (a gap).
+   */
+  overlays?: { id: string; ranks: (number | null | undefined)[] }[];
   /** Teams to light up as if hovered, from outside the chart (e.g. hovering a note about them). */
   previewIds?: string[];
   /** Narrowest a column may get before the chart scrolls sideways (default 64px). */
@@ -271,6 +278,7 @@ export function BumpChart({
   onFocusColumn,
   onOpenColumn,
   openColumnTitle,
+  overlays,
   previewIds,
   minColumnWidth = MIN_COL,
   unrankedLines = 'all',
@@ -857,6 +865,34 @@ export function BumpChart({
               <path key={seg.key} {...lineProps(seg)} />
             ))}
           </g>
+
+          {/* A second poll for highlighted teams: dashed lines with hollow points. */}
+          {week == null &&
+            overlays?.map((o) => {
+              const s = seriesById.get(o.id);
+              if (!s || !highlightedIds.includes(o.id)) return null;
+              const path = line<[number, number]>().curve(curveBumpX);
+              const runs: [number, number][][] = [];
+              let run: [number, number][] = [];
+              for (let c = Math.max(0, Math.floor(layout.start) - 1); c <= Math.min(n - 1, Math.ceil(layout.end) + 1); c++) {
+                const r = o.ranks[c];
+                if (r === undefined) {
+                  if (run.length) runs.push(run);
+                  run = [];
+                } else run.push([x(c), y(r)]);
+              }
+              if (run.length) runs.push(run);
+              return (
+                <g key={`overlay-${o.id}`} className="overlay" stroke={s.color}>
+                  {runs.map((pts, i) =>
+                    pts.length > 1 ? <path key={i} d={path(pts)!} fill="none" strokeWidth={2} strokeDasharray="5 4" strokeLinecap="round" /> : null,
+                  )}
+                  {runs.flat().map(([cx, cy], i) => (
+                    <circle key={`p${i}`} cx={cx} cy={cy} r={DOT_R - 0.5} className="overlay-dot" strokeWidth={1.75} />
+                  ))}
+                </g>
+              );
+            })}
 
           {/* Week mode: each team's move into the focused week, colored by direction */}
           {week != null && (

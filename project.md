@@ -167,8 +167,8 @@ Notes:
 
 ### Should have (v1.1)
 
-- **Conference filter:** show only teams from selected conference(s), using the per-entry conference field. (Analogous to the NHL chart's division panels.)
-- **Poll overlay for highlighted teams:** for a highlighted team, overlay its AP line (solid) with its CFP line (dashed) to show media vs. committee gaps.
+- ~~**Conference filter:**~~ Done on the Season tab: a Conference dropdown lists the conferences of the teams ranked in the selected weeks (a team's latest listing in the range, since teams change conferences). Highlighted teams from other conferences stay visible. The choice is kept across seasons and ignored in a season where no ranked team is in it. URL: `conf=sec`. Not yet on the Across seasons tab (membership changes by season, so it needs per-season conferences in history.json). Original plan: show only teams from selected conference(s), using the per-entry conference field.
+- ~~**Poll overlay for highlighted teams:**~~ Done on the Season tab: a Compare toggle draws highlighted teams' CFP ranks as dashed lines with hollow points over the AP or Coaches chart (or AP over the CFP chart). Releases line up by alignKey; the tooltip adds "CFP: #6 (2 spots lower in the CFP)". URL: `compare=1`. Original plan: for a highlighted team, overlay its AP line (solid) with its CFP line (dashed) to show media vs. committee gaps.
 - ~~**Shareable URLs:** encode season, poll, top N, range, and highlighted teams in the URL hash so a view can be linked.~~ Done (`src/lib/viewHash.ts`), and the selected week is included too. Example: `#2007/ap?top=10&from=week-2&teams=michigan,lsu&week=week-2`.
   - ~~**Copy link** button~~ Done (`src/controls/ShareButton.tsx`, in the tab bar): the share sheet on touch devices that have one, the clipboard elsewhere (with a fallback for browsers that block the Clipboard API).
   - Week and season labels on the chart work from the keyboard: the label row is one tab stop; Left/Right/Home/End move between labels, and Enter or Space activates one. The chart's role is "group" (not "img") so those buttons are exposed.
