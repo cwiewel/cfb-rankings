@@ -276,6 +276,7 @@ export function HistoryExplorer({ index, teams, hashContext, active, urlVersion 
           />
           <HistoryNotes
             seasons={seasons}
+            isCfp={pollKey === 'cfp'}
             start={start}
             end={end}
             teamName={(id) => teams[id]?.school ?? `Team ${id}`}

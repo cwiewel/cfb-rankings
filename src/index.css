@@ -81,6 +81,33 @@ body {
   font-weight: 600;
 }
 
+.share-button {
+  align-self: center;
+  margin-left: auto;
+  padding: 4px 12px;
+  border: 1px solid var(--hairline);
+  border-radius: 6px;
+  background: var(--surface-2);
+  color: var(--text-primary);
+  font: inherit;
+  font-size: 0.8125rem;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.share-button:hover {
+  border-color: var(--text-muted);
+}
+
+.share-button.done {
+  color: var(--up);
+}
+
+.share-button:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
 .tab:focus-visible {
   outline: 2px solid var(--focus);
   outline-offset: -2px;
@@ -448,6 +475,18 @@ body {
   text-decoration: underline;
 }
 
+.bump-chart .col-label.clickable:focus {
+  outline: none;
+}
+
+/* Keyboard focus on a week or season label. */
+.bump-chart .col-label.clickable:focus-visible {
+  fill: var(--focus);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+}
+
 .bump-chart .col-label.focused {
   fill: var(--text-primary);
   font-weight: 600;
@@ -563,8 +602,9 @@ body {
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
 }
 
-/* Season notes read as sentences, so they get wider columns. */
-.season-notes .week-movers-groups {
+/* Notes that read as sentences get wider columns. */
+.season-notes .week-movers-groups,
+.sentence-notes .week-movers-groups {
   grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
 }
 

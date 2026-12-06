@@ -1,10 +1,13 @@
-import { useMemo } from 'react';
+import { Fragment, useMemo, type ReactNode } from 'react';
 import type { HistorySeason } from '../data/types';
 import { historyRecord } from './HistoryTooltip';
+import { releasePhrase } from '../lib/games';
 import { historyNotes, type HistoryNoteItem, type HistoryNoteKey } from '../lib/historyNotes';
 
 interface Props {
   seasons: HistorySeason[];
+  /** The CFP's first ranking comes mid-season, so it's named differently. */
+  isCfp: boolean;
   /** Selected range of seasons; the notes cover only these. */
   start: number;
   end: number;
@@ -40,7 +43,7 @@ const SECTIONS: { title: string; detail: string; keys: HistoryNoteKey[] }[] = [
  * final poll to the next, the biggest swings within a season, and who finished
  * near the top most often. Click a team to highlight it, or a year to open it.
  */
-export function HistoryNotes({ seasons, start, end, teamName, onPickTeam, onOpenSeason, onPreviewTeam }: Props) {
+export function HistoryNotes({ seasons, isCfp, start, end, teamName, onPickTeam, onOpenSeason, onPreviewTeam }: Props) {
   const result = useMemo(() => historyNotes(seasons, start, end), [seasons, start, end]);
   const { notes, skipped } = result;
   if (!notes.length || !result.seasons.length) return null;
@@ -48,47 +51,92 @@ export function HistoryNotes({ seasons, start, end, teamName, onPickTeam, onOpen
   const last = result.seasons.at(-1)!.year;
   const covered = result.seasons.length;
 
+  const yearLink = (year: number, title = `Open the ${year} season`) => (
+    <button type="button" className="note-week" onClick={() => onOpenSeason(year)} title={title}>
+      {year}
+    </button>
+  );
+  /** "a", "a and b", "a, b and c" for React nodes. */
+  const listing = (parts: ReactNode[]) =>
+    parts.map((p, i) => (
+      <Fragment key={i}>
+        {i > 0 && (i === parts.length - 1 ? ' and ' : ', ')}
+        {p}
+      </Fragment>
+    ));
+
+  /** What happened, in a sentence after the team's name. */
+  const sentence = (key: HistoryNoteKey, item: HistoryNoteItem) => {
+    const season = seasons.find((s) => s.year === item.year);
+    const entry = season?.ranks.find((e) => String(e.teamId) === item.teamId);
+    const record = historyRecord(entry);
+    const from = rankText(item.from);
+    const to = rankText(item.to);
+    if (key === 'rise' || key === 'fall') {
+      const year = item.year!;
+      const before = `${year - 1}`;
+      const link = yearLink(year, `${year - 1} final to ${year} final; open ${year}`);
+      const lead =
+        key === 'rise'
+          ? item.from == null
+            ? `went from unranked in ${before} to ${to} in `
+            : `climbed from ${from} in ${before} to ${to} in `
+          : item.to == null
+            ? `went from ${from} in ${before} to unranked in `
+            : `fell from ${from} in ${before} to ${to} in `;
+      return (
+        <>
+          {lead}
+          {link}
+          {record ? `, finishing ${record}.` : '.'}
+        </>
+      );
+    }
+    if (key === 'from-unranked' || key === 'top-to-unranked') {
+      const label = season?.firstLabel ?? 'Preseason';
+      const firstPoll = label === 'Preseason' ? releasePhrase(label) : isCfp ? 'the first CFP ranking' : 'the first poll';
+      return (
+        <>
+          started {yearLink(item.year!)}{' '}
+          {key === 'from-unranked' ? `unranked in ${firstPoll} and finished ${to}` : `at ${from} in ${firstPoll} and finished unranked`}
+          {record ? `, going ${record}.` : '.'}
+        </>
+      );
+    }
+    // Counting notes: how often, and which seasons.
+    const years = item.years ?? [];
+    const what = key === 'most-top5' ? 'finished in the top 5' : 'finished #1';
+    if (item.count === covered) return `${what} in all ${covered} seasons.`;
+    return (
+      <>
+        {what} in {item.count} of {covered} seasons ({listing(years.map((y) => yearLink(y)))}).
+      </>
+    );
+  };
+
   const row = (key: HistoryNoteKey, item: HistoryNoteItem) => (
     <li
       key={`${item.teamId}-${item.year ?? ''}`}
+      className="note-sentence"
       onPointerEnter={(e) => e.pointerType !== 'touch' && onPreviewTeam(item.teamId)}
       onPointerLeave={() => onPreviewTeam(null)}
     >
-      <button type="button" className="mover-team" onClick={() => onPickTeam(item.teamId)} title={`Highlight ${teamName(item.teamId)}`}>
-        {teamName(item.teamId)}
-      </button>
       {item.gain != null && (
         <span className={`change ${item.gain > 0 ? 'up' : 'down'}`}>
           {item.gain > 0 ? '▲' : '▼'}
           {Math.abs(item.gain)}
           {item.open ? '+' : ''}
         </span>
-      )}
-      {item.count != null ? (
-        <span className="mover-detail">
-          {item.count} of {covered} seasons
-        </span>
-      ) : (
-        <span className="mover-detail">
-          {rankText(item.from)} → {rankText(item.to)}
-        </span>
-      )}
-      {item.year != null && <SeasonRecord seasons={seasons} year={item.year} teamId={item.teamId} />}
-      {item.year != null && (
-        <button
-          type="button"
-          className="note-week"
-          onClick={() => onOpenSeason(item.year!)}
-          title={key === 'rise' || key === 'fall' ? `${item.year! - 1} final to ${item.year} final; open ${item.year}` : `Open the ${item.year} season`}
-        >
-          {item.year}
-        </button>
-      )}
+      )}{' '}
+      <button type="button" className="mover-team" onClick={() => onPickTeam(item.teamId)} title={`Highlight ${teamName(item.teamId)}`}>
+        {teamName(item.teamId)}
+      </button>{' '}
+      {sentence(key, item)}
     </li>
   );
 
   return (
-    <section className="notes-panel" aria-labelledby="history-notes-title">
+    <section className="notes-panel sentence-notes" aria-labelledby="history-notes-title">
       <h2 id="history-notes-title">
         Notes{' '}
         <span className="mover-detail">
@@ -124,11 +172,4 @@ export function HistoryNotes({ seasons, start, end, teamName, onPickTeam, onOpen
       })}
     </section>
   );
-}
-
-/** The team's record that season ("13–2"), or nothing without game data. */
-function SeasonRecord({ seasons, year, teamId }: { seasons: HistorySeason[]; year: number; teamId: string }) {
-  const entry = seasons.find((s) => s.year === year)?.ranks.find((e) => String(e.teamId) === teamId);
-  const record = historyRecord(entry);
-  return record ? <span className="mover-game">{record}</span> : null;
 }

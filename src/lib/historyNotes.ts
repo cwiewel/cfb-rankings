@@ -14,8 +14,9 @@ export interface HistoryNoteItem {
   gain?: number;
   /** True when the team entered or left the poll, so `gain` is a minimum ("24+"). */
   open?: boolean;
-  /** For counting notes: how many seasons. */
+  /** For counting notes: how many seasons, and which. */
   count?: number;
+  years?: number[];
 }
 
 export interface HistoryNote {
@@ -81,9 +82,11 @@ export function historyNotes(all: HistorySeason[], start: number, end: number): 
 
   // Over the seasons: counts of top finishes. Only worth saying when someone did it twice.
   const counts = (test: (rank: number) => boolean) => {
-    const c = new Map<string, number>();
-    for (const m of finals) for (const [id, r] of m) if (test(r)) c.set(id, (c.get(id) ?? 0) + 1);
-    return [...c].map(([teamId, count]) => ({ teamId, count }));
+    const c = new Map<string, number[]>();
+    finals.forEach((m, i) => {
+      for (const [id, r] of m) if (test(r)) c.set(id, [...(c.get(id) ?? []), seasons[i]!.year]);
+    });
+    return [...c].map(([teamId, years]) => ({ teamId, count: years.length, years }));
   };
   add('most-top5', counts((r) => r <= 5), (i) => i.count!, 2);
   add('most-ones', counts((r) => r === 1), (i) => i.count!, 2);

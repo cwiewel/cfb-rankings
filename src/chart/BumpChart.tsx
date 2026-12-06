@@ -284,6 +284,8 @@ export function BumpChart({
   const tooltipRef = useRef<HTMLDivElement>(null);
   /** Rendered tooltip height, so a tall one (e.g. many teams dropping out at once) stays inside the chart. */
   const [tooltipH, setTooltipH] = useState(140);
+  /** Column label that last had keyboard focus; it keeps the label row's tab stop. */
+  const [labelFocus, setLabelFocus] = useState<number | null>(null);
   /** Team whose name at the edge of the chart is under the pointer. */
   const [labelHoverId, setLabelHoverId] = useState<string | null>(null);
   const reducedMotion = usePrefersReducedMotion();
@@ -583,6 +585,21 @@ export function BumpChart({
   const ranks = Array.from({ length: Math.round(layout.maxRank) }, (_, i) => i + 1);
   const visibleCols = columns.map((_, i) => i).filter((i) => x(i) >= left - 1 && x(i) <= plotRight + 1);
 
+  // Clickable column labels (weeks or seasons) and which one takes the tab stop:
+  // the last one focused, else the focused week, else the first.
+  const isClickableColumn = (i: number) => Boolean(onOpenColumn) || (Boolean(onFocusColumn) && i > 0);
+  const clickableColumns = () => visibleCols.filter(isClickableColumn);
+  const tabbableLabel = (() => {
+    const row = clickableColumns();
+    if (labelFocus != null && row.includes(labelFocus)) return labelFocus;
+    if (week != null && row.includes(week)) return week;
+    return row[0];
+  })();
+  const focusLabel = (i: number) => {
+    setLabelFocus(i);
+    svgRef.current?.querySelector<SVGTextElement>(`.col-label[data-column="${i}"]`)?.focus();
+  };
+
   // Tooltip anchor: the hovered point, flipped left near the right edge.
   const tooltip =
     liveHover &&
@@ -685,7 +702,8 @@ export function BumpChart({
         ref={svgRef}
         width={width}
         height={height}
-        role="img"
+        // A group, not an image: its column labels are buttons.
+        role="group"
         aria-label={`${ariaLabel}. Use arrow keys to move between points and Enter to highlight a team.`}
         tabIndex={0}
         className={liveHover ? 'has-hover' : undefined}
@@ -725,7 +743,11 @@ export function BumpChart({
         )}
 
         {visibleCols.map((i) => {
-          const clickable = Boolean(onOpenColumn) || (Boolean(onFocusColumn) && i > 0);
+          const clickable = isClickableColumn(i);
+          const activate = () => {
+            if (onOpenColumn) onOpenColumn(i);
+            else onFocusColumn!(week === i ? null : i);
+          };
           return (
             <g key={i}>
               <line className="grid" x1={x(i)} x2={x(i)} y1={TOP - ROW / 2} y2={nrY + ROW / 2} />
@@ -734,12 +756,47 @@ export function BumpChart({
                 x={x(i)}
                 y={TOP - ROW}
                 textAnchor="middle"
+                data-column={i}
+                // Keyboard: the label row is one tab stop (roving tabindex);
+                // Left/Right move between labels, Enter or Space activates one.
+                role={clickable ? 'button' : undefined}
+                tabIndex={clickable ? (i === tabbableLabel ? 0 : -1) : undefined}
+                aria-label={
+                  !clickable
+                    ? undefined
+                    : onOpenColumn
+                      ? (openColumnTitle?.(i) ?? columns[i])
+                      : `${week === i ? 'Hide' : 'Show'} who moved in ${columns[i]}`
+                }
+                aria-pressed={clickable && !onOpenColumn ? week === i : undefined}
+                onFocus={() => setLabelFocus(i)}
+                onKeyDown={
+                  clickable
+                    ? (e) => {
+                        // Keep the chart's own arrow-key and Enter handling out of it.
+                        e.stopPropagation();
+                        if (e.key === 'Enter' || e.key === ' ') {
+                          e.preventDefault();
+                          activate();
+                        } else if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') {
+                          e.preventDefault();
+                          const row = clickableColumns();
+                          const next = row[row.indexOf(i) + (e.key === 'ArrowRight' ? 1 : -1)];
+                          if (next != null) focusLabel(next);
+                        } else if (e.key === 'Home' || e.key === 'End') {
+                          e.preventDefault();
+                          const row = clickableColumns();
+                          const next = e.key === 'Home' ? row[0] : row.at(-1);
+                          if (next != null) focusLabel(next);
+                        }
+                      }
+                    : undefined
+                }
                 onClick={
                   clickable
                     ? (e) => {
                         e.stopPropagation();
-                        if (onOpenColumn) onOpenColumn(i);
-                        else onFocusColumn!(week === i ? null : i);
+                        activate();
                       }
                     : undefined
                 }

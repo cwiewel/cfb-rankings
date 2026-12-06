@@ -4,6 +4,7 @@ import { RangeSlider } from './controls/RangeSlider';
 import { SegmentedControl, type SegmentOption } from './controls/SegmentedControl';
 import { useMediaQuery } from './chart/motion';
 import { FiltersDrawer } from './controls/FiltersDrawer';
+import { ShareButton } from './controls/ShareButton';
 import { TeamSearch, type SelectedTeam, type TeamOption } from './controls/TeamSearch';
 import { KNOWN_ISSUES } from './data/knownIssues';
 import { PollTooltip } from './components/PollTooltip';
@@ -111,6 +112,7 @@ function Explorer({ index, teams }: ExplorerProps) {
             {t.label}
           </button>
         ))}
+        <ShareButton />
       </nav>
       <SeasonExplorer index={index} teams={teams} hashContext={hashContext} active={tab === 'season'} urlVersion={urlVersion} />
       {historyOpened && (
