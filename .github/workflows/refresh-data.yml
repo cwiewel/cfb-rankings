@@ -1,17 +1,20 @@
 # Refetches the current season from CFBD during the season, commits any changed
 # JSON in public/data, and redeploys the site. Needs the CFBD_API_KEY repo secret.
 #
-# Polls come out Sunday (AP, Coaches) and Tuesday night (CFP), so this runs
-# Monday and Wednesday mornings, August through January. Each run uses 3 CFBD
-# calls (/rankings and /games for the season, /teams). Run it by hand from the
-# Actions tab.
+# Polls come out Sunday (AP, Coaches) and Tuesday night (CFP). This runs every
+# morning, August through January, because GitHub can delay a scheduled run by
+# many hours or skip it: one was skipped on Wed Dec 2, 2026, and the Mon Dec 7 run
+# started 14 hours late. Daily runs mean a missed one is caught the next morning.
+# Each run uses 3 CFBD calls (/rankings and /games for the season, /teams),
+# about 95 a month. A run with no new polls commits nothing and skips the deploy.
+# Run it by hand from the Actions tab.
 name: Refresh poll data
 
 on:
   schedule:
     # 12:23 UTC = 7:23am ET (8:23am during daylight time). Off the top of the
     # hour, when GitHub is busiest and most likely to delay or skip scheduled runs.
-    - cron: '23 12 * 1,8-12 1,3'
+    - cron: '23 12 * 1,8-12 *'
   workflow_dispatch:
 
 concurrency:

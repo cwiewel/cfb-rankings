@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- A tiny bump chart: three teams trading places over three weeks. -->
+  <rect width="32" height="32" rx="7" fill="#1a1a19"/>
+  <g fill="none" stroke-width="3.4" stroke-linecap="round">
+    <path d="M6 16 C11 16 11 24 16 24 L26 24" stroke="#8a8a86"/>
+    <path d="M6 8 L16 8 C21 8 21 16 26 16" stroke="#d97706"/>
+    <path d="M6 24 C11 24 11 16 16 16 C21 16 21 8 26 8" stroke="#2a78d6"/>
+  </g>
+</svg>
