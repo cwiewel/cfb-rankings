@@ -522,6 +522,43 @@
             { "teamId": 2, "rank": 25, "tied": false, "points": 247, "firstPlaceVotes": 0, "conference": "SEC" }
           ],
           "gamesThrough": 13
+        },
+        {
+          "index": 14,
+          "label": "Week 15",
+          "seasonType": "regular",
+          "week": 15,
+          "alignKey": "regular-15",
+          "isFinal": false,
+          "pollSize": 25,
+          "ranks": [
+            { "teamId": 61, "rank": 1, "tied": false, "points": 1641, "firstPlaceVotes": 57, "conference": "SEC" },
+            { "teamId": 254, "rank": 2, "tied": false, "points": 1591, "firstPlaceVotes": 9, "conference": "Big 12" },
+            { "teamId": 87, "rank": 3, "tied": false, "points": 1505, "firstPlaceVotes": 0, "conference": "FBS Independents" },
+            { "teamId": 154, "rank": 4, "tied": false, "points": 1465, "firstPlaceVotes": 0, "conference": "ACC" },
+            { "teamId": 251, "rank": 5, "tied": false, "points": 1314, "firstPlaceVotes": 0, "conference": "SEC" },
+            { "teamId": 2390, "rank": 6, "tied": false, "points": 1291, "firstPlaceVotes": 0, "conference": "ACC" },
+            { "teamId": 2633, "rank": 7, "tied": false, "points": 1268, "firstPlaceVotes": 0, "conference": "SEC" },
+            { "teamId": 84, "rank": 8, "tied": false, "points": 1205, "firstPlaceVotes": 0, "conference": "Big Ten" },
+            { "teamId": 2641, "rank": 9, "tied": false, "points": 1135, "firstPlaceVotes": 0, "conference": "Big 12" },
+            { "teamId": 252, "rank": 10, "tied": false, "points": 1088, "firstPlaceVotes": 0, "conference": "Big 12" },
+            { "teamId": 2294, "rank": 11, "tied": false, "points": 1007, "firstPlaceVotes": 0, "conference": "Big Ten" },
+            { "teamId": 30, "rank": 12, "tied": false, "points": 895, "firstPlaceVotes": 0, "conference": "Big Ten" },
+            { "teamId": 333, "rank": 13, "tied": false, "points": 854, "firstPlaceVotes": 0, "conference": "SEC" },
+            { "teamId": 12, "rank": 14, "tied": false, "points": 756, "firstPlaceVotes": 0, "conference": "Big 12" },
+            { "teamId": 26, "rank": 15, "tied": false, "points": 659, "firstPlaceVotes": 0, "conference": "Big Ten" },
+            { "teamId": 248, "rank": 16, "tied": false, "points": 612, "firstPlaceVotes": 0, "conference": "Big 12" },
+            { "teamId": 201, "rank": 17, "tied": false, "points": 572, "firstPlaceVotes": 0, "conference": "SEC" },
+            { "teamId": 57, "rank": 18, "tied": false, "points": 452, "firstPlaceVotes": 0, "conference": "SEC" },
+            { "teamId": 264, "rank": 19, "tied": false, "points": 376, "firstPlaceVotes": 0, "conference": "Big Ten" },
+            { "teamId": 2483, "rank": 20, "tied": false, "points": 309, "firstPlaceVotes": 0, "conference": "Big Ten" },
+            { "teamId": 68, "rank": 21, "tied": false, "points": 291, "firstPlaceVotes": 0, "conference": "Pac-12" },
+            { "teamId": 194, "rank": 22, "tied": false, "points": 277, "firstPlaceVotes": 0, "conference": "Big Ten" },
+            { "teamId": 2, "rank": 23, "tied": false, "points": 253, "firstPlaceVotes": 0, "conference": "SEC" },
+            { "teamId": 145, "rank": 24, "tied": false, "points": 239, "firstPlaceVotes": 0, "conference": "SEC" },
+            { "teamId": 167, "rank": 25, "tied": false, "points": 137, "firstPlaceVotes": 0, "conference": "Mountain West" }
+          ],
+          "gamesThrough": 14
         }
       ],
       "gameWeekOffset": 1
@@ -1048,6 +1085,43 @@
             { "teamId": 2, "rank": 25, "tied": false, "points": 185, "firstPlaceVotes": 0, "conference": "SEC" }
           ],
           "gamesThrough": 13
+        },
+        {
+          "index": 14,
+          "label": "Week 15",
+          "seasonType": "regular",
+          "week": 15,
+          "alignKey": "regular-15",
+          "isFinal": false,
+          "pollSize": 25,
+          "ranks": [
+            { "teamId": 61, "rank": 1, "tied": false, "points": 1740, "firstPlaceVotes": 61, "conference": "SEC" },
+            { "teamId": 254, "rank": 2, "tied": false, "points": 1684, "firstPlaceVotes": 8, "conference": "Big 12" },
+            { "teamId": 87, "rank": 3, "tied": false, "points": 1599, "firstPlaceVotes": 1, "conference": "FBS Independents" },
+            { "teamId": 154, "rank": 4, "tied": false, "points": 1524, "firstPlaceVotes": 0, "conference": "ACC" },
+            { "teamId": 2633, "rank": 5, "tied": false, "points": 1358, "firstPlaceVotes": 0, "conference": "SEC" },
+            { "teamId": 2390, "rank": 6, "tied": false, "points": 1324, "firstPlaceVotes": 0, "conference": "ACC" },
+            { "teamId": 84, "rank": 7, "tied": false, "points": 1318, "firstPlaceVotes": 0, "conference": "Big Ten" },
+            { "teamId": 251, "rank": 8, "tied": false, "points": 1306, "firstPlaceVotes": 0, "conference": "SEC" },
+            { "teamId": 2641, "rank": 9, "tied": false, "points": 1181, "firstPlaceVotes": 0, "conference": "Big 12" },
+            { "teamId": 252, "rank": 10, "tied": false, "points": 1179, "firstPlaceVotes": 0, "conference": "Big 12" },
+            { "teamId": 2294, "rank": 11, "tied": false, "points": 1100, "firstPlaceVotes": 0, "conference": "Big Ten" },
+            { "teamId": 30, "rank": 12, "tied": false, "points": 941, "firstPlaceVotes": 0, "conference": "Big Ten" },
+            { "teamId": 333, "rank": 13, "tied": false, "points": 913, "firstPlaceVotes": 0, "conference": "SEC" },
+            { "teamId": 26, "rank": 14, "tied": false, "points": 745, "firstPlaceVotes": 0, "conference": "Big Ten" },
+            { "teamId": 12, "rank": 15, "tied": false, "points": 727, "firstPlaceVotes": 0, "conference": "Big 12" },
+            { "teamId": 248, "rank": 16, "tied": false, "points": 627, "firstPlaceVotes": 0, "conference": "Big 12" },
+            { "teamId": 145, "rank": 17, "tied": false, "points": 507, "firstPlaceVotes": 0, "conference": "SEC" },
+            { "teamId": 201, "rank": 18, "tied": false, "points": 467, "firstPlaceVotes": 0, "conference": "SEC" },
+            { "teamId": 57, "rank": 19, "tied": false, "points": 424, "firstPlaceVotes": 0, "conference": "SEC" },
+            { "teamId": 2483, "rank": 20, "tied": false, "points": 340, "firstPlaceVotes": 0, "conference": "Big Ten" },
+            { "teamId": 264, "rank": 21, "tied": false, "points": 322, "firstPlaceVotes": 0, "conference": "Big Ten" },
+            { "teamId": 194, "rank": 22, "tied": false, "points": 321, "firstPlaceVotes": 0, "conference": "Big Ten" },
+            { "teamId": 68, "rank": 23, "tied": false, "points": 299, "firstPlaceVotes": 0, "conference": "Pac-12" },
+            { "teamId": 96, "rank": 24, "tied": false, "points": 220, "firstPlaceVotes": 0, "conference": "SEC" },
+            { "teamId": 2, "rank": 25, "tied": false, "points": 193, "firstPlaceVotes": 0, "conference": "SEC" }
+          ],
+          "gamesThrough": 14
         }
       ],
       "gameWeekOffset": 1
@@ -1240,6 +1314,43 @@
             { "teamId": 275, "rank": 25, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big Ten" }
           ],
           "gamesThrough": 13
+        },
+        {
+          "index": 5,
+          "label": "CFP Final",
+          "seasonType": "regular",
+          "week": 15,
+          "alignKey": "regular-15",
+          "isFinal": true,
+          "pollSize": 25,
+          "ranks": [
+            { "teamId": 61, "rank": 1, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "SEC" },
+            { "teamId": 254, "rank": 2, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big 12" },
+            { "teamId": 87, "rank": 3, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "FBS Independents" },
+            { "teamId": 154, "rank": 4, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "ACC" },
+            { "teamId": 251, "rank": 5, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "SEC" },
+            { "teamId": 2633, "rank": 6, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "SEC" },
+            { "teamId": 2390, "rank": 7, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "ACC" },
+            { "teamId": 252, "rank": 8, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big 12" },
+            { "teamId": 84, "rank": 9, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big Ten" },
+            { "teamId": 2641, "rank": 10, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big 12" },
+            { "teamId": 2294, "rank": 11, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big Ten" },
+            { "teamId": 30, "rank": 12, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big Ten" },
+            { "teamId": 333, "rank": 13, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "SEC" },
+            { "teamId": 201, "rank": 14, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "SEC" },
+            { "teamId": 26, "rank": 15, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big Ten" },
+            { "teamId": 12, "rank": 16, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big 12" },
+            { "teamId": 2483, "rank": 17, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big Ten" },
+            { "teamId": 248, "rank": 18, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big 12" },
+            { "teamId": 57, "rank": 19, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "SEC" },
+            { "teamId": 194, "rank": 20, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big Ten" },
+            { "teamId": 145, "rank": 21, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "SEC" },
+            { "teamId": 264, "rank": 22, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big Ten" },
+            { "teamId": 2, "rank": 23, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "SEC" },
+            { "teamId": 96, "rank": 24, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "SEC" },
+            { "teamId": 275, "rank": 25, "tied": false, "points": null, "firstPlaceVotes": null, "conference": "Big Ten" }
+          ],
+          "gamesThrough": 14
         }
       ],
       "gameWeekOffset": 1
@@ -1661,6 +1772,13 @@
     { "week": 13, "seasonType": "regular", "date": "2026-11-29", "homeId": 238, "homeTeam": "Vanderbilt", "homePoints": 12, "awayId": 2633, "awayTeam": "Tennessee", "awayPoints": 26, "neutral": false },
     { "week": 13, "seasonType": "regular", "date": "2026-11-29", "homeId": 248, "homeTeam": "Houston", "homePoints": 30, "awayId": 239, "awayTeam": "Baylor", "awayPoints": 27, "neutral": false },
     { "week": 13, "seasonType": "regular", "date": "2026-11-29", "homeId": 333, "homeTeam": "Alabama", "homePoints": 23, "awayId": 2, "awayTeam": "Auburn", "awayPoints": 30, "neutral": false },
-    { "week": 13, "seasonType": "regular", "date": "2026-11-29", "homeId": 2483, "homeTeam": "Oregon", "homePoints": 27, "awayId": 264, "awayTeam": "Washington", "awayPoints": 33, "neutral": false }
+    { "week": 13, "seasonType": "regular", "date": "2026-11-29", "homeId": 2483, "homeTeam": "Oregon", "homePoints": 27, "awayId": 264, "awayTeam": "Washington", "awayPoints": 33, "neutral": false },
+    { "week": 14, "seasonType": "regular", "date": "2026-12-04", "homeId": 2335, "homeTeam": "Liberty", "homePoints": 17, "awayId": 55, "awayTeam": "Jacksonville State", "awayPoints": 20, "neutral": false },
+    { "week": 14, "seasonType": "regular", "date": "2026-12-05", "homeId": 61, "homeTeam": "Georgia", "homePoints": 34, "awayId": 251, "awayTeam": "Texas", "awayPoints": 17, "neutral": true },
+    { "week": 14, "seasonType": "regular", "date": "2026-12-05", "homeId": 68, "homeTeam": "Boise State", "homePoints": 28, "awayId": 21, "awayTeam": "San Diego State", "awayPoints": 17, "neutral": false },
+    { "week": 14, "seasonType": "regular", "date": "2026-12-05", "homeId": 167, "homeTeam": "New Mexico", "homePoints": 30, "awayId": 2449, "awayTeam": "North Dakota State", "awayPoints": 27, "neutral": false },
+    { "week": 14, "seasonType": "regular", "date": "2026-12-05", "homeId": 254, "homeTeam": "Utah", "homePoints": 34, "awayId": 2641, "awayTeam": "Texas Tech", "awayPoints": 33, "neutral": true },
+    { "week": 14, "seasonType": "regular", "date": "2026-12-05", "homeId": 2390, "homeTeam": "Miami", "homePoints": 31, "awayId": 154, "awayTeam": "Wake Forest", "awayPoints": 34, "neutral": true },
+    { "week": 14, "seasonType": "regular", "date": "2026-12-06", "homeId": 84, "homeTeam": "Indiana", "homePoints": 31, "awayId": 26, "awayTeam": "UCLA", "awayPoints": 21, "neutral": true }
   ]
 }

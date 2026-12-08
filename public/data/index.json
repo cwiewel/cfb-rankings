@@ -673,9 +673,9 @@
       "year": 2026,
       "inProgress": true,
       "polls": {
-        "ap": { "releaseCount": 14, "hasPoints": true, "hasFirstPlaceVotes": true },
-        "coaches": { "releaseCount": 14, "hasPoints": true, "hasFirstPlaceVotes": true },
-        "cfp": { "releaseCount": 5, "hasPoints": false, "hasFirstPlaceVotes": false }
+        "ap": { "releaseCount": 15, "hasPoints": true, "hasFirstPlaceVotes": true },
+        "coaches": { "releaseCount": 15, "hasPoints": true, "hasFirstPlaceVotes": true },
+        "cfp": { "releaseCount": 6, "hasPoints": false, "hasFirstPlaceVotes": false }
       }
     }
   ]
