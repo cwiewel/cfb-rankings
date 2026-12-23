@@ -1784,6 +1784,7 @@
     { "week": 1, "seasonType": "postseason", "date": "2026-12-19", "homeId": 251, "homeTeam": "Texas", "homePoints": 44, "awayId": 68, "awayTeam": "Boise State", "awayPoints": 18, "neutral": false, "event": "CFP First Round (College Football Playoff First Round Game)" },
     { "week": 1, "seasonType": "postseason", "date": "2026-12-19", "homeId": 252, "homeTeam": "BYU", "homePoints": 31, "awayId": 84, "awayTeam": "Indiana", "awayPoints": 21, "neutral": false, "event": "CFP First Round (College Football Playoff First Round Game)" },
     { "week": 1, "seasonType": "postseason", "date": "2026-12-19", "homeId": 2633, "homeTeam": "Tennessee", "homePoints": 24, "awayId": 2294, "awayTeam": "Iowa", "awayPoints": 25, "neutral": false, "event": "CFP First Round (College Football Playoff First Round Game)" },
-    { "week": 1, "seasonType": "postseason", "date": "2026-12-20", "homeId": 2390, "homeTeam": "Miami", "homePoints": 35, "awayId": 2641, "awayTeam": "Texas Tech", "awayPoints": 33, "neutral": false, "event": "CFP First Round (College Football Playoff First Round Game)" }
+    { "week": 1, "seasonType": "postseason", "date": "2026-12-20", "homeId": 2390, "homeTeam": "Miami", "homePoints": 35, "awayId": 2641, "awayTeam": "Texas Tech", "awayPoints": 33, "neutral": false, "event": "CFP First Round (College Football Playoff First Round Game)" },
+    { "week": 1, "seasonType": "postseason", "date": "2026-12-23", "homeId": 264, "homeTeam": "Washington", "homePoints": 41, "awayId": 9, "awayTeam": "Arizona State", "awayPoints": 23, "neutral": true, "event": "Bowl game" }
   ]
 }
