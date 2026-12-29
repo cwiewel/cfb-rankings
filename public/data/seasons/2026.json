@@ -1788,6 +1788,7 @@
     { "week": 1, "seasonType": "postseason", "date": "2026-12-23", "homeId": 264, "homeTeam": "Washington", "homePoints": 41, "awayId": 9, "awayTeam": "Arizona State", "awayPoints": 23, "neutral": true, "event": "Bowl game" },
     { "week": 1, "seasonType": "postseason", "date": "2026-12-24", "homeId": 167, "homeTeam": "New Mexico", "homePoints": 34, "awayId": 2335, "awayTeam": "Liberty", "awayPoints": 20, "neutral": true, "event": "Bowl game" },
     { "week": 1, "seasonType": "postseason", "date": "2026-12-26", "homeId": 77, "homeTeam": "Northwestern", "homePoints": 20, "awayId": 258, "awayTeam": "Virginia", "awayPoints": 14, "neutral": true, "event": "Bowl game" },
-    { "week": 1, "seasonType": "postseason", "date": "2026-12-26", "homeId": 221, "homeTeam": "Pittsburgh", "homePoints": 17, "awayId": 256, "awayTeam": "James Madison", "awayPoints": 31, "neutral": true, "event": "Bowl game" }
+    { "week": 1, "seasonType": "postseason", "date": "2026-12-26", "homeId": 221, "homeTeam": "Pittsburgh", "homePoints": 17, "awayId": 256, "awayTeam": "James Madison", "awayPoints": 31, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "2026-12-28", "homeId": 12, "homeTeam": "Arizona", "homePoints": 24, "awayId": 150, "awayTeam": "Duke", "awayPoints": 14, "neutral": true, "event": "Bowl game" }
   ]
 }
