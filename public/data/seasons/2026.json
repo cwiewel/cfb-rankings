@@ -1789,6 +1789,11 @@
     { "week": 1, "seasonType": "postseason", "date": "2026-12-24", "homeId": 167, "homeTeam": "New Mexico", "homePoints": 34, "awayId": 2335, "awayTeam": "Liberty", "awayPoints": 20, "neutral": true, "event": "Bowl game" },
     { "week": 1, "seasonType": "postseason", "date": "2026-12-26", "homeId": 77, "homeTeam": "Northwestern", "homePoints": 20, "awayId": 258, "awayTeam": "Virginia", "awayPoints": 14, "neutral": true, "event": "Bowl game" },
     { "week": 1, "seasonType": "postseason", "date": "2026-12-26", "homeId": 221, "homeTeam": "Pittsburgh", "homePoints": 17, "awayId": 256, "awayTeam": "James Madison", "awayPoints": 31, "neutral": true, "event": "Bowl game" },
-    { "week": 1, "seasonType": "postseason", "date": "2026-12-28", "homeId": 12, "homeTeam": "Arizona", "homePoints": 24, "awayId": 150, "awayTeam": "Duke", "awayPoints": 14, "neutral": true, "event": "Bowl game" }
+    { "week": 1, "seasonType": "postseason", "date": "2026-12-28", "homeId": 12, "homeTeam": "Arizona", "homePoints": 24, "awayId": 150, "awayTeam": "Duke", "awayPoints": 14, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "2026-12-29", "homeId": 228, "homeTeam": "Clemson", "homePoints": 21, "awayId": 197, "awayTeam": "Oklahoma State", "awayPoints": 44, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "2026-12-29", "homeId": 2579, "homeTeam": "South Carolina", "homePoints": 35, "awayId": 151, "awayTeam": "East Carolina", "awayPoints": 27, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "2026-12-30", "homeId": 2, "homeTeam": "Auburn", "homePoints": 61, "awayId": 97, "awayTeam": "Louisville", "awayPoints": 17, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "2026-12-30", "homeId": 96, "homeTeam": "Kentucky", "homePoints": 20, "awayId": 213, "awayTeam": "Penn State", "awayPoints": 27, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "2026-12-30", "homeId": 2483, "homeTeam": "Oregon", "homePoints": 38, "awayId": 248, "awayTeam": "Houston", "awayPoints": 16, "neutral": true, "event": "Bowl game" }
   ]
 }
