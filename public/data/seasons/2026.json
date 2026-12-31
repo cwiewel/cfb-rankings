@@ -1794,6 +1794,7 @@
     { "week": 1, "seasonType": "postseason", "date": "2026-12-29", "homeId": 2579, "homeTeam": "South Carolina", "homePoints": 35, "awayId": 151, "awayTeam": "East Carolina", "awayPoints": 27, "neutral": true, "event": "Bowl game" },
     { "week": 1, "seasonType": "postseason", "date": "2026-12-30", "homeId": 2, "homeTeam": "Auburn", "homePoints": 61, "awayId": 97, "awayTeam": "Louisville", "awayPoints": 17, "neutral": true, "event": "Bowl game" },
     { "week": 1, "seasonType": "postseason", "date": "2026-12-30", "homeId": 96, "homeTeam": "Kentucky", "homePoints": 20, "awayId": 213, "awayTeam": "Penn State", "awayPoints": 27, "neutral": true, "event": "Bowl game" },
-    { "week": 1, "seasonType": "postseason", "date": "2026-12-30", "homeId": 2483, "homeTeam": "Oregon", "homePoints": 38, "awayId": 248, "awayTeam": "Houston", "awayPoints": 16, "neutral": true, "event": "Bowl game" }
+    { "week": 1, "seasonType": "postseason", "date": "2026-12-30", "homeId": 2483, "homeTeam": "Oregon", "homePoints": 38, "awayId": 248, "awayTeam": "Houston", "awayPoints": 16, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "2026-12-31", "homeId": 254, "homeTeam": "Utah", "homePoints": 35, "awayId": 2390, "awayTeam": "Miami", "awayPoints": 18, "neutral": true, "event": "CFP Quarterfinal (College Football Playoff Quarterfinal at the Vrbo Fiesta Bowl)" }
   ]
 }
