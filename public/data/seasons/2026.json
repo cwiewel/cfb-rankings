@@ -1795,6 +1795,10 @@
     { "week": 1, "seasonType": "postseason", "date": "2026-12-30", "homeId": 2, "homeTeam": "Auburn", "homePoints": 61, "awayId": 97, "awayTeam": "Louisville", "awayPoints": 17, "neutral": true, "event": "Bowl game" },
     { "week": 1, "seasonType": "postseason", "date": "2026-12-30", "homeId": 96, "homeTeam": "Kentucky", "homePoints": 20, "awayId": 213, "awayTeam": "Penn State", "awayPoints": 27, "neutral": true, "event": "Bowl game" },
     { "week": 1, "seasonType": "postseason", "date": "2026-12-30", "homeId": 2483, "homeTeam": "Oregon", "homePoints": 38, "awayId": 248, "awayTeam": "Houston", "awayPoints": 16, "neutral": true, "event": "Bowl game" },
-    { "week": 1, "seasonType": "postseason", "date": "2026-12-31", "homeId": 254, "homeTeam": "Utah", "homePoints": 35, "awayId": 2390, "awayTeam": "Miami", "awayPoints": 18, "neutral": true, "event": "CFP Quarterfinal (College Football Playoff Quarterfinal at the Vrbo Fiesta Bowl)" }
+    { "week": 1, "seasonType": "postseason", "date": "2026-12-31", "homeId": 26, "homeTeam": "UCLA", "homePoints": 30, "awayId": 2567, "awayTeam": "SMU", "awayPoints": 0, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "2026-12-31", "homeId": 145, "homeTeam": "Ole Miss", "homePoints": 35, "awayId": 30, "awayTeam": "USC", "awayPoints": 24, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "2026-12-31", "homeId": 158, "homeTeam": "Nebraska", "homePoints": 22, "awayId": 57, "awayTeam": "Florida", "awayPoints": 18, "neutral": true, "event": "Bowl game" },
+    { "week": 1, "seasonType": "postseason", "date": "2026-12-31", "homeId": 254, "homeTeam": "Utah", "homePoints": 35, "awayId": 2390, "awayTeam": "Miami", "awayPoints": 18, "neutral": true, "event": "CFP Quarterfinal (College Football Playoff Quarterfinal at the Vrbo Fiesta Bowl)" },
+    { "week": 1, "seasonType": "postseason", "date": "2027-01-01", "homeId": 142, "homeTeam": "Missouri", "homePoints": 31, "awayId": 239, "awayTeam": "Baylor", "awayPoints": 28, "neutral": true, "event": "Bowl game" }
   ]
 }
