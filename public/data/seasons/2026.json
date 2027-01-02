@@ -1799,6 +1799,8 @@
     { "week": 1, "seasonType": "postseason", "date": "2026-12-31", "homeId": 145, "homeTeam": "Ole Miss", "homePoints": 35, "awayId": 30, "awayTeam": "USC", "awayPoints": 24, "neutral": true, "event": "Bowl game" },
     { "week": 1, "seasonType": "postseason", "date": "2026-12-31", "homeId": 158, "homeTeam": "Nebraska", "homePoints": 22, "awayId": 57, "awayTeam": "Florida", "awayPoints": 18, "neutral": true, "event": "Bowl game" },
     { "week": 1, "seasonType": "postseason", "date": "2026-12-31", "homeId": 254, "homeTeam": "Utah", "homePoints": 35, "awayId": 2390, "awayTeam": "Miami", "awayPoints": 18, "neutral": true, "event": "CFP Quarterfinal (College Football Playoff Quarterfinal at the Vrbo Fiesta Bowl)" },
+    { "week": 1, "seasonType": "postseason", "date": "2027-01-01", "homeId": 61, "homeTeam": "Georgia", "homePoints": 31, "awayId": 252, "awayTeam": "BYU", "awayPoints": 15, "neutral": true, "event": "CFP Quarterfinal (College Football Playoff Quarterfinal at the Chick-fil-A Peach Bowl)" },
+    { "week": 1, "seasonType": "postseason", "date": "2027-01-01", "homeId": 87, "homeTeam": "Notre Dame", "homePoints": 34, "awayId": 2294, "awayTeam": "Iowa", "awayPoints": 21, "neutral": true, "event": "CFP Quarterfinal (College Football Playoff Quarterfinal at the Goodyear Cotton Bowl Classic)" },
     { "week": 1, "seasonType": "postseason", "date": "2027-01-01", "homeId": 142, "homeTeam": "Missouri", "homePoints": 31, "awayId": 239, "awayTeam": "Baylor", "awayPoints": 28, "neutral": true, "event": "Bowl game" }
   ]
 }
